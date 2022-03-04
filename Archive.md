@@ -6,7 +6,8 @@ https://de.wikipedia.org/wiki/ISAD(G)
 Open Archival Information System  
 https://en.wikipedia.org/wiki/Open_Archival_Information_System
 
-## PREMIS – PREservation Metadata: Implementation Strategies
+## PREMIS
+PREservation Metadata: Implementation Strategies  
 https://www.forschungsdaten.org/index.php/PREMIS
 
 ## DCMI
