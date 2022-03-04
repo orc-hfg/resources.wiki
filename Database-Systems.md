@@ -30,13 +30,13 @@ https://metaphacts.com/
 Website  
 https://www.researchcatalogue.net/
 
-Webinar/walkthrough
+Webinar/walkthrough  
 https://www.researchcatalogue.net/view/1380657/1554589
 
-Video tutorials
+Video tutorials  
 https://www.researchcatalogue.net/view/273532/273533/
 
-Guide
+Guide  
 https://guide.researchcatalogue.net/
 
 See also  
