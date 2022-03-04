@@ -42,6 +42,44 @@ https://guide.researchcatalogue.net/
 See also  
 https://github.com/orc-hfg/ressources/wiki/Research-Catalogue
 
+&nbsp;
+
+## Omeka-S
+
+Omeka S is a next-generation web publishing platform for institutions  interested in connecting 
+digital cultural heritage collections with  other resources online.
+
+![](omeka-s.jpg)
+
+Website  
+https://omeka.org/s/
+
+User Manual  
+https://omeka.org/s/docs/user-manual/
+
+Developer Documentation  
+https://omeka.org/s/docs/developer/
+
+GitHub  
+https://github.com/omeka/omeka-s
+
+&nbsp;
+
+## CollectiveAccess
+
+CollectiveAccess is free, open-source software for cataloguing and 
+publishing museum and archival collections.
+
+![](collective-access.jpg)
+
+Website  
+https://collectiveaccess.org/
+
+Manual  
+https://manual.collectiveaccess.org/
+
+GitHub  
+https://github.com/collectiveaccess
 
 
 &nbsp;
