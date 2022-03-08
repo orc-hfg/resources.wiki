@@ -1,1 +1,1 @@
-Collection of ressources in the context of ORC.
+Collection of resources in the context of ORC.
