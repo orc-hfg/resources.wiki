@@ -23,8 +23,8 @@ HfG Karlsruhe /// ORC
 [archive]: https://github.com/orc-hfg/resources/wiki/Archive
 [dig]: https://github.com/orc-hfg/resources/wiki/Digitalisierung
 [dig-aa]: https://github.com/orc-hfg/resources/wiki/Analoge-Audio-Medien
-[dig-cdda]: https://github.com/orc-hfg/resources/wiki/Analoge-Audio-Medien
-[dig-dat]: https://github.com/orc-hfg/resources/wiki/Analoge-Audio-Medien
-[dig-md]: https://github.com/orc-hfg/resources/wiki/Analoge-Audio-Medien
-[dig-vid]: https://github.com/orc-hfg/resources/wiki/Analoge-Audio-Medien
-[dig-vidkonf]: https://github.com/orc-hfg/resources/wiki/Analoge-Audio-Medien
+[dig-cdda]: https://github.com/orc-hfg/resources/wiki/CD-DA-(Audio-CD)
+[dig-dat]: https://github.com/orc-hfg/resources/wiki/DAT
+[dig-md]: https://github.com/orc-hfg/resources/wiki/MiniDisc
+[dig-vid]: https://github.com/orc-hfg/resources/wiki/Video
+[dig-vidkonf]: https://github.com/orc-hfg/resources/wiki/Videokonferenz

@@ -1,5 +1,7 @@
 Informationen zur Digitalisierung von Medien: Formate, Codecs, Workflows.
 
+&nbsp;
+
 ## Ressourcen
 
 ### Walk This Way
