@@ -23,7 +23,7 @@ https://madek.readthedocs.io/en/latest/
 
 ## How it works
 
-![](madek_home.jpg)
+![](database-systems/madek_home.jpg)
 
 ### Media entries
 
@@ -31,7 +31,7 @@ Madek organises work with media: images, sounds, videos and other documents. The
 
 The fundamental entity in Madek is a media entry. A media entry consists of the stored file and all related information, metadata and access permissions.
 
-![](madek_media-entry.jpg)  
+![](./madek_media-entry.jpg)  
 
 ### Sets
 
