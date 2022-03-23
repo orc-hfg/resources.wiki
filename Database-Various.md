@@ -1,3 +1,21 @@
+## Kitodo
+
+**Kitodo – Key to digital objects** ist eine quelloffene Softwaresuite für die Digitalisierung von Kulturgut in großen wie kleinen Bibliotheken, Archiven, Museen und Dokumentationszentren. 
+
+Verschiedene Module mit offenen Schnittstellen unterstützen die Produktion, Präsentation und Archivierung digitaler Objekte. Die Software ist flexibel für unterschiedlichste Digitalisierungsstrategien und skalierbare Geschäftsmodelle einsetzbar – für Inhouse-Projekte, reine Firmendienstleistungen oder Mischformen. 
+
+Kitodo wird von einer dynamischen Anwender- und Entwicklercommunity und dem gemeinnützigen Verein Kitodo e. V. getragen und laufend kooperativ weiterentwickelt.
+
+![](kitodo.jpg)
+
+Website  
+https://www.kitodo.org/
+
+YouTube-Channel  
+https://www.youtube.com/channel/UCMLGI7CaXxwJ8TisNAIpnuw
+
+&nbsp;
+
 ## Swiss Archive of the Performing Arts<br>SAPA Foundation
 `Birk Weiberg`  
 
