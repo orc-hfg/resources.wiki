@@ -1,3 +1,7 @@
+Incomplete list of archival standards.
+
+&nbsp;
+
 ## ISDA(G)
 International Standard Archival Description (General)  
 https://de.wikipedia.org/wiki/ISAD(G)
