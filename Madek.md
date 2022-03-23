@@ -81,9 +81,35 @@ https://medienarchiv.zhdk.ch/api/browser/
 GraphQL API – experimental, work in progress:  
 https://github.com/Madek/madek-graphql-api
 
-### ZHdK Studeinprojekte
+&nbsp;
+
+### Example Usage: ZHdK Studienprojekte
 This area of the ZHdK-website features content from Madek, pulled via API:  
 https://www.zhdk.ch/studienprojekte
+
+![](madek_schaufenster.jpg)
+
+The content is organised in the media archive of ZHdK in a `set` called "Studienprojekte Website ZHdK":  
+https://medienarchiv.zhdk.ch/sets/studienprojekte-website-zhdk  
+
+![](madek_schaufenster-2.jpg)
+
+The projects in this `set` are automatically published on the ZHdK website. However, ZHdK has established an editor-based workflow. Only responsible web editors have access to this `set` and are responsible for publications. 
+
+So there are two sides to the publication workflow. Complementary to the tasks of web editors (as just described), students must follow certain steps:
+
+1. Students who want to publish a project must create an additional `set` that serves solely to provide the content for the website. 
+2. The media entries to be published need to be added to this set. 
+3. Some specific metadata need to be provided.
+4. Access permissions of sets and media entries need to be provided. In the case of the ZHdK, these are: 
+   - the editors of the ZHdK website 
+   - the Support Media Archive
+   - the API websitezhdk
+   - the public
+5. As ZHdK uses an editor-based workflow (as described above), students need to contact the web editor in charge and ask for publication.
+
+Read more about this workflow here:  
+https://wiki.zhdk.ch/medienarchiv/doku.php?id=projektschaufenster
 
 &nbsp;
 
