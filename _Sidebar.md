@@ -1,7 +1,7 @@
 HfG Karlsruhe /// ORC // Resources
-* [Home][home]
-* [Database Systems][database]
-* * [Madek][madek]
+- [Home][home]
+- [Database Systems][database]
+   - [Madek][madek]
 
 [home]: https://github.com/orc-hfg/resources/wiki/Home
 [database]: https://github.com/orc-hfg/resources/wiki/Database-Systems
