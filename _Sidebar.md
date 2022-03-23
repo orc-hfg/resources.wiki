@@ -8,12 +8,12 @@ HfG Karlsruhe /// ORC
    - [Various][db-var]
 - **[Archival Standards][archive]**
 - **[Digitalisierung][dig]**
-   - **[Analoge Audio-Medien][dig-aa]**
-   - **[CD-DA (Audio-CD)][dig-cdda]**
-   - **[DAT][dig-dat]**
-   - **[MiniDisc][dig-md]**
-   - **[Video][dig-vid]**
-   - **[Video-Konferenz][dig-vidkonf]**
+   - [Analoge Audio-Medien][dig-aa]
+   - [CD-DA (Audio-CD)][dig-cdda]
+   - [DAT][dig-dat]
+   - [MiniDisc][dig-md]
+   - [Video][dig-vid]
+   - [Video-Konferenz][dig-vidkonf]
 
 [home]: https://github.com/orc-hfg/resources/wiki/Home
 [db]: https://github.com/orc-hfg/resources/wiki/Database-Systems
