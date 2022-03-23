@@ -1,5 +1,5 @@
-Our current best candidate is [Madek](Madek).
+Unser best candidate ist [Madek](Madek).
 
-In our research we came across [various similar systems](Database-Various), each sets a different focus. 
+Bei unserer Recherche haben wir [ähnliche Systeme](Database-Various) gefunden, die jeweils einen eigenen Schwerpunkt setzen.
 
-Worth mentioning is also the [Research Catalogue](Research-Catalogue) beacause it's not only a database system but a whole network (in the field of artistic research).
+Besonders erwähnenswert ist der [Reserach Catalogue](Research-Catalogue), da er nicht nur ein Datenbanksystem, sondern ein ganzes Netzwerk (im Bereich der künstlerischen Forschung) darstellt.
