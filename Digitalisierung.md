@@ -26,6 +26,10 @@ Creighton Barrett, Domenic Rosativ
 2017 Dalhousie University, Dalhousi Libraries, Halifax, Canada  
 [digital-archives-collection-assessment-report.pdf](digital-archives-collection-assessment-report.pdf)
 
+**KB Research**  
+Research at the National Library of the Netherlands  
+http://blog.kbresearch.nl/category/digital-preservation/
+
 **International Association of Sound and Audiovisual Archives (IASA)**  
 IASA publishes in hard copy and electronically a range of standards, guidelines, databases, newsletters and journals.  
 https://www.iasa-web.org/iasa-publications
