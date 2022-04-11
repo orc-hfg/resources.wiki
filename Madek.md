@@ -121,6 +121,15 @@ https://github.com/Madek/Madek
 **Release info**  
 https://medienarchiv.zhdk.ch/release
 
+**Robuste Architektur**  
+Ruby on Rails, Clujure API, PostgreSQL-Datenbank  
+https://madek.readthedocs.io/en/latest/architecture/
+
+**Ruby-Version**  
+Stand April 2022: 2.7.2 (2020-10-02)  
+https://github.com/Madek/Madek/blob/master/.ruby-version  
+https://www.ruby-lang.org/en/downloads/releases/
+
 **Future development**  
 ZHdK's focus in developing Madek is on archive and long-term storage, see this current GitHub-project:  
 
