@@ -22,7 +22,8 @@ https://digihistory.de/tools/
 
 ### Open Source Software Toolkits for the Arts (OSSTA): a Convening
 
-`Birk Weiberg`  Report on a convening on Open-Source Software Toolkits for the Arts (OSSTA), Minneapolis, June 2–3, 2018.
+`Birk Weiberg`  Report on a convening on Open-Source Software Toolkits for the Arts (OSSTA), Minneapolis, June 2–3, 2018.  
+
 ![](ossta.jpg)
 https://github.com/CreativeInquiry/OSSTA-Report
 
