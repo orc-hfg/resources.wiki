@@ -129,8 +129,6 @@ https://www.are.na/
 
 &nbsp;
 
----
-
 &nbsp;
 
 &nbsp;
@@ -188,7 +186,7 @@ https://en.wikipedia.org/wiki/Fedora_Commons
 ### Islandora
 https://islandora.ca/
 
-Open source digital asset management based on Fedora Commons, Drupalbased on Fedora Commons, Drupal  
+Open source digital asset management based on Fedora Commons, Drupal
 https://en.wikipedia.org/wiki/Islandora
 
 &nbsp;
@@ -207,8 +205,6 @@ https://samvera.org/
 Open-source digital repository software product. Samvera main components are Fedora Commons, Solr, Blacklight, and HydraHead (a Ruby on Rails plugin and gem, respectively).
 
 &nbsp;
-
----
 
 &nbsp;
 
