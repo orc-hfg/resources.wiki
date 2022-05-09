@@ -13,6 +13,10 @@ https://www.mediawiki.org/wiki/Wikibase/Installation
 the free knowledge base with 97,660,618 data items that anyone can edit.  
 https://www.wikidata.org/wiki/Q896116
 
+### Semantic MediaWiki
+Semantic MediaWiki (SMW) is a free, open-source extension to MediaWiki – the wiki software that powers Wikipedia – that lets you store and query data within the wiki's pages.  
+https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki
+
 &nbsp;
 
 ## Kitodo
