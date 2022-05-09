@@ -33,3 +33,17 @@ http://blog.kbresearch.nl/category/digital-preservation/
 ### International Association of Sound and Audiovisual Archives (IASA)
 IASA publishes in hard copy and electronically a range of standards, guidelines, databases, newsletters and journals.  
 https://www.iasa-web.org/iasa-publications
+
+&nbsp;
+
+## Tools
+
+**OCR: PDF Online**  
+https://tools.pdf24.org/de/pdf-text-erkennen  
+
+**OCR: Tools for Extracting Data and Text from PDFs - A Review (2016)**  
+https://okfnlabs.org/blog/2016/04/19/pdf-tools-extract-text-and-data-from-pdfs.html
+
+**Sammlung von Tools und Workflows...**  
+...mit denen sich typische Aufgaben in der Digital History erledigen lassen.  
+https://digihistory.de/tools/

@@ -13,13 +13,6 @@ Eine Publikation des Internet & Gesellschaft Collaboratory e.V.
 
 &nbsp;
 
-### Sammlung von Tools und Workflows...
-...mit denen sich typische Aufgaben in der Digital History erledigen lassen.  
-![](digitalhistory.de.jpg)
-https://digihistory.de/tools/
-
-&nbsp;
-
 ### Open Source Software Toolkits for the Arts (OSSTA): a Convening
 
 `Birk Weiberg`  Report on a convening on Open-Source Software Toolkits for the Arts (OSSTA), Minneapolis, June 2–3, 2018.  
