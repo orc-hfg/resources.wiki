@@ -7,7 +7,6 @@ https://www.mediawiki.org/wiki/Manual:What_is_MediaWiki%3F
 
 ### Wikibase
 Wikibase is a MediaWiki extension (and a suite of associated software) that lets you store, manage and access structured data. It's also the software that powers Wikidata.  
-![](wikibase.jpg)
 https://www.mediawiki.org/wiki/Wikibase/Installation
 
 ### Wikidata
