@@ -216,6 +216,9 @@ Open-source digital repository software product. Samvera main components are Fed
 
 ## Misc
 
+### Was ist ein Repositorium? Inkl. Verzeichnisse für Software  
+https://www.forschungsdaten.info/themen/veroeffentlichen-und-archivieren/repositorien/
+
 ### A list of repository software
 https://www.forschungsdaten.org/index.php/Repository_Software
 
