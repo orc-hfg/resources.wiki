@@ -32,3 +32,7 @@ https://www.ica.org/en/records-in-contexts-ric-a-standard-for-archival-descripti
 Lightweight Information Describing Objects  
 XML-Schema zum Austausch und Harvesten von Metadaten von Museums- und Sammlungsobjekten  
 https://de.wikipedia.org/wiki/Lightweight_Information_Describing_Objects
+
+## Nestor
+Network of expertise in long-term storage of digital resources in Germany.
+https://www.langzeitarchivierung.de/Webs/nestor/EN/nestor/Ueber_uns/ueber_uns_node.html

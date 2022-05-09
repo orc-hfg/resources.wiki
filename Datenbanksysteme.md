@@ -1,3 +1,21 @@
+## MediaWiki
+MediaWiki is a free server-based wiki software, licensed under the GNU General Public License (GPL). It's designed to serve a website that gets millions of hits per day.
+
+You probably know Wikipedia, the free encyclopedia. MediaWiki is the software on which Wikipedia is built.   
+![](mediawiki.jpg)
+https://www.mediawiki.org/wiki/Manual:What_is_MediaWiki%3F  
+
+### Wikibase
+Wikibase is a MediaWiki extension (and a suite of associated software) that lets you store, manage and access structured data. It's also the software that powers Wikidata.  
+![](wikibase.jpg)
+https://www.mediawiki.org/wiki/Wikibase/Installation
+
+### Wikidata
+the free knowledge base with 97,660,618 data items that anyone can edit.  
+https://www.wikidata.org/wiki/Q896116
+
+&nbsp;
+
 ## Kitodo
 
 **Kitodo – Key to digital objects** ist eine quelloffene Softwaresuite für die Digitalisierung von Kulturgut in großen wie kleinen Bibliotheken, Archiven, Museen und Dokumentationszentren. 
@@ -203,6 +221,13 @@ Probably too complex for our usecase.
 https://samvera.org/
 
 Open-source digital repository software product. Samvera main components are Fedora Commons, Solr, Blacklight, and HydraHead (a Ruby on Rails plugin and gem, respectively).
+
+&nbsp;
+
+### Prometheus (Bildarchiv)
+Das verteilte digitale Bildarchiv für Forschung und Lehre ist eine webbasierte Bildersammlung mit über 2 Millionen Bilddateien zur Kunst und Archäologie. Sie wendet sich primär an Wissenschaftler und Studierende in den kulturhistorischen Fächern, insbesondere an Fachvertreter der Kunstgeschichte und der Klassischen Archäologie.  
+https://prometheus-bildarchiv.de/  
+https://de.wikipedia.org/wiki/Prometheus_(Bildarchiv)
 
 &nbsp;
 
