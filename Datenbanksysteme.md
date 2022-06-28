@@ -152,16 +152,6 @@ https://www.are.na/
 
 &nbsp;
 
-## 4Culture Linked Open Data Working Group
-
-Verglichen bzw. genannt werden Omeka S, Research Space, WikiBase, WissKI , ConedaKOR , Arches, Fedora/ Islandora, OpenAtlas, Semantic MediaWiki, VocBench/ VocBench Custom Forms, AtomGraph - Linked Data Hub, Jekyll-RDF, Nodegoat.  
-
-[Vergleichstabelle (XLSX)](4culture_rdms-omparison.xlsx)
-
-&nbsp;
-
-&nbsp;
-
 ## Less interesting for us
 
 ### GAMS
