@@ -36,3 +36,6 @@ https://de.wikipedia.org/wiki/Lightweight_Information_Describing_Objects
 ## Nestor
 Network of expertise in long-term storage of digital resources in Germany.
 https://www.langzeitarchivierung.de/Webs/nestor/EN/nestor/Ueber_uns/ueber_uns_node.html
+
+**Eine kleine Enzyklopädie der digitalen Langzeitarchivierung (nestor-Handbuch)**  
+http://www.nestor.sub.uni-goettingen.de/handbuch/index.php
