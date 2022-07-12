@@ -146,5 +146,5 @@ https://github.com/Madek/Madek/projects/11
 &nbsp; 
 
 ## Server set-up
-Setting up a Madek server uses ansible. See for more datails:  
+Setting up a Madek server is not trivial. It uses ansible. See for more datails:  
 https://github.com/Madek/madek-instance
