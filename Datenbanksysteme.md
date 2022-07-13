@@ -21,6 +21,7 @@ https://www.angewandtekunstgeschichte.net/forschung/image-platform-for-open-art-
 Fragen:  
 - es gibt kein explizites Archiv-Modul. Werden Archiv-Standards eigehalten?
 - kann das System von anderen Institutionen genutzt werden? Wenn ja, wie und unter welchen Bedingungen? Existiert eine SaaS-Lösung?
+- gibt es eine Community?
 
 Tutorial Videos:  
 https://www.youtube.com/channel/UC3OLbYXhaClx8mRu1lRqWEQ/videos
