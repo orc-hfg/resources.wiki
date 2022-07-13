@@ -1,9 +1,43 @@
+## base
+> Innovative Lösungen, die Kunst und Wissenschaft, Forschung und Lehre digital unterstützen.
+
+Entwickelt von der Angewandten, Wien. Aggregator bzw. Plattform mit verschiedenen Tools: Lehre & Studium, Portfolio, Bilddatenbank, Recherche. Integriert: Cloud, Chat, Meet. In Entwicklung: Showroom, Manage. Geplant: Booking, Renting, Lehre. (Stand: Juli 20200)  
+
+`Python` `django` `Vue` `Apache 2.0 license`
+
+https://base.uni-ak.ac.at/about/
+
+![](base-1.jpg)
+
+Der „Recherche“-Teil bindet Normdatenbanken ein: Getty Art & Architecture Thesaurus, GND, European Art Net.  
+Die Bilddatenbank ist Resultat eines gemeinsamen Forschungsprojekts verschiedener österreichischer Institutionen.  
+https://imageplus.at/  
+https://www.angewandtekunstgeschichte.net/forschung/image-platform-for-open-art-education
+
+Fragen:  
+- es gibt kein explizites Archiv-Modul. Werden Archiv-Standards eigehalten?
+- kann das System von anderen Institutionen genutzt werden? Wenn ja, wie und unter welchen Bedingungen? Existiert eine SaaS-Lösung?
+
+Tutorial Videos:  
+https://www.youtube.com/channel/UC3OLbYXhaClx8mRu1lRqWEQ/videos
+
+GitHub:  
+https://github.com/orgs/base-angewandte/repositories
+
+Backend documentation:  
+https://portfolio-backend.readthedocs.io/en/latest/index.html
+
+&nbsp;
+
 ## MediaWiki
 MediaWiki is a free server-based wiki software, licensed under the GNU General Public License (GPL). It's designed to serve a website that gets millions of hits per day.
 
-You probably know Wikipedia, the free encyclopedia. MediaWiki is the software on which Wikipedia is built.   
-![](mediawiki.jpg)
+You probably know Wikipedia, the free encyclopedia. MediaWiki is the software on which Wikipedia is built.
+
 https://www.mediawiki.org/wiki/Manual:What_is_MediaWiki%3F  
+
+![](mediawiki.jpg)
+
 
 ### Wikibase
 Wikibase is a MediaWiki extension (and a suite of associated software) that lets you store, manage and access structured data. It's also the software that powers Wikidata.  
