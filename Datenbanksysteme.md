@@ -189,7 +189,7 @@ https://www.are.na/
 
 &nbsp;
 
-### GAMS
+## GAMS
 Geisteswissenschaftliches Asset Management System  
 https://gams.uni-graz.at/
 
@@ -197,7 +197,7 @@ GAMS ist ein OAIS-konformes Asset Management System zur Verwaltung, Publikation 
 
 &nbsp;
 
-### RADAR 
+## RADAR 
 https://radar.products.fiz-karlsruhe.de/  
 https://radar.products.fiz-karlsruhe.de/de/radarabout/radar-testsystem
 
@@ -211,14 +211,14 @@ https://radar.products.fiz-karlsruhe.de/de/radarsupport/videotutorials#datenpake
 
 &nbsp;
 
-### Medien-Repositorium HU Berlin
+## Medien-Repositorium HU Berlin
 https://medien.hu-berlin.de/
 
 Medien-Repositorium zum speichern, verwalten, ordnen und freigeben von Medien-Dateien. Web-offene Präsentationen sind ebenso möglich wie kollaboratives Arbeiten in geschlossenen Arbeitsgruppen. Das Medien-Repositorium hilft sowohl kleineren Teams als auch größeren Forschungsprojekten bei der Verwaltung von Medienbeständen und deren nachhaltiger Sicherung.
 
 &nbsp;
 
-### DSpace
+## DSpace
 https://duraspace.org/dspace/
 
 DSpace is an open source repository software package typically used for creating open access repositories for scholarly and/or published digital content. 
@@ -230,7 +230,7 @@ https://wiki.lyrasis.org/display/DSDOC7x/Installing+DSpace
 
 &nbsp;
 
-### Fedora
+## Fedora
 https://duraspace.org/fedora/
 
 Fedora is the flexible, modular, open source repository platform with native linked data support.  
@@ -238,7 +238,7 @@ https://en.wikipedia.org/wiki/Fedora_Commons
 
 &nbsp;
 
-### Islandora
+## Islandora
 https://islandora.ca/
 
 Open source digital asset management based on Fedora Commons, Drupal
@@ -246,7 +246,7 @@ https://en.wikipedia.org/wiki/Islandora
 
 &nbsp;
 
-### Invenio
+## Invenio
 https://inveniosoftware.org/products/framework/
 
 Open Source framework for large-scale digital repositories. Science context.  
@@ -254,21 +254,21 @@ Probably too complex for our usecase.
 
 &nbsp;
 
-### Samvera
+## Samvera
 https://samvera.org/
 
 Open-source digital repository software product. Samvera main components are Fedora Commons, Solr, Blacklight, and HydraHead (a Ruby on Rails plugin and gem, respectively).
 
 &nbsp;
 
-### Prometheus (Bildarchiv)
+## Prometheus (Bildarchiv)
 Das verteilte digitale Bildarchiv für Forschung und Lehre ist eine webbasierte Bildersammlung mit über 2 Millionen Bilddateien zur Kunst und Archäologie. Sie wendet sich primär an Wissenschaftler und Studierende in den kulturhistorischen Fächern, insbesondere an Fachvertreter der Kunstgeschichte und der Klassischen Archäologie.  
 https://prometheus-bildarchiv.de/  
 https://de.wikipedia.org/wiki/Prometheus_(Bildarchiv)
 
 &nbsp;
 
-### EASYDB
+## EASYDB
 https://www.programmfabrik.de/easydb/easydb-university-diathek/
 
 Digitale Bilddatenbank Software für den Bereich Forschung und Lehre.  
