@@ -9,7 +9,8 @@ https://base.uni-ak.ac.at/about/
 
 ![](base-1.jpg)
 
-Der „Recherche“-Teil bindet externe Datenbanken ein: Getty Art & Architecture Thesaurus, GND, European Art Net.  
+Der „Recherche“-Teil bindet externe Datenbanken ein: Getty Art & Architecture Thesaurus, GND, European Art Net.
+
 Die Bilddatenbank ist Resultat eines kooperativen Forschungsprojekts.  
 https://imageplus.at/  
 https://www.angewandtekunstgeschichte.net/forschung/image-platform-for-open-art-education
