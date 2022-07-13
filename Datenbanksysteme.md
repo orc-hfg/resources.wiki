@@ -1,6 +1,4 @@
 ## base
-> Innovative Lösungen, die Kunst und Wissenschaft, Forschung und Lehre digital unterstützen.
-
 Entwickelt von der Angewandten, Wien. Aggregator bzw. Plattform mit verschiedenen Tools (Stand: Juli 2022): 
 - Lehre & Studium, Portfolio, Bilddatenbank, Recherche.  
 - integrierte externe Module: Cloud, Chat, Meet.  
