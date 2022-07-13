@@ -40,3 +40,17 @@ Auf dem Industrieareal im Sittertal bei St.Gallen befindet sich die Stiftung Sit
 ![](sitterwerk.jpg)
 https://www.sitterwerk.ch/De/Stiftung  
 https://materialarchiv.ch/de/vacuum/s=index
+
+&nbsp;
+
+### Was ist ein Repositorium? Inkl. Verzeichnisse für Software  
+https://www.forschungsdaten.info/themen/veroeffentlichen-und-archivieren/repositorien/
+
+### A list of repository software
+https://www.forschungsdaten.org/index.php/Repository_Software
+
+
+### List of collections management systems
+https://collectionstrust.org.uk/software/
+
+This list is more for inspiration. For us, the solutions listed are probably not suitable. They are not so much work platforms or asset management systems for multiple users like Madek, but management software for museum collections.

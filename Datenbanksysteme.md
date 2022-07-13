@@ -189,10 +189,6 @@ https://www.are.na/
 
 &nbsp;
 
-&nbsp;
-
-## Less interesting for us
-
 ### GAMS
 Geisteswissenschaftliches Asset Management System  
 https://gams.uni-graz.at/
@@ -271,24 +267,6 @@ https://prometheus-bildarchiv.de/
 https://de.wikipedia.org/wiki/Prometheus_(Bildarchiv)
 
 &nbsp;
-
-&nbsp;
-
-&nbsp;
-
-## Misc
-
-### Was ist ein Repositorium? Inkl. Verzeichnisse für Software  
-https://www.forschungsdaten.info/themen/veroeffentlichen-und-archivieren/repositorien/
-
-### A list of repository software
-https://www.forschungsdaten.org/index.php/Repository_Software
-
-
-### List of collections management systems
-https://collectionstrust.org.uk/software/
-
-This list is more for inspiration. For us, the solutions listed are probably not suitable. They are not so much work platforms or asset management systems for multiple users like Madek, but management software for museum collections.
 
 ### EASYDB
 https://www.programmfabrik.de/easydb/easydb-university-diathek/
