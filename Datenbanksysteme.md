@@ -1,7 +1,12 @@
 ## base
 > Innovative Lösungen, die Kunst und Wissenschaft, Forschung und Lehre digital unterstützen.
 
-Entwickelt von der Angewandten, Wien. Aggregator bzw. Plattform mit verschiedenen Tools: Lehre & Studium, Portfolio, Bilddatenbank, Recherche. Integriert: Cloud, Chat, Meet. In Entwicklung: Showroom, Manage. Geplant: Booking, Renting, Lehre. (Stand: Juli 20200)  
+Entwickelt von der Angewandten, Wien. Aggregator bzw. Plattform mit verschiedenen Tools (Stand: Juli 2022): 
+- Lehre & Studium, Portfolio, Bilddatenbank, Recherche.  
+- integrierte externe Module: Cloud, Chat, Meet.  
+- in der Entwicklung: Showroom, Manage.  
+- geplant: Booking, Renting, Lehre.  
+
 
 `Python` `django` `Vue` `Apache 2.0 license`
 
