@@ -116,7 +116,7 @@ https://wiki.zhdk.ch/medienarchiv/doku.php?id=projektschaufenster
 
 ## Active development
 
-Madek is open source software, developed on GitHub:  
+**GitHub**  
 https://github.com/Madek/Madek 
 
 **Release info**  
