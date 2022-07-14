@@ -84,8 +84,6 @@ https://medienarchiv.zhdk.ch/api/browser/
 GraphQL API – experimental, work in progress:  
 https://github.com/Madek/madek-graphql-api
 
-&nbsp;
-
 ### Example Usage: ZHdK Studienprojekte
 This area of the ZHdK-website features content from Madek, pulled via API:  
 https://www.zhdk.ch/studienprojekte
