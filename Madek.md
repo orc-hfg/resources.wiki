@@ -118,17 +118,19 @@ https://wiki.zhdk.ch/medienarchiv/doku.php?id=projektschaufenster
 
 ## Active development
 
-### GitHub  `GPL-3.0 license`  
+### GitHub
+`GPL-3.0 license`  
 https://github.com/Madek/Madek 
 
 ### Release info  
 https://medienarchiv.zhdk.ch/release
 
-### Architektur  `PostgreSQL` `Ruby on Rails` `Clojure`  
+### Architektur  
+`PostgreSQL` `Ruby on Rails` `Clojure`  
 https://madek.readthedocs.io/en/latest/architecture/
 
 ### Ruby-Version (Stand April 2022)  
-2.7.2 (2020-10-02)   
+`2.7.2 (2020-10-02)`   
 https://github.com/Madek/Madek/blob/master/.ruby-version  
 https://www.ruby-lang.org/en/downloads/releases/
 
@@ -142,5 +144,6 @@ https://github.com/Madek/Madek/projects/11
 &nbsp; 
 
 ## Server set-up
-Setting up a Madek server is not trivial. It uses ansible. See for more datails:  
+`Ansible`  
+Setting up a Madek server is not trivial. See for more datails:  
 https://github.com/Madek/madek-instance
