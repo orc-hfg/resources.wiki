@@ -73,7 +73,7 @@ https://doku.madek.ch/
 
 ## API
 
-Madek features a REST API that returns JSON / JSON-ROA.
+`REST API` `JSON/JSON-ROA`
 
 API documentation:  
 https://medienarchiv.zhdk.ch/api/docs/
