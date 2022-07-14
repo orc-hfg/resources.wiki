@@ -123,7 +123,7 @@ https://github.com/Madek/Madek
 ### Release info  
 https://medienarchiv.zhdk.ch/release
 
-### Architektur  
+### Architecture  
 `PostgreSQL` `Ruby on Rails` `Clojure`  
 https://madek.readthedocs.io/en/latest/architecture/
 
