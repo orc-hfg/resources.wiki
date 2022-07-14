@@ -2,6 +2,8 @@
 
 `PostgreSQL` `Ruby on Rails` `Clojure` `GPL-3.0 license`
 
+## Links 
+
 General Information and links (ZHdK):  
 https://www.zhdk.ch/miz/archive-1387/madek/madek-software
 
@@ -116,30 +118,26 @@ https://wiki.zhdk.ch/medienarchiv/doku.php?id=projektschaufenster
 
 ## Active development
 
-**GitHub**  
+#### GitHub  `GPL-3.0 license`  
 https://github.com/Madek/Madek 
 
-**Release info**  
+#### Release info  
 https://medienarchiv.zhdk.ch/release
 
-**Robuste Architektur**  
-Ruby on Rails, Clujure API, PostgreSQL-Datenbank  
+#### Architektur  `PostgreSQL` `Ruby on Rails` `Clojure`  
 https://madek.readthedocs.io/en/latest/architecture/
 
-**Ruby-Version**  
-Stand April 2022: 2.7.2 (2020-10-02)  
+#### Ruby-Version (Stand April 2022)  
+2.7.2 (2020-10-02)   
 https://github.com/Madek/Madek/blob/master/.ruby-version  
 https://www.ruby-lang.org/en/downloads/releases/
 
-**Future development**  
-ZHdK's focus in developing Madek is on archive and long-term storage, see this current GitHub-project:  
-https://github.com/Madek/Madek/projects/11
+#### Future development  
+Our (HfG Karlsruhe) focus in developing Madek in on aspect of the media platform like input-API, interface, modularization.  
+https://github.com/orc-hfg/resources/tree/main/Infrastruktur/Madek-Entwicklung
 
-> **Langzeitarchiv**  
-> Erweiterung von Madek um wichtige Funktionen für Langzeitarchiv
-> - Userverwaltung
-> - Zugangsregelungen
-> - Datensicherheit
+ZHdK develops aspects of archival software and long-term storage:  
+https://github.com/Madek/Madek/projects/11
 
 &nbsp; 
 
