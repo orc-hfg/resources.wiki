@@ -4,26 +4,27 @@ Madek is a media archival, management and sharing system that can archive video,
 
 It uses `PostgreSQL` database and is written in `Ruby on Rails` and `Clojure`.
 
-Madek-instance of ZHdK  
-http://medienarchiv.zhdk.ch
-
-Information and links to documentation etc.:  
+General Information and links (ZHdK):  
 https://www.zhdk.ch/miz/archive-1387/madek/madek-software
 
-### Links
-
-User-oriented overview:  
+User-oriented overview (ZHdK):  
 https://doku.madek.ch/
 
-Support, tutorials  
+User support, tutorials (ZHdK):  
 https://wiki.zhdk.ch/medienarchiv/doku.php
 
 Technical documentation:  
 https://madek.readthedocs.io/en/latest/
 
+Further technical information:  
+[&darr; Active development](#Active-development)
+
 &nbsp;
 
 ## How it works
+
+Madek-instance of HfG Karlsruhe  
+https://madek.hfg-karlsruhe.de
 
 ![](madek_home.jpg)
 
@@ -134,7 +135,6 @@ https://www.ruby-lang.org/en/downloads/releases/
 
 **Future development**  
 ZHdK's focus in developing Madek is on archive and long-term storage, see this current GitHub-project:  
-
 https://github.com/Madek/Madek/projects/11
 
 > **Langzeitarchiv**  
