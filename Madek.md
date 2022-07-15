@@ -16,8 +16,8 @@ https://wiki.zhdk.ch/medienarchiv/doku.php
 Technical documentation:  
 https://madek.readthedocs.io/en/latest/
 
-Further technical information:  
-[&darr; Active development](#Active-development)
+Further technical details:  
+[&darr; Technical details](#Technical-details)
 
 &nbsp;
 
@@ -114,7 +114,17 @@ https://wiki.zhdk.ch/medienarchiv/doku.php?id=projektschaufenster
 
 &nbsp;
 
-## Active development
+## Technical details
+
+### Main technologies currently used in the project
+- Relational DB PostgreSQL
+- JVM
+- Clojure
+- REST and GraphQL
+- Ruby on Rails (rather legacy status)
+- Ansible
+- React
+- ClojureScript with Reagent 
 
 ### GitHub
 `GPL-3.0 license`  
