@@ -78,7 +78,7 @@ https://www.youtube.com/channel/UCMLGI7CaXxwJ8TisNAIpnuw
 
 ## Swiss Archive of the Performing Arts<br>SAPA Foundation
 
-`Birk Weiberg` `ZHdK`  
+`ZHdK` `Birk Weiberg` 
 
 > The SAPA Foundation collects, documents, archives, preserves and disseminates works from the field of the performing arts (dance, theatre, performance art, etc.) produced in Switzerland, associated with Switzerland or important to it. All these documents form the Helvetica of the performing arts. In the performing-arts.ch database, information about SAPA's archival holdings and about the performing arts in Switzerland will be successively made available as Linked Data. Both the data and the interfaces are continually being expanded to provide new ways of searching and interacting with the archive collections.
 
