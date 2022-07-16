@@ -1,12 +1,12 @@
 ## base
+
+`Python` `django` `Vue` `Apache 2.0 license`
+
 Entwickelt von der Angewandten, Wien. Aggregator bzw. Plattform mit verschiedenen Tools (Stand: Juli 2022): 
 - Lehre & Studium, Portfolio, Bilddatenbank, Recherche.  
 - integrierte externe Module: Cloud, Chat, Meet.  
 - in der Entwicklung: Showroom, Manage.  
 - geplant: Booking, Renting, Lehre.  
-
-
-`Python` `django` `Vue` `Apache 2.0 license`
 
 https://base.uni-ak.ac.at/about/
 
@@ -60,7 +60,7 @@ https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki
 
 ## Kitodo
 
-**Kitodo – Key to digital objects** ist eine quelloffene Softwaresuite für die Digitalisierung von Kulturgut in großen wie kleinen Bibliotheken, Archiven, Museen und Dokumentationszentren. 
+> Kitodo – Key to digital objects ist eine quelloffene Softwaresuite für die Digitalisierung von Kulturgut in großen wie kleinen Bibliotheken, Archiven, Museen und Dokumentationszentren. 
 
 Verschiedene Module mit offenen Schnittstellen unterstützen die Produktion, Präsentation und Archivierung digitaler Objekte. Die Software ist flexibel für unterschiedlichste Digitalisierungsstrategien und skalierbare Geschäftsmodelle einsetzbar – für Inhouse-Projekte, reine Firmendienstleistungen oder Mischformen. 
 
@@ -77,9 +77,10 @@ https://www.youtube.com/channel/UCMLGI7CaXxwJ8TisNAIpnuw
 &nbsp;
 
 ## Swiss Archive of the Performing Arts<br>SAPA Foundation
-`Birk Weiberg`  
 
-The SAPA Foundation collects, documents, archives, preserves and disseminates works from the field of the performing arts (dance, theatre, performance art, etc.) produced in Switzerland, associated with Switzerland or important to it. All these documents form the Helvetica of the performing arts. In the performing-arts.ch database, information about SAPA's archival holdings and about the performing arts in Switzerland will be successively made available as Linked Data. Both the data and the interfaces are continually being expanded to provide new ways of searching and interacting with the archive collections.
+`Birk Weiberg` `ZHdK`  
+
+> The SAPA Foundation collects, documents, archives, preserves and disseminates works from the field of the performing arts (dance, theatre, performance art, etc.) produced in Switzerland, associated with Switzerland or important to it. All these documents form the Helvetica of the performing arts. In the performing-arts.ch database, information about SAPA's archival holdings and about the performing arts in Switzerland will be successively made available as Linked Data. Both the data and the interfaces are continually being expanded to provide new ways of searching and interacting with the archive collections.
 
 ![](sapa.jpg)
 
@@ -94,6 +95,26 @@ https://github.com/sapa
 
 Made with Metaphactory  
 https://metaphacts.com/
+
+&nbsp;
+
+## Dialogical Repository
+
+`e-learning` `ZHdK` `Daniel Späti` `Susanne Schumacher` 
+
+> The Dialogical Repository is a living online archive and interactive resource for faculty and students of Shared Campus where learning and teaching materials, texts or artistic references, case studies, tools and tips can be deposited, shared, commented, discussed and re-contextualised. It fosters location-independent study and online teaching and helps us building up and providing sustainable knowledge along the SC themes.
+
+![](dialogical-repository.jpg)
+
+&nbsp;
+
+## Research Video im Format Modcast
+
+`ZHdK` `Gunter Lösel` `Susanne Schumacher`
+
+> Das Projekt basiert auf einem 4-jährigen, SNF Forschungsprojekt, das es ermöglicht, Videos, Texte sowie weitere Elemente in eine intuitiv navigierbare und langfristig stabile Publikationsform zu übertragen. Die «letzte Meile» dieses Projektes verwirklicht die langfristige Archivierung und niederschwellige Zugänglichkeit.
+
+![](reserach-video.jpg)
 
 &nbsp;
 
@@ -117,7 +138,7 @@ https://www.researchcatalogue.net/view/273532/273533/
 Guide  
 https://guide.researchcatalogue.net/
 
-See also  
+ORC-resource  
 https://github.com/orc-hfg/ressources/wiki/Research-Catalogue
 
 &nbsp;
