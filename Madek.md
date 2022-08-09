@@ -146,6 +146,8 @@ https://www.ruby-lang.org/en/downloads/releases/
 Our (HfG Karlsruhe) focus in developing Madek in on aspect of the media platform like input-API, interface, modularization.  
 https://github.com/orc-hfg/resources/tree/main/Infrastruktur/Madek-Entwicklung
 
+ZHdK develops aspects of archival software and long-term storage.
+
 &nbsp; 
 
 ## Server set-up
