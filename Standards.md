@@ -43,7 +43,8 @@ https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#section-3
 ### Visual Resources Association Core (VRA Core)
 > Visual Resources Association provides a categorical organization for the description of works of visual culture as well as the images that document them. 
 
-https://de.wikipedia.org/wiki/VRA_Core
+https://de.wikipedia.org/wiki/VRA_Core  
+http://www.loc.gov/standards/vracore/schemas.html
 
 ### Categories for the Description of Works of Art (CDWA)
 > A conceptual framework for describing and accessing information about works of art, architecture, and other material culture. 
