@@ -1,3 +1,41 @@
+## Projects, conferences, etc.
+
+### 2nd Summit on New Media Art Archiving
+June 10 to 11 2022 in Barcelona
+
+https://isea2022.isea-international.org/event/2nd-summit-on-new-media-art-archiving/
+
+### teixidora
+> Teixidora (the weaver) is an informative, participatory initiative to collect knowledge generated in talks and events, sharing documentation, exploring connections, relating debates and activity among each other and mapping actors (in general in the technical field) and the topics that intersect, with an emphasis on ethical and emancipating perspective. 
+
+https://www.teixidora.net/wiki/
+![](sonstiges_teixidora.jpg)
+
+
+### Archiving the Unarchivable – Das Unarchivierbare archivieren (Konferenz 2018)
+> In view of the future documenta Institute and on the occasion of current developments in restoration and conservation science, the documenta archiv is organizing an international conference.
+
+[https://www.documenta-archiv.de/](https://www.documenta-archiv.de/de/aktuell/termine/1362/konferenz-archiving-the-unarchivable-das-unarchivierbare-archivieren)
+![](documenta-konferenz.jpg)
+
+
+### Sitterwerk & Materialarchiv
+> Auf dem Industrieareal im Sittertal bei St.Gallen befindet sich die Stiftung Sitterwerk mit ihrer Kunstbibliothek, dem Werkstoffarchiv und dem Atelierhaus in unmittelbarer Nachbarschaft zum Kesselhaus Josephsohn, zur Kunstgiesserei und zum Fotolabor. In diesem Netzwerk durchdringen und bereichern sich die Erforschung, Erhaltung und Vermittlung von Kunst und Handwerk in vielfältiger Weise.  
+
+https://www.sitterwerk.ch/De/Stiftung  
+https://materialarchiv.ch/de/vacuum/s=index
+![](sitterwerk.jpg)
+
+### Computersignale. Kunst und Biologie im Zeitalter ihres digitalen Experimentierens II
+
+`Birk Weiberg` Institute for Contemporary Art Research (IFCAR)
+
+> Die seit 2012 bestehende interdisziplinäre Forschungskooperation Computersignale untersucht [...] Aspekte der Herstellung und Verarbeitung von Daten in den Biowissenschaften. [...]
+
+https://www.zhdk.ch/forschungsprojekt/computersignale-544365
+
+&nbsp;
+
 
 ## Resources
 
@@ -28,32 +66,6 @@ https://github.com/CreativeInquiry/OSSTA-Report
 
 ![](sonstiges_ossta.jpg)
 
-&nbsp;
-
-## Projects, conferences, etc.
-
-### teixidora
-> Teixidora (the weaver) is an informative, participatory initiative to collect knowledge generated in talks and events, sharing documentation, exploring connections, relating debates and activity among each other and mapping actors (in general in the technical field) and the topics that intersect, with an emphasis on ethical and emancipating perspective. 
-
-https://www.teixidora.net/wiki/
-![](sonstiges_teixidora.jpg)
-
-
-### Archiving the Unarchivable – Das Unarchivierbare archivieren (Konferenz 2018)
-> In view of the future documenta Institute and on the occasion of current developments in restoration and conservation science, the documenta archiv is organizing an international conference.
-
-[https://www.documenta-archiv.de/](https://www.documenta-archiv.de/de/aktuell/termine/1362/konferenz-archiving-the-unarchivable-das-unarchivierbare-archivieren)
-![](documenta-konferenz.jpg)
-
-
-### Sitterwerk & Materialarchiv
-> Auf dem Industrieareal im Sittertal bei St.Gallen befindet sich die Stiftung Sitterwerk mit ihrer Kunstbibliothek, dem Werkstoffarchiv und dem Atelierhaus in unmittelbarer Nachbarschaft zum Kesselhaus Josephsohn, zur Kunstgiesserei und zum Fotolabor. In diesem Netzwerk durchdringen und bereichern sich die Erforschung, Erhaltung und Vermittlung von Kunst und Handwerk in vielfältiger Weise.  
-
-https://www.sitterwerk.ch/De/Stiftung  
-https://materialarchiv.ch/de/vacuum/s=index
-![](sitterwerk.jpg)
-
-
 ### Was ist ein Repositorium? 
 Übersicht inkl. Verzeichnisse für Software  
 
@@ -70,6 +82,7 @@ This list is more for inspiration. For us, the solutions listed are probably not
 https://collectionstrust.org.uk/software/
 
 &nbsp;
+
 
 ## Design and prototyping tools 
 
