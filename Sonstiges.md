@@ -33,8 +33,7 @@ https://github.com/CreativeInquiry/OSSTA-Report
 ## Projects, conferences, etc.
 
 ### teixidora
-
-Teixidora (the weaver) is an informative, participatory initiative to collect knowledge generated in talks and events, sharing documentation, exploring connections, relating debates and activity among each other and mapping actors (in general in the technical field) and the topics that intersect, with an emphasis on ethical and emancipating perspective. 
+> Teixidora (the weaver) is an informative, participatory initiative to collect knowledge generated in talks and events, sharing documentation, exploring connections, relating debates and activity among each other and mapping actors (in general in the technical field) and the topics that intersect, with an emphasis on ethical and emancipating perspective. 
 
 https://www.teixidora.net/wiki/
 ![](sonstiges_teixidora.jpg)
@@ -47,7 +46,7 @@ https://www.documenta-archiv.de/de/aktuell/termine/1362/konferenz-archiving-the-
 
 
 ### Sitterwerk & Materialarchiv
-Auf dem Industrieareal im Sittertal bei St.Gallen befindet sich die Stiftung Sitterwerk mit ihrer Kunstbibliothek, dem Werkstoffarchiv und dem Atelierhaus in unmittelbarer Nachbarschaft zum Kesselhaus Josephsohn, zur Kunstgiesserei und zum Fotolabor. In diesem Netzwerk durchdringen und bereichern sich die Erforschung, Erhaltung und Vermittlung von Kunst und Handwerk in vielfältiger Weise.  
+> Auf dem Industrieareal im Sittertal bei St.Gallen befindet sich die Stiftung Sitterwerk mit ihrer Kunstbibliothek, dem Werkstoffarchiv und dem Atelierhaus in unmittelbarer Nachbarschaft zum Kesselhaus Josephsohn, zur Kunstgiesserei und zum Fotolabor. In diesem Netzwerk durchdringen und bereichern sich die Erforschung, Erhaltung und Vermittlung von Kunst und Handwerk in vielfältiger Weise.  
 
 https://www.sitterwerk.ch/De/Stiftung  
 https://materialarchiv.ch/de/vacuum/s=index
@@ -74,7 +73,7 @@ https://collectionstrust.org.uk/software/
 ## Design and prototyping tools 
 
 ### Penpot
-Open Source design and prototyping platform meant for cross-domain teams. Non dependent on operating systems, Penpot is web based and works with open web standards (SVG). For all and empowered by the community.
+> Open Source design and prototyping platform meant for cross-domain teams. Non dependent on operating systems, Penpot is web based and works with open web standards (SVG). For all and empowered by the community.
 
 https://penpot.app/
 
@@ -82,7 +81,7 @@ https://penpot.app/
 
 
 ### Wireflow
-Wireflow is free, online and open source tool for creating beautiful user flow prototypes. 
+> Wireflow is free, online and open source tool for creating beautiful user flow prototypes. 
 
 https://wireflow.co/
 
@@ -95,3 +94,15 @@ Online design and prototyping tool
 https://mydraft.cc/
 
 ![](sonstiges_mydraft.jpg)
+
+&nbsp;
+
+## Services
+
+### PONG-Li Studios
+
+> Wissensvermittlung im 21. Jahrhundert bedeutet weit mehr als das Ausstellen von Exponaten mit Texten auf Wandtafeln. Multimediale und interaktive Konzepte können dazu beitragen, dass Museen und Ausstellungen auch weiterhin zu den interessantesten Orten unserer Gesellschaft gehören.
+
+https://pong.li/
+
+![](sonstiges_pong-li.jpg)
