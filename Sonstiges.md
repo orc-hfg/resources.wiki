@@ -3,8 +3,8 @@
 
 ### Verzeichnis der Kunst- und Musikhochschulen in Baden-Württemberg
 
-![](sonstiges_kunsthochschulen-bw.jpg)
 https://mwk.baden-wuerttemberg.de/de/hochschulen-studium/hochschullandschaft/hochschularten/kunst-und-musikhochschulen/
+![](sonstiges_kunsthochschulen-bw.jpg)
 
 
 ### Was bleibt? Nachhaltigkeit der Kultur in der digitalen Welt
@@ -12,16 +12,17 @@ Paul Klimpel, Jürgen Keiper (Hrsg.)
 Eine Publikation des Internet & Gesellschaft Collaboratory e.V.  
 2013  
 
-![](sonstiges_was-bleibt.jpg)
 [was-bleibt-2013.pdf](was-bleibt-2013.pdf)
+![](sonstiges_was-bleibt.jpg)
 
 
 ### Open Source Software Toolkits for the Arts (OSSTA): a Convening
 
 `Birk Weiberg`  Report on a convening on Open-Source Software Toolkits for the Arts (OSSTA), Minneapolis, June 2–3, 2018.  
 
-![](sonstiges_ossta.jpg)
 https://github.com/CreativeInquiry/OSSTA-Report
+
+![](sonstiges_ossta.jpg)
 
 &nbsp;
 
@@ -31,23 +32,23 @@ https://github.com/CreativeInquiry/OSSTA-Report
 
 In 2016, Teixidora collected footage from 504 events that form a series of documentaries. Teixidora facilitates the creation of cartographies of actors that relate to the content generated in events, facilitating reuse and editing. 
 
-![](sonstiges_teixidora.jpg)
 https://www.teixidora.net/wiki/
+![](sonstiges_teixidora.jpg)
 
 
 ### Archiving the Unarchivable – Das Unarchivierbare archivieren (Konferenz 2018)
 
-![](documenta-konferenz.jpg)
 https://www.documenta-archiv.de/de/aktuell/termine/1362/konferenz-archiving-the-unarchivable-das-unarchivierbare-archivieren
+![](documenta-konferenz.jpg)
 
 &nbsp;
 
 ### Sitterwerk & Materialarchiv
 > Auf dem Industrieareal im Sittertal bei St.Gallen befindet sich die Stiftung Sitterwerk mit ihrer Kunstbibliothek, dem Werkstoffarchiv und dem Atelierhaus in unmittelbarer Nachbarschaft zum Kesselhaus Josephsohn, zur Kunstgiesserei und zum Fotolabor. In diesem Netzwerk durchdringen und bereichern sich die Erforschung, Erhaltung und Vermittlung von Kunst und Handwerk in vielfältiger Weise.  
 
-![](sitterwerk.jpg)
 https://www.sitterwerk.ch/De/Stiftung  
 https://materialarchiv.ch/de/vacuum/s=index
+![](sitterwerk.jpg)
 
 
 ### Was ist ein Repositorium? 
