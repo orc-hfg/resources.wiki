@@ -8,13 +8,13 @@ https://mwk.baden-wuerttemberg.de/de/hochschulen-studium/hochschullandschaft/hoc
 
 
 ### Archival Science – International Journal on Recorded Information
-> Special Issue: Challenges and prospects of born-digital and digitized archives in the digital humanities
+Special Issue: Challenges and prospects of born-digital and digitized archives in the digital humanities
 
 [Volume 22, issue 3, September 2022](https://link.springer.com/journal/10502/volumes-and-issues/22-3?utm_source=toc&utm_medium=email&utm_campaign=toc_10502_22_3&utm_content=etoc_springer_20220805)
 
 
 ### Was bleibt? Nachhaltigkeit der Kultur in der digitalen Welt
-> Paul Klimpel, Jürgen Keiper (Hrsg.). Eine Publikation des Internet & Gesellschaft Collaboratory e.V. 2013  
+Paul Klimpel, Jürgen Keiper (Hrsg.). Eine Publikation des Internet & Gesellschaft Collaboratory e.V. 2013  
 
 [was-bleibt-2013.pdf](was-bleibt-2013.pdf)
 <!-- ![](sonstiges_was-bleibt.jpg) -->
@@ -22,7 +22,7 @@ https://mwk.baden-wuerttemberg.de/de/hochschulen-studium/hochschullandschaft/hoc
 
 ### Open Source Software Toolkits for the Arts (OSSTA): a Convening
 
-> `Birk Weiberg`  Report on a convening on Open-Source Software Toolkits for the Arts (OSSTA), Minneapolis, June 2–3, 2018.  
+`Birk Weiberg`  Report on a convening on Open-Source Software Toolkits for the Arts (OSSTA), Minneapolis, June 2–3, 2018.  
 
 https://github.com/CreativeInquiry/OSSTA-Report
 
@@ -34,7 +34,7 @@ https://github.com/CreativeInquiry/OSSTA-Report
 
 ### teixidora
 
-> n 2016, Teixidora collected footage from 504 events that form a series of documentaries. Teixidora facilitates the creation of cartographies of actors that relate to the content generated in events, facilitating reuse and editing. 
+Teixidora (the weaver) is an informative, participatory initiative to collect knowledge generated in talks and events, sharing documentation, exploring connections, relating debates and activity among each other and mapping actors (in general in the technical field) and the topics that intersect, with an emphasis on ethical and emancipating perspective. 
 
 https://www.teixidora.net/wiki/
 ![](sonstiges_teixidora.jpg)
@@ -48,7 +48,7 @@ https://www.documenta-archiv.de/de/aktuell/termine/1362/konferenz-archiving-the-
 &nbsp;
 
 ### Sitterwerk & Materialarchiv
-> Auf dem Industrieareal im Sittertal bei St.Gallen befindet sich die Stiftung Sitterwerk mit ihrer Kunstbibliothek, dem Werkstoffarchiv und dem Atelierhaus in unmittelbarer Nachbarschaft zum Kesselhaus Josephsohn, zur Kunstgiesserei und zum Fotolabor. In diesem Netzwerk durchdringen und bereichern sich die Erforschung, Erhaltung und Vermittlung von Kunst und Handwerk in vielfältiger Weise.  
+Auf dem Industrieareal im Sittertal bei St.Gallen befindet sich die Stiftung Sitterwerk mit ihrer Kunstbibliothek, dem Werkstoffarchiv und dem Atelierhaus in unmittelbarer Nachbarschaft zum Kesselhaus Josephsohn, zur Kunstgiesserei und zum Fotolabor. In diesem Netzwerk durchdringen und bereichern sich die Erforschung, Erhaltung und Vermittlung von Kunst und Handwerk in vielfältiger Weise.  
 
 https://www.sitterwerk.ch/De/Stiftung  
 https://materialarchiv.ch/de/vacuum/s=index
@@ -56,7 +56,7 @@ https://materialarchiv.ch/de/vacuum/s=index
 
 
 ### Was ist ein Repositorium? 
-> Übersicht inkl. Verzeichnisse für Software  
+Übersicht inkl. Verzeichnisse für Software  
 
 https://www.forschungsdaten.info/themen/veroeffentlichen-und-archivieren/repositorien/
 
@@ -66,16 +66,16 @@ https://www.forschungsdaten.org/index.php/Repository_Software
 
 
 ### List of collections management systems
-https://collectionstrust.org.uk/software/
+This list is more for inspiration. For us, the solutions listed are probably not suitable. They are not so much work platforms or asset management systems for multiple users like Madek, but management software for museum collections.
 
-> This list is more for inspiration. For us, the solutions listed are probably not suitable. They are not so much work platforms or asset management systems for multiple users like Madek, but management software for museum collections.
+https://collectionstrust.org.uk/software/
 
 &nbsp;
 
 ## Design and prototyping tools 
 
 ### Penpot
-> Open Source design and prototyping platform meant for cross-domain teams. Non dependent on operating systems, Penpot is web based and works with open web standards (SVG). For all and empowered by the community.
+Open Source design and prototyping platform meant for cross-domain teams. Non dependent on operating systems, Penpot is web based and works with open web standards (SVG). For all and empowered by the community.
 
 https://penpot.app/
 
@@ -83,7 +83,7 @@ https://penpot.app/
 
 
 ### Wireflow
-> Wireflow is free, online and open source tool for creating beautiful user flow prototypes. 
+Wireflow is free, online and open source tool for creating beautiful user flow prototypes. 
 
 https://wireflow.co/
 
@@ -91,7 +91,7 @@ https://wireflow.co/
 
 
 ### mydraft
-> Online design and prototyping tool
+Online design and prototyping tool
 
 https://mydraft.cc/
 
