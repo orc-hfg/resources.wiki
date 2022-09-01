@@ -4,8 +4,12 @@
 ### Verzeichnis der Kunst- und Musikhochschulen in Baden-Württemberg
 
 https://mwk.baden-wuerttemberg.de/de/hochschulen-studium/hochschullandschaft/hochschularten/kunst-und-musikhochschulen/
-![](sonstiges_kunsthochschulen-bw.jpg)
+<!-- ![](sonstiges_kunsthochschulen-bw.jpg) -->
 
+### Archival Science – International Journal on Recorded Information
+> Special Issue: Challenges and prospects of born-digital and digitized archives in the digital humanities
+
+https://link.springer.com/journal/10502/volumes-and-issues/22-3?utm_source=toc&utm_medium=email&utm_campaign=toc_10502_22_3&utm_content=etoc_springer_20220805
 
 ### Was bleibt? Nachhaltigkeit der Kultur in der digitalen Welt
 Paul Klimpel, Jürgen Keiper (Hrsg.)  
@@ -13,7 +17,7 @@ Eine Publikation des Internet & Gesellschaft Collaboratory e.V.
 2013  
 
 [was-bleibt-2013.pdf](was-bleibt-2013.pdf)
-![](sonstiges_was-bleibt.jpg)
+<!-- ![](sonstiges_was-bleibt.jpg) -->
 
 
 ### Open Source Software Toolkits for the Arts (OSSTA): a Convening
