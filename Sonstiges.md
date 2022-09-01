@@ -7,6 +7,7 @@
 
 https://mwk.baden-wuerttemberg.de/de/hochschulen-studium/hochschullandschaft/hochschularten/kunst-und-musikhochschulen/
 
+&nbsp;
 
 ### Was bleibt? Nachhaltigkeit der Kultur in der digitalen Welt
 Paul Klimpel, Jürgen Keiper (Hrsg.)  
@@ -17,6 +18,7 @@ Eine Publikation des Internet & Gesellschaft Collaboratory e.V.
 
 [was-bleibt-2013.pdf](was-bleibt-2013.pdf)
 
+&nbsp;
 
 ### Open Source Software Toolkits for the Arts (OSSTA): a Convening
 
@@ -25,6 +27,7 @@ Eine Publikation des Internet & Gesellschaft Collaboratory e.V.
 ![](sonstiges_ossta.jpg)
 https://github.com/CreativeInquiry/OSSTA-Report
 
+&nbsp;
 &nbsp;
 
 
@@ -38,6 +41,7 @@ In 2016, Teixidora collected footage from 504 events that form a series of docum
 
 https://www.teixidora.net/wiki/
 
+&nbsp;
 
 ### Archiving the Unarchivable – Das Unarchivierbare archivieren (Konferenz 2018)
 
@@ -45,6 +49,7 @@ https://www.teixidora.net/wiki/
 
 https://www.documenta-archiv.de/de/aktuell/termine/1362/konferenz-archiving-the-unarchivable-das-unarchivierbare-archivieren
 
+&nbsp;
 
 ### Sitterwerk & Materialarchiv
 > Auf dem Industrieareal im Sittertal bei St.Gallen befindet sich die Stiftung Sitterwerk mit ihrer Kunstbibliothek, dem Werkstoffarchiv und dem Atelierhaus in unmittelbarer Nachbarschaft zum Kesselhaus Josephsohn, zur Kunstgiesserei und zum Fotolabor. In diesem Netzwerk durchdringen und bereichern sich die Erforschung, Erhaltung und Vermittlung von Kunst und Handwerk in vielfältiger Weise.  
@@ -54,21 +59,26 @@ https://www.documenta-archiv.de/de/aktuell/termine/1362/konferenz-archiving-the-
 https://www.sitterwerk.ch/De/Stiftung  
 https://materialarchiv.ch/de/vacuum/s=index
 
+&nbsp;
 
 ### Was ist ein Repositorium? 
 > Übersicht inkl. Verzeichnisse für Software  
 
 https://www.forschungsdaten.info/themen/veroeffentlichen-und-archivieren/repositorien/
 
+&nbsp;
+
 ### A list of repository software
 https://www.forschungsdaten.org/index.php/Repository_Software
 
+&nbsp;
 
 ### List of collections management systems
+> This list is more for inspiration. For us, the solutions listed are probably not suitable. They are not so much work platforms or asset management systems for multiple users like Madek, but management software for museum collections.
+
 https://collectionstrust.org.uk/software/
 
-This list is more for inspiration. For us, the solutions listed are probably not suitable. They are not so much work platforms or asset management systems for multiple users like Madek, but management software for museum collections.
-
+&nbsp;
 &nbsp;
 
 
@@ -81,6 +91,7 @@ This list is more for inspiration. For us, the solutions listed are probably not
 
 https://penpot.app/
 
+&nbsp;
 
 ### Wireflow
 > Wireflow is free, online and open source tool for creating beautiful user flow prototypes. 
@@ -89,6 +100,7 @@ https://wireflow.co/
 
 ![](sonstiges_wireflow.jpg)
 
+&nbsp;
 
 ### mydraft
 > Online design and prototyping tool
