@@ -109,7 +109,7 @@ https://www.dnb.de/DE/Professionell/Standardisierung/GND/gnd_node.html
 https://de.wikipedia.org/wiki/Gemeinsame_Normdatei
 
 ### NFDI4Culture
-> NFDI4Culture is the consortium within the Nationale Forschungsdaten­infrastruktur (NFDI) that addresses research data on tangible and intangible cultural assets. We aim to establish a needs-based infrastructure for research data that serves our community of interest, ranging from architecture, art history and musicology to theatre, dance, film and media studies.
+> NFDI4Culture is the consortium within the Nationale Forschungsdateninfrastruktur (NFDI) that addresses research data on tangible and intangible cultural assets. We aim to establish a needs-based infrastructure for research data that serves our community of interest, ranging from architecture, art history and musicology to theatre, dance, film and media studies.
 
 https://nfdi4culture.de/
 
@@ -121,3 +121,10 @@ https://www.langzeitarchivierung.de/Webs/nestor/EN/nestor/Ueber_uns/ueber_uns_no
 
 **Eine kleine Enzyklopädie der digitalen Langzeitarchivierung (nestor-Handbuch)**  
 http://www.nestor.sub.uni-goettingen.de/handbuch/index.php
+
+&nbsp;
+
+## Open access
+
+*... todo ...*  
+https://en.wikipedia.org/wiki/Open-access_repository
