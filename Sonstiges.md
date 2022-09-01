@@ -42,7 +42,7 @@ https://www.teixidora.net/wiki/
 ### Archiving the Unarchivable – Das Unarchivierbare archivieren (Konferenz 2018)
 > In view of the future documenta Institute and on the occasion of current developments in restoration and conservation science, the documenta archiv is organizing an international conference.
 
-https://www.documenta-archiv.de/de/aktuell/termine/1362/konferenz-archiving-the-unarchivable-das-unarchivierbare-archivieren
+[https://www.documenta-archiv.de/de/aktuell/termine/1362/konferenz-archiving-the-unarchivable-das-unarchivierbare-archivieren](https://www.documenta-archiv.de/)
 ![](documenta-konferenz.jpg)
 
 
