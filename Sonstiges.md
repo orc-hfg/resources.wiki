@@ -1,12 +1,12 @@
-## Verzeichnis der Kunst- und Musikhochschulen in Baden-Württemberg
+
+## Resources
+
+### Verzeichnis der Kunst- und Musikhochschulen in Baden-Württemberg
 
 ![](sonstiges_kunsthochschulen-bw.jpg)
 
 https://mwk.baden-wuerttemberg.de/de/hochschulen-studium/hochschullandschaft/hochschularten/kunst-und-musikhochschulen/
 
-&nbsp;
-
-## Resources
 
 ### Was bleibt? Nachhaltigkeit der Kultur in der digitalen Welt
 Paul Klimpel, Jürgen Keiper (Hrsg.)  
@@ -17,7 +17,6 @@ Eine Publikation des Internet & Gesellschaft Collaboratory e.V.
 
 [was-bleibt-2013.pdf](was-bleibt-2013.pdf)
 
-&nbsp;
 
 ### Open Source Software Toolkits for the Arts (OSSTA): a Convening
 
@@ -28,7 +27,8 @@ https://github.com/CreativeInquiry/OSSTA-Report
 
 &nbsp;
 
-## Projects, conferences, stc.
+
+## Projects, conferences, etc.
 
 ### teixidora
 
@@ -45,7 +45,6 @@ https://www.teixidora.net/wiki/
 
 https://www.documenta-archiv.de/de/aktuell/termine/1362/konferenz-archiving-the-unarchivable-das-unarchivierbare-archivieren
 
-&nbsp;
 
 ### Sitterwerk & Materialarchiv
 > Auf dem Industrieareal im Sittertal bei St.Gallen befindet sich die Stiftung Sitterwerk mit ihrer Kunstbibliothek, dem Werkstoffarchiv und dem Atelierhaus in unmittelbarer Nachbarschaft zum Kesselhaus Josephsohn, zur Kunstgiesserei und zum Fotolabor. In diesem Netzwerk durchdringen und bereichern sich die Erforschung, Erhaltung und Vermittlung von Kunst und Handwerk in vielfältiger Weise.  
@@ -71,6 +70,7 @@ https://collectionstrust.org.uk/software/
 This list is more for inspiration. For us, the solutions listed are probably not suitable. They are not so much work platforms or asset management systems for multiple users like Madek, but management software for museum collections.
 
 &nbsp;
+
 
 ## Design and prototyping tools 
 
