@@ -113,6 +113,15 @@ https://mydraft.cc/
 
 ## Services
 
+### Hostsharing Managed Server
+`abk Stuttgart`
+
+> Cooperative Cloud Computing. Gemeinschaftliches Hosting für digitale Souveränität, Nachhaltigkeit und Exzellenz
+
+https://www.hostsharing.net/
+
+&nbsp;
+
 ### PONG-Li Studios
 
 > Wissensvermittlung im 21. Jahrhundert bedeutet weit mehr als das Ausstellen von Exponaten mit Texten auf Wandtafeln. Multimediale und interaktive Konzepte können dazu beitragen, dass Museen und Ausstellungen auch weiterhin zu den interessantesten Orten unserer Gesellschaft gehören.
