@@ -22,8 +22,8 @@ https://www.forschungsdaten.org/index.php/PREMIS
 Records in Contexts: Standard für die Verzeichnung von Archivgut  
 > A conceptual model and ontology for the archival description of records, designed by the Expert Group on Archival Description (EGAD) established by the International Council on Archives (ICA).
 
-https://de.wikipedia.org/wiki/Records_in_Contexts  
-https://www.ica.org/enrecords-in-contexts-ric-a-standard-for-archival-description-presentation-congress-2016
+- https://de.wikipedia.org/wiki/Records_in_Contexts  
+- https://www.ica.org/enrecords-in-contexts-ric-a-standard-for-archival-description-presentation-congress-2016
 
 
 &nbsp;
@@ -34,8 +34,8 @@ https://www.ica.org/enrecords-in-contexts-ric-a-standard-for-archival-descriptio
 ### Dublin Core Metadata Initiative (DCMI)
 > Interoperable online metadata standard focused on networked resources. 
 
-https://dublincore.org/  
-https://en.wikipedia.org/wiki/Dublin_Core  
+- https://dublincore.org/  
+- https://en.wikipedia.org/wiki/Dublin_Core  
 
 The fifteen-element Dublin Core  
 https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#section-3
@@ -43,8 +43,8 @@ https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#section-3
 ### Visual Resources Association Core (VRA Core)
 > Visual Resources Association provides a categorical organization for the description of works of visual culture as well as the images that document them. 
 
-https://de.wikipedia.org/wiki/VRA_Core  
-http://www.loc.gov/standards/vracore/schemas.html
+- https://de.wikipedia.org/wiki/VRA_Core  
+- http://www.loc.gov/standards/vracore/schemas.html
 
 ### Categories for the Description of Works of Art (CDWA)
 > A conceptual framework for describing and accessing information about works of art, architecture, and other material culture. 
@@ -54,16 +54,21 @@ https://www.getty.edu/research/publications/electronic_publications/cdwa/
 ### EBU Core
 > EBUCore is a set of descriptive and technical metadata based on the Dublin Core and adapted to media. 
 
-https://tech.ebu.ch/MetadataEbuCore  
-https://tech.ebu.ch/docs/tech/tech3293.pdf
+- https://tech.ebu.ch/MetadataEbuCore  
+- https://tech.ebu.ch/docs/tech/tech3293.pdf
 
 ### LIDO
 Lightweight Information Describing Objects  
 > XML-Schema zum Austausch und Harvesten von Metadaten von Museums- und Sammlungsobjekten  
 
-https://en.wikipedia.org/wiki/LIDO  
-https://cidoc.mini.icom.museum/working-groups/lido/lido-overview/lido-schema/  
-http://www.lido-schema.org/schema/v1.1/lido-v1.1.html#treeview
+- https://en.wikipedia.org/wiki/LIDO  
+- https://cidoc.mini.icom.museum/working-groups/lido/lido-overview/lido-schema/  
+- http://www.lido-schema.org/schema/v1.1/lido-v1.1.html#treeview  
+- https://www.arthistoricum.net/themen/portale/lido
+
+#### LIDO Handbücher
+
+https://books.ub.uni-heidelberg.de/arthistoricum/catalog/series/lido-handbuch
 
 ### RAD
 > The Rules for Archival Description (RAD) is the Canadian archival descriptive standard. It is overseen by the Canadian Committee on Archival Description of the Canadian Council of Archives.
@@ -90,6 +95,18 @@ https://en.wikipedia.org/wiki/Text_Encoding_Initiative
 
 https://en.wikipedia.org/wiki/Encoded_Archival_Description
 
+### DataCite
+> DataCite is a leading global non-profit organisation that provides Digital Object Identifiers (DOIs) for research data and other research outputs. Organizations within the research community join DataCite as members to be able to assign DOIs to all their research outputs. This way, their outputs become discoverable and associated metadata is made available to the community.
+
+https://schema.datacite.org/
+
+#### DataCite Best-Practice-Guide
+
+https://zenodo.org/record/7040047
+
+#### DatCite Support Documentation
+https://datacite-metadata-schema.readthedocs.io/en/4.5_draft/introduction/about_datacite.html
+
 ---
 
 ### List of Metadata Standards
@@ -105,8 +122,8 @@ https://en.wikipedia.org/wiki/Metadata_standard
 Gemeinsame Normdatei, Deutsche Nationalbibliothek  
 > The Gemeinsame Normdatei (translated as Integrated Authority File, also known as the Universal Authority File) or GND is an international authority file for the organisation of personal names, subject headings and corporate bodies from catalogues.
 
-https://www.dnb.de/DE/Professionell/Standardisierung/GND/gnd_node.html  
-https://de.wikipedia.org/wiki/Gemeinsame_Normdatei
+- https://www.dnb.de/DE/Professionell/Standardisierung/GND/gnd_node.html  
+- https://de.wikipedia.org/wiki/Gemeinsame_Normdatei
 
 ### NFDI4Culture
 > NFDI4Culture is the consortium within the Nationale Forschungsdateninfrastruktur (NFDI) that addresses research data on tangible and intangible cultural assets. We aim to establish a needs-based infrastructure for research data that serves our community of interest, ranging from architecture, art history and musicology to theatre, dance, film and media studies.
