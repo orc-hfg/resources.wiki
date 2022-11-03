@@ -66,7 +66,7 @@ Lightweight Information Describing Objects
 - http://www.lido-schema.org/schema/v1.1/lido-v1.1.html#treeview  
 - https://www.arthistoricum.net/themen/portale/lido
 
-#### LIDO Handbücher
+#### Handbücher
 
 https://books.ub.uni-heidelberg.de/arthistoricum/catalog/series/lido-handbuch
 
@@ -100,7 +100,7 @@ https://en.wikipedia.org/wiki/Encoded_Archival_Description
 
 https://schema.datacite.org/
 
-#### DataCite Best-Practice-Guide & Support Documentation
+#### Best-Practice-Guide, Documentation
 
 https://zenodo.org/record/7040047  
 https://datacite-metadata-schema.readthedocs.io/en/4.5_draft/introduction/about_datacite.html
