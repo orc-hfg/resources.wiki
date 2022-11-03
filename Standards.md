@@ -100,11 +100,9 @@ https://en.wikipedia.org/wiki/Encoded_Archival_Description
 
 https://schema.datacite.org/
 
-#### DataCite Best-Practice-Guide
+#### DataCite Best-Practice-Guide & Support Documentation
 
-https://zenodo.org/record/7040047
-
-#### DatCite Support Documentation
+https://zenodo.org/record/7040047  
 https://datacite-metadata-schema.readthedocs.io/en/4.5_draft/introduction/about_datacite.html
 
 ---
