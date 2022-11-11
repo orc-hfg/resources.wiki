@@ -110,9 +110,7 @@ https://datacite-metadata-schema.readthedocs.io/en/4.5_draft/introduction/about_
 ### List of Metadata Standards
 https://en.wikipedia.org/wiki/Metadata_standard
 
-
 &nbsp;
-
 
 ## Various
 
@@ -132,14 +130,12 @@ https://nfdi4culture.de/
 Network of expertise in long-term storage of digital resources in Germany.  
 > Competence network for digital preservation in Germany and also part of a network of European partners. It is the central point of contact for all matters regarding digital preservation and offers consultation services aimed at specific target groups.
 
-https://www.langzeitarchivierung.de/Webs/nestor/EN/nestor/Ueber_uns/ueber_uns_node.html
+https://www.langzeitarchivierung.de/Webs/nestor/EN/nestor/Ueber_uns/ueber_uns_node.html  
 
-**Eine kleine Enzyklopädie der digitalen Langzeitarchivierung (nestor-Handbuch)**  
+**Wiki**  
+Seiten der einzelnen Arbeitsgruppen und Ressourcen für die LZA-Community:  
+https://wiki.dnb.de/display/NESTOR/Startseite
+
+**Handbuch**  
+Eine kleine Enzyklopädie der digitalen Langzeitarchivierung:  
 http://www.nestor.sub.uni-goettingen.de/handbuch/index.php
-
-&nbsp;
-
-## Open access
-
-*... todo ...*  
-https://en.wikipedia.org/wiki/Open-access_repository
