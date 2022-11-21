@@ -1,38 +1,42 @@
-### An Introduction to Optical Media Preservation
+## An Introduction to Optical Media Preservation
 Alex Duryee, AVPreserve | Media Archiving & Data Management Consult  
 [optical-media-preservation.pdf](optical-media-preservation.pdf)
 
-### Bitsgalore
+## Bitsgalore
 digital preservation - file formats  
 https://www.bitsgalore.org/
 
-### Open Preservation Foundation
+## Open Preservation Foundation
 We are a global not-for-profit membership organisation working to advance shared standards and solutions for the long-term preservation of digital content.  
 https://openpreservation.org/
 
-### Walk This Way
+## Walk This Way
 Detailed Steps for Transferring Born-Digital Content from Media You Can Read In-house.  
 Julianna Barrera-Gomez and Ricky Erway, for OCLC Research  
 2013 OCLC Online Computer Library Center, Inc.  
 [walk-this-way.pdf](walk-this-way.pdf)
 
-### Matters in Media Art
+## Matters in Media Art
 Guidelines for the care of media artworks.  
 New Art Trust (NAT) and its partner museums – the Museum of Modern Art (MoMA), the San Francisco Museum of Modern Art (SFMOMA) and Tate  
 http://mattersinmediaart.org/
 
-### Digital Archives Collection Assessment Report
+## Digital Archives Collection Assessment Report
 Creighton Barrett, Domenic Rosativ  
 2017 Dalhousie University, Dalhousi Libraries, Halifax, Canada  
 [digital-archives-collection-assessment-report.pdf](digital-archives-collection-assessment-report.pdf)
 
-### KB Research
+## KB Research
 Research at the National Library of the Netherlands  
 http://blog.kbresearch.nl/category/digital-preservation/
 
-### International Association of Sound and Audiovisual Archives (IASA)
+## International Association of Sound and Audiovisual Archives (IASA)
 IASA publishes in hard copy and electronically a range of standards, guidelines, databases, newsletters and journals.  
 https://www.iasa-web.org/iasa-publications
+
+&nbsp;
+
+---
 
 &nbsp;
 
