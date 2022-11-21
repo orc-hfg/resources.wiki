@@ -1,0 +1,24 @@
+## ISDA(G)
+International Standard Archival Description (General)  
+> Defines the elements that should be included in an archival finding aid. International framework standard to register archival documents produced by corporations, persons and families.
+
+https://en.wikipedia.org/wiki/ISAD(G)
+
+## OAIS
+Open Archival Information System  
+> An Open Archival Information System (or OAIS) is an archive, consisting of an organization of people and systems, that has accepted the responsibility to preserve information and make it available for a Designated Community.
+
+https://en.wikipedia.org/wiki/Open_Archival_Information_System
+
+## PREMIS
+PREservation Metadata: Implementation Strategies  
+> Internationaler Metadatenstandard für die digitale Langzeitarchivierung.
+
+https://www.forschungsdaten.org/index.php/PREMIS
+
+## RiC
+Records in Contexts: Standard für die Verzeichnung von Archivgut  
+> A conceptual model and ontology for the archival description of records, designed by the Expert Group on Archival Description (EGAD) established by the International Council on Archives (ICA).
+
+- https://de.wikipedia.org/wiki/Records_in_Contexts  
+- https://www.ica.org/enrecords-in-contexts-ric-a-standard-for-archival-description-presentation-congress-2016

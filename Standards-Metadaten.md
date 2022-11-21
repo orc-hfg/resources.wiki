@@ -1,0 +1,88 @@
+## LIDO
+Lightweight Information Describing Objects  
+> XML-Schema zum Austausch und Harvesten von Metadaten von Museums- und Sammlungsobjekten  
+
+- https://en.wikipedia.org/wiki/LIDO  
+- https://cidoc.mini.icom.museum/working-groups/lido/lido-overview/lido-schema/  
+- http://www.lido-schema.org/schema/v1.1/lido-v1.1.html#treeview  
+- https://www.arthistoricum.net/themen/portale/lido
+
+### LIDO-Handbücher
+
+https://books.ub.uni-heidelberg.de/arthistoricum/catalog/series/lido-handbuch
+
+
+## Dublin Core Metadata Initiative (DCMI)
+> Interoperable online metadata standard focused on networked resources. 
+
+- https://dublincore.org/  
+- https://en.wikipedia.org/wiki/Dublin_Core  
+
+The fifteen-element Dublin Core  
+https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#section-3
+
+## MARC
+> MAchine Readable Cataloging – standards for the representation and communication of bibliographic and related information in machine-readable form. 
+
+https://en.wikipedia.org/wiki/MARC_standards
+
+## TEI
+> Text Encoding Initiative is a standard for the representation of texts in digital form, chiefly in the humanities, social sciences and linguistics. 
+
+https://en.wikipedia.org/wiki/Text_Encoding_Initiative
+
+## EAD
+> Encoded Archival Description is a standard for encoding archival finding aids using XML in archival and manuscript repositories. 
+
+https://en.wikipedia.org/wiki/Encoded_Archival_Description
+
+## DataCite
+> DataCite is a leading global non-profit organisation that provides Digital Object Identifiers (DOIs) for research data and other research outputs. Organizations within the research community join DataCite as members to be able to assign DOIs to all their research outputs. This way, their outputs become discoverable and associated metadata is made available to the community.
+
+https://schema.datacite.org/
+
+### Best-Practice-Guide, Documentation
+
+- https://zenodo.org/record/7040047  
+- https://datacite-metadata-schema.readthedocs.io/en/4.5_draft/introduction/about_datacite.html
+
+## Visual Resources Association Core (VRA Core)
+> Visual Resources Association provides a categorical organization for the description of works of visual culture as well as the images that document them. 
+
+- https://de.wikipedia.org/wiki/VRA_Core  
+- http://www.loc.gov/standards/vracore/schemas.html
+
+## Categories for the Description of Works of Art (CDWA)
+> A conceptual framework for describing and accessing information about works of art, architecture, and other material culture. 
+
+https://www.getty.edu/research/publications/electronic_publications/cdwa/
+
+## EBU Core
+> EBUCore is a set of descriptive and technical metadata based on the Dublin Core and adapted to media. 
+
+- https://tech.ebu.ch/MetadataEbuCore  
+- https://tech.ebu.ch/docs/tech/tech3293.pdf
+
+## RAD
+> The Rules for Archival Description (RAD) is the Canadian archival descriptive standard. It is overseen by the Canadian Committee on Archival Description of the Canadian Council of Archives.
+
+https://en.wikipedia.org/wiki/Rules_for_Archival_Description
+
+## MPEG-7
+> MPEG-7 is a multimedia content description standard.
+
+https://en.wikipedia.org/wiki/MPEG-7
+
+
+
+---
+
+## List of Metadata Standards
+https://en.wikipedia.org/wiki/Metadata_standard
+
+---
+
+## Sonstiges
+
+### digiS Metadaten eLecture zu kontrollierten Vokabularen
+[Einführung in kontrollierte Vokabulare 2022](https://www.digis-berlin.de/digis-metadaten-electure/#acc-tb_c6qu470-0)
