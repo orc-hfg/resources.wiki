@@ -10,6 +10,12 @@
 **Archive of iPRES series**  
 https://ipres-conference.org/
 
+## Archival Science: Challenges and prospects of born-digital and digitized archives in the digital humanities
+
+![](digital-preservation_archival-science-22-3.jpg)
+
+Special Issue of the International Journal on Recorded Information.  
+[Volume 22, issue 3, September 2022](https://link.springer.com/journal/10502/volumes-and-issues/22-3?utm_source=toc&utm_medium=email&utm_campaign=toc_10502_22_3&utm_content=etoc_springer_20220805)
 
 ## An Introduction to Optical Media Preservation
 Alex Duryee, AVPreserve | Media Archiving & Data Management Consult  
