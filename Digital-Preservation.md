@@ -1,3 +1,16 @@
+## Proceedings of the 18th International Conference on Digital Preservation 2022
+
+![](digital-preservation_ipres2022.jpg)
+
+> Digital preservation is a shared challenge, and it's the challenge the Digital Preservation Coalition (DPC) has faced since our foundation 20 years ago. [...] All peer reviewed submissions presented at iPres 2022 are bundled in the proceedings, ensuring visibility and promotion of both academic research work and the projects and initiatives of institutions involved in digital preservation practices.
+
+[digital-preservation_ipres2022-proceedings.pdf](digital-preservation_ipres2022-proceedings.pdf)
+
+
+**Archive of iPRES series**  
+https://ipres-conference.org/
+
+
 ## An Introduction to Optical Media Preservation
 Alex Duryee, AVPreserve | Media Archiving & Data Management Consult  
 [optical-media-preservation.pdf](optical-media-preservation.pdf)
