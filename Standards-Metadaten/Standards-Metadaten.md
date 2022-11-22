@@ -1,6 +1,22 @@
 ## LIDO
-Lightweight Information Describing Objects  
-> XML-Schema zum Austausch und Harvesten von Metadaten von Museums- und Sammlungsobjekten  
+*Lightweight Information Describing Objects*  
+> LIDO ist ein Metadatenschema, das formal in der XML- Schemasprache definiert ist. Es ermöglicht eine einheitliche Darstellung von Daten zu Objekten der materiellen Kultur, die aus heterogenen Katalogisierungs- oder Sammlungsverwaltungssystemen stammen. Die Vielfalt der Objekte kann von natürlichen Objekten bis hin zu Kunstwerken reichen und Objekte aus den Bereichen Kunstgewerbe, Archäologie, Technik, Biowissenschaften und anderen Bereichen umfassen.
+
+LIDO ist ein XML-Schema zum Austausch und Harvesten von Metadaten von Museums- und Sammlungsobjekten.  
+
+Es dient als Werkzeug für die Übersetzung von hausinternen Erfassungslogiken in standardisierte Publikationslogiken. Es **wurde für das Harvesting entwickelt**: Objektdaten sollten damit für die Publikation bereitgestellt werden können. LIDO wurde **nicht als Format für den Datenaustausch** zwischen Sammlungsmanagementsystemen entwickelt (wird aber inzwischen auch für den Datenaustausch eingesetzt).
+
+Gängig sind Datenexporte nach LIDO aus einem Erfassungssystem.
+
+### Online-Einführung am 22./23. November 2022
+
+Veranstalter: NFDI4Culture (Konsortium für Forschungsdaten zu materiellen und immateriellen Kulturgütern) // Task Area 2: Standards, Datenqualität und Kuratierung // TA2-M3-T4 LIDO Weiterentwicklung auf der Basis der Anforderungen aus den Fachcommunities  // LIDO-AG der Fachgruppe Dokumentation im Deutschen Museumsbund.
+
+- [Einführung in LIDO (PDF)](PRE_2022-11-22_LIDO-EinfuehrungSchulung.pdf)
+- [Input Datenlieferung an die Deutsche Digitale Bibliothek (PDF)](PRE_2022-11-22_DDB-Datenlieferung.pdf)
+- [Schulungs-Materialien mit Aufgaben und Beispielen (ZIP)](LIDO-Schulung_2022-11_Materialien.zip)
+
+### LIDO Links
 
 - https://en.wikipedia.org/wiki/LIDO  
 - https://cidoc.mini.icom.museum/working-groups/lido/lido-overview/lido-schema/  
