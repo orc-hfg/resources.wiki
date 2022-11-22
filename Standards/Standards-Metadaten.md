@@ -77,12 +77,10 @@ https://en.wikipedia.org/wiki/MPEG-7
 
 ---
 
-## List of Metadata Standards
+## Verschiedenes
+
+### List of Metadata Standards
 https://en.wikipedia.org/wiki/Metadata_standard
-
----
-
-## Sonstiges
 
 ### digiS Metadaten eLecture zu kontrollierten Vokabularen
 [Einführung in kontrollierte Vokabulare 2022](https://www.digis-berlin.de/digis-metadaten-electure/#acc-tb_c6qu470-0)
