@@ -15,7 +15,7 @@ June 10–11 2022 / Barcelona
 
 https://isea2022.isea-international.org/event/2nd-summit-on-new-media-art-archiving/
 
-&nbsp;
+
 
 ## 2018 
 
@@ -27,6 +27,7 @@ https://isea2022.isea-international.org/event/2nd-summit-on-new-media-art-archiv
 ![](documenta-konferenz.jpg)
 
 &nbsp;
+
 
 # Projekte und Gruppen
 
