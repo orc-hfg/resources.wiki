@@ -12,9 +12,9 @@ Gängig sind Datenexporte nach LIDO aus einem Erfassungssystem.
 
 Veranstalter: NFDI4Culture (Konsortium für Forschungsdaten zu materiellen und immateriellen Kulturgütern) // Task Area 2: Standards, Datenqualität und Kuratierung // TA2-M3-T4 LIDO Weiterentwicklung auf der Basis der Anforderungen aus den Fachcommunities  // LIDO-AG der Fachgruppe Dokumentation im Deutschen Museumsbund.
 
-- [Einführung in LIDO (PDF)](2022-11-22_lido-einfuehrung-schulung.pdf)
-- [Input Datenlieferung an die Deutsche Digitale Bibliothek (PDF)](2022-11-22-ddb-datenlieferung.pdf)
-- [Schulungs-Materialien mit Aufgaben und Beispielen (ZIP)](lido-schulung_2022-11_materialien.zip)
+- [Einführung in LIDO (PDF)](https://github.com/orc-hfg/resources/wiki/Standards-Metadaten/2022-11-22_lido-einfuehrung-schulung.pdf)
+- [Input Datenlieferung an die Deutsche Digitale Bibliothek (PDF)](https://github.com/orc-hfg/resources/wiki/Standards-Metadaten/2022-11-22-ddb-datenlieferung.pdf)
+- [Schulungs-Materialien mit Aufgaben und Beispielen (ZIP)](https://github.com/orc-hfg/resources/wiki/Standards-Metadaten/lido-schulung_2022-11_materialien.zip)
 
 ### LIDO Links
 
