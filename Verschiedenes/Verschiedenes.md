@@ -86,7 +86,7 @@ Special Issue: Challenges and prospects of born-digital and digitized archives i
 ## Was bleibt? Nachhaltigkeit der Kultur in der digitalen Welt
 Paul Klimpel, Jürgen Keiper (Hrsg.). Eine Publikation des Internet & Gesellschaft Collaboratory e.V. 2013  
 
-[was-bleibt-2013.pdf](was-bleibt-2013.pdf)
+[was-bleibt-2013.pdf](https://github.com/orc-hfg/resources/wiki/Verschiedenes/was-bleibt-2013.pdf)
 
 ![](sonstiges_was-bleibt.jpg)
 

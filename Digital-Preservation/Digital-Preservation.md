@@ -4,7 +4,7 @@
 
 > Digital preservation is a shared challenge, and it's the challenge the Digital Preservation Coalition (DPC) has faced since our foundation 20 years ago. [...] All peer reviewed submissions presented at iPres 2022 are bundled in the proceedings, ensuring visibility and promotion of both academic research work and the projects and initiatives of institutions involved in digital preservation practices.
 
-[digital-preservation_ipres2022-proceedings.pdf](digital-preservation_ipres2022-proceedings.pdf)
+[digital-preservation_ipres2022-proceedings.pdf](https://github.com/orc-hfg/resources/wiki/Digital-Preservation/digital-preservation_ipres2022-proceedings.pdf)
 
 
 **Archive of iPRES series**  
@@ -19,7 +19,7 @@ Special Issue of the International Journal on Recorded Information.
 
 ## An Introduction to Optical Media Preservation
 Alex Duryee, AVPreserve | Media Archiving & Data Management Consult  
-[optical-media-preservation.pdf](optical-media-preservation.pdf)
+[optical-media-preservation.pdf](https://github.com/orc-hfg/resources/wiki/Digital-Preservation/optical-media-preservation.pdf)
 
 ## Bitsgalore
 digital preservation - file formats  
@@ -33,7 +33,7 @@ https://openpreservation.org/
 Detailed Steps for Transferring Born-Digital Content from Media You Can Read In-house.  
 Julianna Barrera-Gomez and Ricky Erway, for OCLC Research  
 2013 OCLC Online Computer Library Center, Inc.  
-[walk-this-way.pdf](walk-this-way.pdf)
+[walk-this-way.pdf](https://github.com/orc-hfg/resources/wiki/Digital-Preservation/walk-this-way.pdf)
 
 ## Matters in Media Art
 Guidelines for the care of media artworks.  
@@ -43,7 +43,7 @@ http://mattersinmediaart.org/
 ## Digital Archives Collection Assessment Report
 Creighton Barrett, Domenic Rosativ  
 2017 Dalhousie University, Dalhousi Libraries, Halifax, Canada  
-[digital-archives-collection-assessment-report.pdf](digital-archives-collection-assessment-report.pdf)
+[digital-archives-collection-assessment-report.pdf](https://github.com/orc-hfg/resources/wiki/Digital-Preservation/digital-archives-collection-assessment-report.pdf)
 
 ## KB Research
 Research at the National Library of the Netherlands  
