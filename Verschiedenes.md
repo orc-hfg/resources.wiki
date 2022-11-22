@@ -1,32 +1,60 @@
-## Projects, conferences, etc.
+# Konferenzen
+
+## 2022
+
+### Training the Archive: Conference on »Art and Algorithms«
+> On November 17 and 18, 2022, a conference will be held on the topic of Art & Algorithms as part of the research project »Training the Archive.« On this occasion, renowned scholars will provide an overview of the current state of research in the application of algorithms in the context of art and museums.
+
+https://trainingthearchive.ludwigforum.de/en/program-conference/
+
 
 ### 2nd Summit on New Media Art Archiving
-June 10 to 11 2022 in Barcelona
+> The Second Summit on New Media Art Archiving aims to facilitate critical discourse and collaboration amongst archivists, curators, artists, researchers, and other parties interested in the preservation and online archiving of new media art. [...] The Summit is organised by ISEA2022 Barcelona, the ISEA Symposium Archives, and SIGGRAPH History Archive, in cooperation with the Barcelona Museum of Contemporary Art (MACBA), FILE Festival archive, ADA Archive of Digital Art and Ars Electronica archive.
+
+June 10–11 2022 / Barcelona
 
 https://isea2022.isea-international.org/event/2nd-summit-on-new-media-art-archiving/
 
-### teixidora
-> Teixidora (the weaver) is an informative, participatory initiative to collect knowledge generated in talks and events, sharing documentation, exploring connections, relating debates and activity among each other and mapping actors (in general in the technical field) and the topics that intersect, with an emphasis on ethical and emancipating perspective. 
+&nbsp;
 
-https://www.teixidora.net/wiki/
-![](sonstiges_teixidora.jpg)
+## 2018 
 
-
-### Archiving the Unarchivable – Das Unarchivierbare archivieren (Konferenz 2018)
+### Archiving the Unarchivable – Das Unarchivierbare archivieren
 > In view of the future documenta Institute and on the occasion of current developments in restoration and conservation science, the documenta archiv is organizing an international conference.
 
 [https://www.documenta-archiv.de/](https://www.documenta-archiv.de/de/aktuell/termine/1362/konferenz-archiving-the-unarchivable-das-unarchivierbare-archivieren)
+
 ![](documenta-konferenz.jpg)
 
+&nbsp;
 
-### Sitterwerk & Materialarchiv
+# Projekte und Gruppen
+
+## Training the Archive
+> »Training the Archive« (2020–2023) is a research project that explores the possibilities and risks of AI in relation to the automated structuring of museum collection data to support curatorial practice and artistic production.
+
+https://trainingthearchive.ludwigforum.de/en/start/
+
+![](verschiedenes_training-the-archive.jpg)
+
+
+## teixidora
+> Teixidora (the weaver) is an informative, participatory initiative to collect knowledge generated in talks and events, sharing documentation, exploring connections, relating debates and activity among each other and mapping actors (in general in the technical field) and the topics that intersect, with an emphasis on ethical and emancipating perspective. 
+
+https://www.teixidora.net/wiki/
+
+![](sonstiges_teixidora.jpg)
+
+
+## Sitterwerk & Materialarchiv
 > Auf dem Industrieareal im Sittertal bei St.Gallen befindet sich die Stiftung Sitterwerk mit ihrer Kunstbibliothek, dem Werkstoffarchiv und dem Atelierhaus in unmittelbarer Nachbarschaft zum Kesselhaus Josephsohn, zur Kunstgiesserei und zum Fotolabor. In diesem Netzwerk durchdringen und bereichern sich die Erforschung, Erhaltung und Vermittlung von Kunst und Handwerk in vielfältiger Weise.  
 
 https://www.sitterwerk.ch/De/Stiftung  
 https://materialarchiv.ch/de/vacuum/s=index
+
 ![](sitterwerk.jpg)
 
-### Computersignale. Kunst und Biologie im Zeitalter ihres digitalen Experimentierens II
+## Computersignale. Kunst und Biologie im Zeitalter ihres digitalen Experimentierens II
 
 `Birk Weiberg` Institute for Contemporary Art Research (IFCAR)
 
@@ -34,31 +62,35 @@ https://materialarchiv.ch/de/vacuum/s=index
 
 https://www.zhdk.ch/forschungsprojekt/computersignale-544365
 
+![](verschiedenes_computersignale.jpg)
+
 &nbsp;
 
 
-## Resources
+# Ressourcen
 
-### Verzeichnis der Kunst- und Musikhochschulen in Baden-Württemberg
+## Verzeichnis der Kunst- und Musikhochschulen in Baden-Württemberg
 
 https://mwk.baden-wuerttemberg.de/de/hochschulen-studium/hochschullandschaft/hochschularten/kunst-und-musikhochschulen/
-<!-- ![](sonstiges_kunsthochschulen-bw.jpg) -->
+
+![](sonstiges_kunsthochschulen-bw.jpg)
 
 
-### Archival Science – International Journal on Recorded Information
+## Archival Science – International Journal on Recorded Information
 Special Issue: Challenges and prospects of born-digital and digitized archives in the digital humanities
 
 [Volume 22, issue 3, September 2022](https://link.springer.com/journal/10502/volumes-and-issues/22-3?utm_source=toc&utm_medium=email&utm_campaign=toc_10502_22_3&utm_content=etoc_springer_20220805)
 
 
-### Was bleibt? Nachhaltigkeit der Kultur in der digitalen Welt
+## Was bleibt? Nachhaltigkeit der Kultur in der digitalen Welt
 Paul Klimpel, Jürgen Keiper (Hrsg.). Eine Publikation des Internet & Gesellschaft Collaboratory e.V. 2013  
 
 [was-bleibt-2013.pdf](was-bleibt-2013.pdf)
-<!-- ![](sonstiges_was-bleibt.jpg) -->
+
+![](sonstiges_was-bleibt.jpg)
 
 
-### Open Source Software Toolkits for the Arts (OSSTA): a Convening
+## Open Source Software Toolkits for the Arts (OSSTA): a Convening
 
 `Birk Weiberg`  Report on a convening on Open-Source Software Toolkits for the Arts (OSSTA), Minneapolis, June 2–3, 2018.  
 
@@ -66,27 +98,26 @@ https://github.com/CreativeInquiry/OSSTA-Report
 
 ![](sonstiges_ossta.jpg)
 
-### Was ist ein Repositorium? 
+## Was ist ein Repositorium? 
 Übersicht inkl. Verzeichnisse für Software  
 
 https://www.forschungsdaten.info/themen/veroeffentlichen-und-archivieren/repositorien/
 
 
-### A list of repository software
+## A list of repository software
 https://www.forschungsdaten.org/index.php/Repository_Software
 
 
-### List of collections management systems
+## List of collections management systems
 This list is more for inspiration. For us, the solutions listed are probably not suitable. They are not so much work platforms or asset management systems for multiple users like Madek, but management software for museum collections.
 
 https://collectionstrust.org.uk/software/
 
 &nbsp;
 
+# Tools 
 
-## Design and prototyping tools 
-
-### Penpot
+## Penpot
 > Open Source design and prototyping platform meant for cross-domain teams. Non dependent on operating systems, Penpot is web based and works with open web standards (SVG). For all and empowered by the community.
 
 https://penpot.app/
@@ -94,7 +125,7 @@ https://penpot.app/
 ![](sonstiges_penpot.jpg)
 
 
-### Wireflow
+## Wireflow
 > Wireflow is free, online and open source tool for creating beautiful user flow prototypes. 
 
 https://wireflow.co/
@@ -102,7 +133,7 @@ https://wireflow.co/
 ![](sonstiges_wireflow.jpg)
 
 
-### mydraft
+## mydraft
 Online design and prototyping tool
 
 https://mydraft.cc/
@@ -111,9 +142,9 @@ https://mydraft.cc/
 
 &nbsp;
 
-## Services
+# Services
 
-### Hostsharing Managed Server
+## Hostsharing Managed Server
 `abk Stuttgart`
 
 > Cooperative Cloud Computing. Gemeinschaftliches Hosting für digitale Souveränität, Nachhaltigkeit und Exzellenz
@@ -124,7 +155,7 @@ https://www.hostsharing.net/
 
 &nbsp;
 
-### PONG-Li Studios
+## PONG-Li Studios
 
 > Wissensvermittlung im 21. Jahrhundert bedeutet weit mehr als das Ausstellen von Exponaten mit Texten auf Wandtafeln. Multimediale und interaktive Konzepte können dazu beitragen, dass Museen und Ausstellungen auch weiterhin zu den interessantesten Orten unserer Gesellschaft gehören.
 
