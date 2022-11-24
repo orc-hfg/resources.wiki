@@ -49,21 +49,21 @@ The file handling resembles Madek. Users can upload different media or create te
 - Each file is treated separately
 - No upload limit  
 
-![](media-repository-1.png)
+![](https://github.com/orc-hfg/resources/wiki/Research-Catalogue/media-repository-1.png)
 
 On every upload, basic metadata needs to be specified.  
 - Each file is equipped with meta data. 
 - Some meta data is mandatory (like Copyright)  
 
-![](media-repository-2.png)
+![](https://github.com/orc-hfg/resources/wiki/Research-Catalogue/media-repository-2.png)
 
 Files can be organised in `Sets`.  
 
-![](set.png)
+![](https://github.com/orc-hfg/resources/wiki/Research-Catalogue/set.png)
 
 `Sets` can be shared with other users or other portals.   
 
-![](set-share.png)
+![](https://github.com/orc-hfg/resources/wiki/Research-Catalogue/set-share.png)
 
 &nbsp;
 
@@ -76,7 +76,7 @@ Research Catalogue emphasises the publication of projects. Therefore it offers a
 ### Canvas
 This workspace uses an open canvas where users can freely position objects. 
 
-![](workspace.png)
+![](https://github.com/orc-hfg/resources/wiki/Research-Catalogue/workspace.png)
 
 Here is an example that makes use of the canvas-tool:  
 https://www.researchcatalogue.net/view/951575/951576/1545/1211
@@ -85,7 +85,7 @@ https://www.researchcatalogue.net/view/951575/951576/1545/1211
 ### Block-editor
 Alternatively, there's the block-editor which is more restrictive – but also responsive. 
 
-![](block-editor.png)
+![](https://github.com/orc-hfg/resources/wiki/Research-Catalogue/block-editor.png)
 
 Here another example using the block-editor:  
 https://www.researchcatalogue.net/view/949733/949734

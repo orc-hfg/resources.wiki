@@ -26,7 +26,7 @@ Further technical details:
 Madek-instance of HfG Karlsruhe  
 https://madek.hfg-karlsruhe.de
 
-![](madek_home.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Madek/madek_home.jpg)
 
 ### Media entries
 
@@ -34,13 +34,13 @@ Madek organises work with media: images, sounds, videos and other documents. The
 
 The fundamental entity in Madek is a media entry. A media entry consists of the stored file and all related information, metadata and access permissions.
 
-![](madek_media-entry.jpg)  
+![](https://github.com/orc-hfg/resources/wiki/Madek/madek_media-entry.jpg)  
 
 ### Sets
 
 As soon as a large number of media entries are available, it becomes necessary to structure them for one's own work but also to make them accessible to others. This is done, on the one hand, by entering data for each media entry, but also by placing media entries in sets.  
 
-![](madek_set.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Madek/madek_set.jpg)
 
 A set is basically similar to a folder on one's own computer or a physical filing system - with the difference that media entries can be in several sets. In addition, sets can be nested as deeply as desired. For example, a study area can create sets for all projects created there and collect these sets in an overall set.
 
@@ -50,7 +50,7 @@ Metadata can be assigned to both media entries and sets, and the choice of field
 
 Some basic metadata is mandatory in order to upload media. 
 
-![](madek_metadata.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Madek/madek_metadata.jpg)
 
 
 ### Access permissions
@@ -61,7 +61,7 @@ Each media entry and each set has a responsible person who has all permissions a
 
 Here you can see the access permissions on media-entry-level:  
 
-![](madek_permissions.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Madek/madek_permissions.jpg)
 
 
 ### Further reading
@@ -88,12 +88,12 @@ https://github.com/Madek/madek-graphql-api
 This area of the ZHdK-website features content from Madek, pulled via API:  
 https://www.zhdk.ch/studienprojekte
 
-![](madek_schaufenster.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Madek/madek_schaufenster.jpg)
 
 The content is organised in the media archive of ZHdK in a `set` called "Studienprojekte Website ZHdK":  
 https://medienarchiv.zhdk.ch/sets/studienprojekte-website-zhdk  
 
-![](madek_schaufenster-2.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Madek/madek_schaufenster-2.jpg)
 
 The projects in this `set` are automatically published on the ZHdK website. However, ZHdK has established an editor-based workflow. Only responsible web editors have access to this `set` and are responsible for publications. 
 

@@ -10,7 +10,7 @@ Entwickelt von der Angewandten, Wien. Aggregator bzw. Plattform mit verschiedene
 
 https://base.uni-ak.ac.at/about/
 
-![](base-1.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Datenbanksysteme/base-1.jpg)
 
 Der „Recherche“-Teil bindet externe Datenbanken ein: Getty Art & Architecture Thesaurus, GND, European Art Net.
 
@@ -41,7 +41,7 @@ You probably know Wikipedia, the free encyclopedia. MediaWiki is the software on
 
 https://www.mediawiki.org/wiki/Manual:What_is_MediaWiki%3F  
 
-![](mediawiki.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Datenbanksysteme/mediawiki.jpg)
 
 
 ### Wikibase
@@ -66,7 +66,7 @@ Verschiedene Module mit offenen Schnittstellen unterstützen die Produktion, Pr�
 
 Kitodo wird von einer dynamischen Anwender- und Entwicklercommunity und dem gemeinnützigen Verein Kitodo e. V. getragen und laufend kooperativ weiterentwickelt.
 
-![](kitodo.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Datenbanksysteme/kitodo.jpg)
 
 Website  
 https://www.kitodo.org/
@@ -82,7 +82,7 @@ https://www.youtube.com/channel/UCMLGI7CaXxwJ8TisNAIpnuw
 
 > The SAPA Foundation collects, documents, archives, preserves and disseminates works from the field of the performing arts (dance, theatre, performance art, etc.) produced in Switzerland, associated with Switzerland or important to it. All these documents form the Helvetica of the performing arts. In the performing-arts.ch database, information about SAPA's archival holdings and about the performing arts in Switzerland will be successively made available as Linked Data. Both the data and the interfaces are continually being expanded to provide new ways of searching and interacting with the archive collections.
 
-![](sapa.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Datenbanksysteme/sapa.jpg)
 
 Website  
 https://www.performing-arts.ch/resource/sapa:About
@@ -104,7 +104,7 @@ https://metaphacts.com/
 
 > The Dialogical Repository is a living online archive and interactive resource for faculty and students of Shared Campus where learning and teaching materials, texts or artistic references, case studies, tools and tips can be deposited, shared, commented, discussed and re-contextualised. It fosters location-independent study and online teaching and helps us building up and providing sustainable knowledge along the SC themes.
 
-![](dialogical-repository.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Datenbanksysteme/dialogical-repository.jpg)
 
 &nbsp;
 
@@ -114,7 +114,7 @@ https://metaphacts.com/
 
 > Das Projekt basiert auf einem 4-jährigen, SNF Forschungsprojekt, das es ermöglicht, Videos, Texte sowie weitere Elemente in eine intuitiv navigierbare und langfristig stabile Publikationsform zu übertragen. Die «letzte Meile» dieses Projektes verwirklicht die langfristige Archivierung und niederschwellige Zugänglichkeit.
 
-![](reserach-video.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Datenbanksysteme/reserach-video.jpg)
 
 &nbsp;
 
@@ -124,7 +124,7 @@ https://metaphacts.com/
 - Open space for experimentation and exchange
 - Network of academic institutions (focus on art)
 
-![](rc.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Datenbanksysteme/rc.jpg)
 
 Website  
 https://www.researchcatalogue.net/
@@ -148,7 +148,7 @@ https://github.com/orc-hfg/ressources/wiki/Research-Catalogue
 Omeka S is a next-generation web publishing platform for institutions  interested in connecting 
 digital cultural heritage collections with  other resources online.
 
-![](omeka-s.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Datenbanksysteme/omeka-s.jpg)
 
 Website  
 https://omeka.org/s/
@@ -169,7 +169,7 @@ https://github.com/omeka/omeka-s
 CollectiveAccess is free, open-source software for cataloguing and 
 publishing museum and archival collections.
 
-![](collective-access.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Datenbanksysteme/collective-access.jpg)
 
 Website  
 https://collectiveaccess.org/
@@ -189,7 +189,7 @@ ConedaKOR, ein webbasiertes Datenbanksystem mit einer graphbasierten Architektur
 
 ConedaKOR is a web based application which allows you to store arbitrary documents and interconnect them with relationships. You can build huge semantic networks for an unlimited amount of domains. This integrates a sophisticated ontology management tool with an easy to use media database.  
 
-![](condea.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Datenbanksysteme/condea.jpg)
 
 Website  
 https://coneda.net/
@@ -203,7 +203,7 @@ https://github.com/coneda/kor
 
 Are.na is a platform for connecting ideas and building knowledge.  
 
-![](arena.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Datenbanksysteme/arena.jpg)
 
 Website  
 https://www.are.na/
