@@ -10,7 +10,7 @@ https://www.langzeitarchivierung.de/Webs/nestor/DE/Veranstaltungen_und_Termine/2
 ## Proceedings of the 18th International Conference on Digital Preservation 2022
 `2022-09`
 
-![](digital-preservation_ipres2022.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Digital-Preservation/digital-preservation_ipres2022.jpg)
 
 > Digital preservation is a shared challenge, and it's the challenge the Digital Preservation Coalition (DPC) has faced since our foundation 20 years ago. [...] All peer reviewed submissions presented at iPres 2022 are bundled in the proceedings, ensuring visibility and promotion of both academic research work and the projects and initiatives of institutions involved in digital preservation practices.
 
@@ -23,7 +23,7 @@ https://ipres-conference.org/
 ## Archival Science: Challenges and prospects of born-digital and digitized archives in the digital humanities
 `2022-09`
 
-![](digital-preservation_archival-science-22-3.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Digital-Preservation/digital-preservation_archival-science-22-3.jpg)
 
 Special Issue of the International Journal on Recorded Information.  
 [Volume 22, issue 3, September 2022](https://link.springer.com/journal/10502/volumes-and-issues/22-3?utm_source=toc&utm_medium=email&utm_campaign=toc_10502_22_3&utm_content=etoc_springer_20220805)
