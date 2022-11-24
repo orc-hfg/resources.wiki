@@ -24,7 +24,7 @@ https://isea2022.isea-international.org/event/2nd-summit-on-new-media-art-archiv
 
 [https://www.documenta-archiv.de/](https://www.documenta-archiv.de/de/aktuell/termine/1362/konferenz-archiving-the-unarchivable-das-unarchivierbare-archivieren)
 
-![](documenta-konferenz.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/documenta-konferenz.jpg)
 
 &nbsp;
 
@@ -36,7 +36,7 @@ https://isea2022.isea-international.org/event/2nd-summit-on-new-media-art-archiv
 
 https://trainingthearchive.ludwigforum.de/en/start/
 
-![](verschiedenes_training-the-archive.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/verschiedenes_training-the-archive.jpg)
 
 
 ## teixidora
@@ -44,7 +44,7 @@ https://trainingthearchive.ludwigforum.de/en/start/
 
 https://www.teixidora.net/wiki/
 
-![](sonstiges_teixidora.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_teixidora.jpg)
 
 
 ## Sitterwerk & Materialarchiv
@@ -53,7 +53,7 @@ https://www.teixidora.net/wiki/
 https://www.sitterwerk.ch/De/Stiftung  
 https://materialarchiv.ch/de/vacuum/s=index
 
-![](sitterwerk.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sitterwerk.jpg)
 
 ## Computersignale. Kunst und Biologie im Zeitalter ihres digitalen Experimentierens II
 
@@ -63,7 +63,7 @@ https://materialarchiv.ch/de/vacuum/s=index
 
 https://www.zhdk.ch/forschungsprojekt/computersignale-544365
 
-![](verschiedenes_computersignale.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/verschiedenes_computersignale.jpg)
 
 &nbsp;
 
@@ -74,7 +74,7 @@ https://www.zhdk.ch/forschungsprojekt/computersignale-544365
 
 https://mwk.baden-wuerttemberg.de/de/hochschulen-studium/hochschullandschaft/hochschularten/kunst-und-musikhochschulen/
 
-![](sonstiges_kunsthochschulen-bw.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_kunsthochschulen-bw.jpg)
 
 
 ## Archival Science – International Journal on Recorded Information
@@ -88,7 +88,7 @@ Paul Klimpel, Jürgen Keiper (Hrsg.). Eine Publikation des Internet & Gesellscha
 
 [was-bleibt-2013.pdf](https://github.com/orc-hfg/resources/wiki/Verschiedenes/was-bleibt-2013.pdf)
 
-![](sonstiges_was-bleibt.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_was-bleibt.jpg)
 
 
 ## Open Source Software Toolkits for the Arts (OSSTA): a Convening
@@ -97,7 +97,7 @@ Paul Klimpel, Jürgen Keiper (Hrsg.). Eine Publikation des Internet & Gesellscha
 
 https://github.com/CreativeInquiry/OSSTA-Report
 
-![](sonstiges_ossta.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_ossta.jpg)
 
 ## Was ist ein Repositorium? 
 Übersicht inkl. Verzeichnisse für Software  
@@ -123,7 +123,7 @@ https://collectionstrust.org.uk/software/
 
 https://penpot.app/
 
-![](sonstiges_penpot.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_penpot.jpg)
 
 
 ## Wireflow
@@ -131,7 +131,7 @@ https://penpot.app/
 
 https://wireflow.co/
 
-![](sonstiges_wireflow.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_wireflow.jpg)
 
 
 ## mydraft
@@ -139,7 +139,7 @@ Online design and prototyping tool
 
 https://mydraft.cc/
 
-![](sonstiges_mydraft.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_mydraft.jpg)
 
 &nbsp;
 
@@ -152,7 +152,7 @@ https://mydraft.cc/
 
 https://www.hostsharing.net/
 
-![](sonstiges_hostsharing.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_hostsharing.jpg)
 
 &nbsp;
 
@@ -162,4 +162,4 @@ https://www.hostsharing.net/
 
 https://pong.li/
 
-![](sonstiges_pong-li.jpg)
+![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_pong-li.jpg)
