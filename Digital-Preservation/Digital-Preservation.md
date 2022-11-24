@@ -1,4 +1,5 @@
 ## Nestor Guideline: Preservation Policies
+`2022-10`
 
 > Was sind Preservation Policies und wann und wofür braucht man sie? Wir stellen die nestor Guideline vor und wie man sie zur Erstellung für die eigene Policy nutzen kann. 
 
@@ -7,6 +8,7 @@ https://www.langzeitarchivierung.de/Webs/nestor/DE/Veranstaltungen_und_Termine/2
 [PDF] [Leitfaden zur Erstellung einer institutionellen Policy zur digitalen Langzeitarchivierung 2014](https://github.com/orc-hfg/resources/wiki/Digital-Preservation/nestor-mat-18.pdf)
 
 ## Proceedings of the 18th International Conference on Digital Preservation 2022
+`2022-09`
 
 ![](digital-preservation_ipres2022.jpg)
 
@@ -19,6 +21,7 @@ https://www.langzeitarchivierung.de/Webs/nestor/DE/Veranstaltungen_und_Termine/2
 https://ipres-conference.org/
 
 ## Archival Science: Challenges and prospects of born-digital and digitized archives in the digital humanities
+`2022-09`
 
 ![](digital-preservation_archival-science-22-3.jpg)
 
@@ -26,6 +29,8 @@ Special Issue of the International Journal on Recorded Information.
 [Volume 22, issue 3, September 2022](https://link.springer.com/journal/10502/volumes-and-issues/22-3?utm_source=toc&utm_medium=email&utm_campaign=toc_10502_22_3&utm_content=etoc_springer_20220805)
 
 ## An Introduction to Optical Media Preservation
+`2014-04`
+
 Alex Duryee, AVPreserve | Media Archiving & Data Management Consult  
 [PDF]  [optical-media-preservation.pdf](https://github.com/orc-hfg/resources/wiki/Digital-Preservation/optical-media-preservation.pdf)
 
@@ -38,6 +43,8 @@ We are a global not-for-profit membership organisation working to advance shared
 https://openpreservation.org/
 
 ## Walk This Way
+`2013`
+
 Detailed Steps for Transferring Born-Digital Content from Media You Can Read In-house.  
 Julianna Barrera-Gomez and Ricky Erway, for OCLC Research  
 2013 OCLC Online Computer Library Center, Inc.  
@@ -49,6 +56,8 @@ New Art Trust (NAT) and its partner museums – the Museum of Modern Art (MoMA),
 http://mattersinmediaart.org/
 
 ## Digital Archives Collection Assessment Report
+`2017`
+
 Creighton Barrett, Domenic Rosativ  
 2017 Dalhousie University, Dalhousi Libraries, Halifax, Canada  
 [PDF] [digital-archives-collection-assessment-report.pdf](https://github.com/orc-hfg/resources/wiki/Digital-Preservation/digital-archives-collection-assessment-report.pdf)
