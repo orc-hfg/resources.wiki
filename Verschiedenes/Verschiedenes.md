@@ -1,3 +1,11 @@
+# Kunst- und Musikhochschulen
+
+- [Rektorenkonferenz der deutschen Kunsthochschulen (RKK)](https://www.kunsthochschulen.org/)
+- [Netzwerk Musikhochschulen](https://www.netzwerk-musikhochschulen.de/ueber-uns/)
+- [Baden-Württemberg (Landesportal)](https://mwk.baden-wuerttemberg.de/de/hochschulen-studium/hochschullandschaft/hochschularten/kunst-und-musikhochschulen/)
+
+&nbsp;
+
 # Konferenzen
 
 ## 2022
@@ -17,7 +25,7 @@ https://isea2022.isea-international.org/event/2nd-summit-on-new-media-art-archiv
 
 
 
-## 2018 
+## 2018
 
 ### Archiving the Unarchivable – Das Unarchivierbare archivieren
 > In view of the future documenta Institute and on the occasion of current developments in restoration and conservation science, the documenta archiv is organizing an international conference.
@@ -70,12 +78,6 @@ https://www.zhdk.ch/forschungsprojekt/computersignale-544365
 
 # Ressourcen
 
-## Verzeichnis der Kunst- und Musikhochschulen in Baden-Württemberg
-
-https://mwk.baden-wuerttemberg.de/de/hochschulen-studium/hochschullandschaft/hochschularten/kunst-und-musikhochschulen/
-
-![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_kunsthochschulen-bw.jpg)
-
 
 ## Archival Science – International Journal on Recorded Information
 Special Issue: Challenges and prospects of born-digital and digitized archives in the digital humanities
@@ -99,7 +101,7 @@ https://github.com/CreativeInquiry/OSSTA-Report
 
 ![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_ossta.jpg)
 
-## Was ist ein Repositorium? 
+## Was ist ein Repositorium?
 Übersicht inkl. Verzeichnisse für Software  
 
 https://www.forschungsdaten.info/themen/veroeffentlichen-und-archivieren/repositorien/
@@ -116,14 +118,14 @@ https://collectionstrust.org.uk/software/
 
 &nbsp;
 
-# Tools 
+# Tools
 
 ## Penpot
 > Open Source design and prototyping platform meant for cross-domain teams. Non dependent on operating systems, Penpot is web based and works with open web standards (SVG). For all and empowered by the community.
 
 https://penpot.app/
 
-![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_penpot.jpg)
+<!-- ![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_penpot.jpg) -->
 
 
 ## Wireflow
@@ -131,7 +133,7 @@ https://penpot.app/
 
 https://wireflow.co/
 
-![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_wireflow.jpg)
+<!-- ![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_wireflow.jpg) -->
 
 
 ## mydraft
@@ -139,7 +141,7 @@ Online design and prototyping tool
 
 https://mydraft.cc/
 
-![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_mydraft.jpg)
+<!-- ![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_mydraft.jpg) -->
 
 &nbsp;
 
@@ -152,7 +154,7 @@ https://mydraft.cc/
 
 https://www.hostsharing.net/
 
-![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_hostsharing.jpg)
+<!-- ![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_hostsharing.jpg) -->
 
 &nbsp;
 
@@ -162,4 +164,4 @@ https://www.hostsharing.net/
 
 https://pong.li/
 
-![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_pong-li.jpg)
+<!-- ![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_pong-li.jpg) -->
