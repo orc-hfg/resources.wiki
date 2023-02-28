@@ -1,3 +1,33 @@
+## Exif
+> Exchangeable Image File Format 
+
+https://de.wikipedia.org/wiki/Exchangeable_Image_File_Format  
+*+++todo+++*
+
+## XMP
+> Extensible Metadata Platform
+
+Als sidecar file oder embedded möglich.  
+https://en.wikipedia.org/wiki/Extensible_Metadata_Platform  
+*+++todo+++*
+
+## IPTC
+> Der IPTC-IIM-Standard (oft kurz nur IPTC) ist ein Datenformat zur Speicherung von Metadaten in Bilddateien (z. B. in JPEG- oder TIFF-Dateien). 
+
+- https://de.wikipedia.org/wiki/IPTC-IIM-Standard
+- http://www.iptc.org/standards/iim/
+- http://www.iptc.org/std/IIM/4.1/specification/IPTC-IIM-Schema4XMP-1.0-spec_1.pdf
+*+++todo+++*
+
+## Dublin Core Metadata Initiative (DCMI)
+> Interoperable online metadata standard focused on networked resources. 
+
+- https://dublincore.org/  
+- https://en.wikipedia.org/wiki/Dublin_Core  
+
+The fifteen-element Dublin Core  
+https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#section-3
+
 ## LIDO
 *Lightweight Information Describing Objects*  
 > LIDO ist ein Metadatenschema, das formal in der XML- Schemasprache definiert ist. Es ermöglicht eine einheitliche Darstellung von Daten zu Objekten der materiellen Kultur, die aus heterogenen Katalogisierungs- oder Sammlungsverwaltungssystemen stammen. Die Vielfalt der Objekte kann von natürlichen Objekten bis hin zu Kunstwerken reichen und Objekte aus den Bereichen Kunstgewerbe, Archäologie, Technik, Biowissenschaften und anderen Bereichen umfassen.
@@ -26,16 +56,6 @@ Veranstalter: NFDI4Culture (Konsortium für Forschungsdaten zu materiellen und i
 ### LIDO-Handbücher
 
 https://books.ub.uni-heidelberg.de/arthistoricum/catalog/series/lido-handbuch
-
-
-## Dublin Core Metadata Initiative (DCMI)
-> Interoperable online metadata standard focused on networked resources. 
-
-- https://dublincore.org/  
-- https://en.wikipedia.org/wiki/Dublin_Core  
-
-The fifteen-element Dublin Core  
-https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#section-3
 
 ## MARC
 > MAchine Readable Cataloging – standards for the representation and communication of bibliographic and related information in machine-readable form. 
