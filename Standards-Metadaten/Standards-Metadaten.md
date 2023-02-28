@@ -1,23 +1,23 @@
 ## Exif
 > Exchangeable Image File Format 
 
+*+++todo+++*  
 https://de.wikipedia.org/wiki/Exchangeable_Image_File_Format  
-*+++todo+++*
 
 ## XMP
 > Extensible Metadata Platform
 
+*+++todo+++*  
 Als sidecar file oder embedded möglich.  
 https://en.wikipedia.org/wiki/Extensible_Metadata_Platform  
-*+++todo+++*
 
 ## IPTC
 > Der IPTC-IIM-Standard (oft kurz nur IPTC) ist ein Datenformat zur Speicherung von Metadaten in Bilddateien (z. B. in JPEG- oder TIFF-Dateien). 
 
+*+++todo+++*  
 - https://de.wikipedia.org/wiki/IPTC-IIM-Standard
 - http://www.iptc.org/standards/iim/
 - http://www.iptc.org/std/IIM/4.1/specification/IPTC-IIM-Schema4XMP-1.0-spec_1.pdf
-*+++todo+++*
 
 ## Dublin Core Metadata Initiative (DCMI)
 > Interoperable online metadata standard focused on networked resources. 
