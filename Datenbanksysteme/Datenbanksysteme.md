@@ -34,6 +34,19 @@ Fragen:
 
 &nbsp;
 
+## Nuxeo
+
+`proprietary` `hfbk Hamburg`
+
+> Mit Nuxeo ist es einfach, intelligente Inhaltsanwendungen zu erstellen, die das Kundenerlebnis verbessern, die Entscheidungsfindung verbessern und die Markteinführung von Produkten beschleunigen.
+
+https://github.com/nuxeo/nuxeo  
+https://www.nuxeo.com/de/
+
+https://www.hfbk-hamburg.de/de/projekte/
+
+&nbsp;
+
 ## MediaWiki
 MediaWiki is a free server-based wiki software, licensed under the GNU General Public License (GPL). It's designed to serve a website that gets millions of hits per day.
 
