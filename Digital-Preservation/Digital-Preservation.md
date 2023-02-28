@@ -2,6 +2,8 @@
 `2023`
 > This section of the Procurement Toolkit describes 10 core requirements for a preservation system that can provide a starting point for requirements development or be used as tool for assessing current systems or as a communication tool.
 
+https://www.dpconline.org/digipres/implement-digipres/core-requirements-for-a-digital-preservation-system
+
 ## Nestor Guideline: Preservation Policies
 `2022-10`
 
