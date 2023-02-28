@@ -39,6 +39,14 @@ https://isea2022.isea-international.org/event/2nd-summit-on-new-media-art-archiv
 
 # Projekte und Gruppen
 
+## Akademie der Bildenden Künste Wien – Repository
+
+> Das ]a[ repository ist ein Digital Asset Management System der Akademie der bildenden Künste Wien, das die digitale Speicherung und Verwaltung von digitalen Medienobjekten aus Kunst und Wissenschaft ermöglicht. Das Repositorium bietet der Öffentlichkeit Zugang zu zahlreichen digitalen Sammlungen der Akademie, zur Akademie-Schriftenreihe, zu den Abschlussarbeiten ("Absolvent_innenkatalog") und vielen weiteren Inhalten. Bei jedem Menüpunkt kann eine Volltextsuche abgesetzt und die jeweiligen Ergebnisse nach bestimmten Kriterien gefiltert werden. Nach dem Login als Akademie-User_in können auch Inhalte abgerufen werden, die nur Universitätsangehörigen zur Verfügung stehen. 
+
+https://repository.akbild.ac.at/
+
+![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/verschiedenes_a-repository.jpg)
+
 ## Training the Archive
 > »Training the Archive« (2020–2023) is a research project that explores the possibilities and risks of AI in relation to the automated structuring of museum collection data to support curatorial practice and artistic production.
 
@@ -79,7 +87,7 @@ https://www.zhdk.ch/forschungsprojekt/computersignale-544365
 # Ressourcen
 
 
-## Archival Science – International Journal on Recorded Information
+## Archival Science – International Journal on Recorded Information
 Special Issue: Challenges and prospects of born-digital and digitized archives in the digital humanities
 
 [Volume 22, issue 3, September 2022](https://link.springer.com/journal/10502/volumes-and-issues/22-3?utm_source=toc&utm_medium=email&utm_campaign=toc_10502_22_3&utm_content=etoc_springer_20220805)
@@ -119,6 +127,18 @@ https://collectionstrust.org.uk/software/
 &nbsp;
 
 # Tools
+
+## Baserow
+> Open source no-code database and Airtable alternative 
+
+https://baserow.io/
+
+
+## pgAdmin
+> pgAdmin is the most popular and feature rich Open Source administration and development platform for PostgreSQL, the most advanced Open Source database in the world. 
+
+https://www.pgadmin.org/
+
 
 ## Penpot
 > Open Source design and prototyping platform meant for cross-domain teams. Non dependent on operating systems, Penpot is web based and works with open web standards (SVG). For all and empowered by the community.
