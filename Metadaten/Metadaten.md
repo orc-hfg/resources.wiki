@@ -13,7 +13,7 @@ https://de.wikipedia.org/wiki/Exchangeable_Image_File_Format
 Als sidecar file oder embedded möglich.  
 https://en.wikipedia.org/wiki/Extensible_Metadata_Platform  
 
-XMP-Spezifikation der Anwendung [CVMA Foto Manager](https://github.com/orc-hfg/resources/wiki/Datenbanksysteme#cvma-digitale-ressourcen-manager):  
+XMP-Spezifikation der Anwendung [&rarr; CVMA Foto Manager](https://github.com/orc-hfg/resources/wiki/Datenbanksysteme#cvma-digitale-ressourcen-manager):  
 https://corpusvitrearum.de/cvma-digital/spezifikationen/cvma-xmp/11.html
 
 ## IPTC

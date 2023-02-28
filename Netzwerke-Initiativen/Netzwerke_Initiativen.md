@@ -14,7 +14,12 @@ kschorb@hfg-karlsruhe.de
 ## NFDI4Culture
 > NFDI4Culture is the consortium within the Nationale Forschungsdateninfrastruktur (NFDI) that addresses research data on tangible and intangible cultural assets. We aim to establish a needs-based infrastructure for research data that serves our community of interest, ranging from architecture, art history and musicology to theatre, dance, film and media studies.
 
-https://nfdi4culture.de/
+- https://nfdi4culture.de/
+- Knowledge Base:  
+https://nfdi4culture.de/resources/knowledge-base.html
+
+Nachhaltige Softwareentwicklung:  
+https://dhd-blog.org/?p=15793
 
 ## Nestor
 Network of expertise in long-term storage of digital resources in Germany.  

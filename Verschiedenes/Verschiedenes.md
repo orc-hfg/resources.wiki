@@ -90,6 +90,18 @@ https://pan.do/ra#
 
 ![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/pad-ma.jpg)
 
+## iART
+> Within the project “iART”, an e-research tool is being developed for the utilisation and evaluation of image data in humanities-related research processes. The aim of “iART” is to optimise research in electronic image databases and thus increase the performance of existing scientific information systems. 
+
+- https://www.iart.vision/
+- Beitrag "Find What You’re (Not) Looking For: Die multimodale Suchmaschine „iART“:  
+https://nfdi4culture.de/news-events/news/second-culture-community-plenary-abstracts-of-lightning-talks-and-presentations.html
+
+![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/iart.jpg)
+
+## Fachinformationsdienst Darstellende Kunst 
+https://www.performing-arts.eu/
+
 ## Digi-Kunst.nrw
 
 *+++todo+++*  
@@ -177,6 +189,10 @@ Online design and prototyping tool
 https://mydraft.cc/
 
 <!-- ![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_mydraft.jpg) -->
+
+## OpenRefine
+> OpenRefine is a powerful free, open source tool for working with messy data: cleaning it; transforming it from one format into another; and extending it with web services and external data.
+https://openrefine.org/
 
 ## Hostsharing Managed Server
 `abk Stuttgart`
