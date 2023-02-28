@@ -223,6 +223,17 @@ https://www.are.na/
 
 &nbsp;
 
+## CVMA Digitale Ressourcen Manager
+> Im Akademievorhaben Corpus Vitrearum Medii Aevi (CVMA) wurde ein Tool entwickelt, welches die Eingabe der Metadaten für die Bildquellen des Projektes vereinfacht. 
+
+- Beitrag "CVMA Foto Manager – ein Open-Source-Metadateneditor für die Erschließung von Bilddaten":  
+https://nfdi4culture.de/news-events/news/second-culture-community-plenary-abstracts-of-lightning-talks-and-presentations.html
+- Beitrag "CVMA":  
+https://dhd-blog.org/?p=18799
+
+### XMP-Spezifikation
+https://corpusvitrearum.de/cvma-digital/spezifikationen/cvma-xmp/11.html
+
 ## GAMS
 Geisteswissenschaftliches Asset Management System  
 https://gams.uni-graz.at/
