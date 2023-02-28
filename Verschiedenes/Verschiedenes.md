@@ -8,26 +8,23 @@
 
 # Konferenzen
 
-## 2022
-
-### Training the Archive: Conference on »Art and Algorithms«
+## Training the Archive: Conference on »Art and Algorithms«
+`2022`
 > On November 17 and 18, 2022, a conference will be held on the topic of Art & Algorithms as part of the research project »Training the Archive.« On this occasion, renowned scholars will provide an overview of the current state of research in the application of algorithms in the context of art and museums.
 
 https://trainingthearchive.ludwigforum.de/en/program-conference/
 
 
-### 2nd Summit on New Media Art Archiving
+## 2nd Summit on New Media Art Archiving
+`2022`
 > The Second Summit on New Media Art Archiving aims to facilitate critical discourse and collaboration amongst archivists, curators, artists, researchers, and other parties interested in the preservation and online archiving of new media art. [...] The Summit is organised by ISEA2022 Barcelona, the ISEA Symposium Archives, and SIGGRAPH History Archive, in cooperation with the Barcelona Museum of Contemporary Art (MACBA), FILE Festival archive, ADA Archive of Digital Art and Ars Electronica archive.
 
 June 10–11 2022 / Barcelona
 
 https://isea2022.isea-international.org/event/2nd-summit-on-new-media-art-archiving/
 
-
-
-## 2018
-
-### Archiving the Unarchivable – Das Unarchivierbare archivieren
+## Archiving the Unarchivable – Das Unarchivierbare archivieren
+`2018`
 > In view of the future documenta Institute and on the occasion of current developments in restoration and conservation science, the documenta archiv is organizing an international conference.
 
 [https://www.documenta-archiv.de/](https://www.documenta-archiv.de/de/aktuell/termine/1362/konferenz-archiving-the-unarchivable-das-unarchivierbare-archivieren)
@@ -81,6 +78,11 @@ https://www.zhdk.ch/forschungsprojekt/computersignale-544365
 
 ![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/verschiedenes_computersignale.jpg)
 
+## Digi-Kunst.nrw
+
+*+++todo+++*  
+https://www.dh.nrw/fileadmin/user_upload/dh-nrw/pdf_word_Dokumente/Abschlussbericht_Digi-Kunst.nrw_20210705.pdf
+
 &nbsp;
 
 
@@ -126,7 +128,8 @@ https://collectionstrust.org.uk/software/
 
 &nbsp;
 
-# Tools
+
+# Tools & Services
 
 ## Baserow
 > Open source no-code database and Airtable alternative 
@@ -163,10 +166,6 @@ https://mydraft.cc/
 
 <!-- ![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_mydraft.jpg) -->
 
-&nbsp;
-
-# Services
-
 ## Hostsharing Managed Server
 `abk Stuttgart`
 
@@ -185,3 +184,15 @@ https://www.hostsharing.net/
 https://pong.li/
 
 <!-- ![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_pong-li.jpg) -->
+
+&nbsp;
+
+
+# Sonstiges
+
+## ORCID
+> ORCID provides a persistent digital identifier (an ORCID iD) that you own and control, and that distinguishes you from every other researcher. You can connect your iD with your professional information — affiliations, grants, publications, peer review, and more. You can use your iD to share your information with other systems, ensuring you get recognition for all your contributions, saving you time and hassle, and reducing the risk of errors.
+
+- https://orcid.org/
+- https://www.orcid-de.org/home
+

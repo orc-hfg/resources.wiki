@@ -1,3 +1,5 @@
+# Metadaten-Standards 
+
 ## Exif
 > Exchangeable Image File Format 
 
@@ -42,9 +44,9 @@ Gängig sind Datenexporte nach LIDO aus einem Erfassungssystem.
 
 Veranstalter: NFDI4Culture (Konsortium für Forschungsdaten zu materiellen und immateriellen Kulturgütern) // Task Area 2: Standards, Datenqualität und Kuratierung // TA2-M3-T4 LIDO Weiterentwicklung auf der Basis der Anforderungen aus den Fachcommunities  // LIDO-AG der Fachgruppe Dokumentation im Deutschen Museumsbund.
 
-- [Einführung in LIDO (PDF)](https://github.com/orc-hfg/resources/wiki/Standards-Metadaten/2022-11-22_lido-einfuehrung-schulung.pdf)
-- [Input Datenlieferung an die Deutsche Digitale Bibliothek (PDF)](https://github.com/orc-hfg/resources/wiki/Standards-Metadaten/2022-11-22-ddb-datenlieferung.pdf)
-- [Schulungs-Materialien mit Aufgaben und Beispielen (ZIP)](https://github.com/orc-hfg/resources/wiki/Standards-Metadaten/lido-schulung_2022-11_materialien.zip)
+- [Einführung in LIDO (PDF)](https://github.com/orc-hfg/resources/wiki/Metadaten/2022-11-22_lido-einfuehrung-schulung.pdf)
+- [Input Datenlieferung an die Deutsche Digitale Bibliothek (PDF)](https://github.com/orc-hfg/resources/wiki/Metadaten/2022-11-22-ddb-datenlieferung.pdf)
+- [Schulungs-Materialien mit Aufgaben und Beispielen (ZIP)](https://github.com/orc-hfg/resources/wiki/Metadaten/lido-schulung_2022-11_materialien.zip)
 
 ### LIDO Links
 
@@ -109,14 +111,14 @@ https://en.wikipedia.org/wiki/Rules_for_Archival_Description
 
 https://en.wikipedia.org/wiki/MPEG-7
 
+&nbsp;
 
+# Verschiedenes
 
----
+## digiS Metadaten eLecture zu kontrollierten Vokabularen
+[Einführung in kontrollierte Vokabulare 2022](https://www.digis-berlin.de/digis-metadaten-electure/#acc-tb_c6qu470-0)  
 
-## Verschiedenes
+![](https://github.com/orc-hfg/resources/wiki/Metadaten/digis-metadaten.jpg)
 
-### digiS Metadaten eLecture zu kontrollierten Vokabularen
-[Einführung in kontrollierte Vokabulare 2022](https://www.digis-berlin.de/digis-metadaten-electure/#acc-tb_c6qu470-0)
-
-### List of Metadata Standards
+## List of Metadata Standards
 https://en.wikipedia.org/wiki/Metadata_standard

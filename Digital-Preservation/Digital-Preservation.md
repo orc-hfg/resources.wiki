@@ -1,3 +1,5 @@
+# Digital Ptreservation
+
 ## Nestor Guideline: Preservation Policies
 `2022-10`
 
@@ -72,11 +74,18 @@ https://www.iasa-web.org/iasa-publications
 
 &nbsp;
 
----
+
+# Persistent Identifier
+> Ein Persistent Identifier (PID) ist eine eindeutige Benennung (Referenzierung) einer digitalen Ressource (z.B. Zeitschriftenartikel oder Forschungsdaten) durch Vergabe eines Codes, der im Internet dauerhaft eindeutig referenziert werden kann. Dadurch wird verhindert, dass tote Links entstehen, wenn beispielsweise Verlage die Internetadresse eines Servers ändern. In den Naturwissenschaften ist die DOI (Digital Object Identifier) als ein Typ eines PID am weitesten verbreitet. [...] PIDs spielen insbesondere im Zuge der Langzeitarchivierung von Daten sowie bei der Datenarchivierung eine wichtige Rolle. 
+
+*+++todo+++*
+- https://pidforum.org/
+- https://www.forschungsdaten.org/index.php/Persistent_Identifier
+- https://de.wikipedia.org/wiki/Persistent_Identifier
 
 &nbsp;
 
-## Tools
+# Tools
 
 **OCR: PDF Online**  
 https://tools.pdf24.org/de/pdf-text-erkennen  
