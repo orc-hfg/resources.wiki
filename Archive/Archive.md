@@ -1,4 +1,4 @@
-# Archiv-Standards 
+# Standards 
 
 ## ISDA(G)
 International Standard Archival Description (General)  

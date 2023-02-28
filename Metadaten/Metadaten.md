@@ -1,4 +1,4 @@
-# Metadaten-Standards 
+# Standards 
 
 ## Exif
 > Exchangeable Image File Format 

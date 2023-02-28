@@ -1,5 +1,3 @@
-# Digital Ptreservation
-
 ## Nestor Guideline: Preservation Policies
 `2022-10`
 
