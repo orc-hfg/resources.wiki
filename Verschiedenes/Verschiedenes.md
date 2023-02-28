@@ -78,6 +78,18 @@ https://www.zhdk.ch/forschungsprojekt/computersignale-544365
 
 ![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/verschiedenes_computersignale.jpg)
 
+## pan.do/ra
+> pan.do/ra is a free, open source media archive platform. It allows you to manage large, decentralized collections of video, to collaboratively create metadata and time-based annotations, and to serve your archive as a desktop-class web application.
+
+https://pan.do/ra#
+
+### Projects using pan.do/ra
+- https://0xdb.org/
+- https://pad.ma/
+- https://indiancine.ma/
+
+![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/pad-ma.jpg)
+
 ## Digi-Kunst.nrw
 
 *+++todo+++*  
