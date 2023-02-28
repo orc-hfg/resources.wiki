@@ -1,3 +1,16 @@
+## AuDA
+> AuDA steht für *Austauch Digital Assets* und ist ein von uns gegründetes Netzwerk mit dem Ziel, Wissenstransfer und Kooperation zu stärken sowie das projektbasierte Arbeiten, Lehren und Lernen zu unterstützen. 
+
+Das Netzwerk besteht aus Hochschulen für Kunst, Musik, Design, Film, die in Fragen der Archivierung digitaler Inhalte vor vergleichbaren Herausforderungen stehen, sowie aus musealen Institutionen, bei denen ebenfalls Produktions- und Dokumentationsprozesse verschmelzen.
+
+AuDA veranstaltet periodische Treffen, die teilweise thematisch gebunden, teilweise frei organisiert sind.
+
+Ein Zweig des Netzwerks konzentriert sich auf die Software [&rarr; Madek](https://github.com/orc-hfg/resources/wiki/Madek). Madek ist eine Datenbanklösung für das archivierende Teilen von digitalen Medien, die Eigenschaften von DAM-Systemen und Archivsoftware vereint. 
+
+Kontakt AuDA:  
+Dr. Katarina Schorb  
+kschorb@hfg-karlsruhe.de
+
 ## NFDI4Culture
 > NFDI4Culture is the consortium within the Nationale Forschungsdateninfrastruktur (NFDI) that addresses research data on tangible and intangible cultural assets. We aim to establish a needs-based infrastructure for research data that serves our community of interest, ranging from architecture, art history and musicology to theatre, dance, film and media studies.
 
@@ -16,6 +29,11 @@ https://wiki.dnb.de/display/NESTOR/Startseite
 **Handbuch**  
 Eine kleine Enzyklopädie der digitalen Langzeitarchivierung:  
 http://www.nestor.sub.uni-goettingen.de/handbuch/index.php
+
+**nestor Community-Survey: Die Vermessung von Netzwerken für die digitale Langzeitarchivierung**
+> nestor setzte eine kleine Arbeitsgruppe ein, die den Fragebogen entwickelte und die Ergebnisse der Community-Umfrage analysierte. Das Ziel dieser Umfrage ist es, Transparenz über die internationale Landschaft der Gemeinschaften in diesem Bereich zu schaffen und Informationen für alle zu sammeln, die eine Zusammenarbeit anstreben.
+
+https://wiki.dnb.de/pages/viewpage.action?pageId=263848861
 
 ## GND
 Gemeinsame Normdatei, Deutsche Nationalbibliothek  
