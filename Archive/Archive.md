@@ -10,12 +10,14 @@ https://en.wikipedia.org/wiki/ISAD(G)
 Open Archival Information System  
 > An Open Archival Information System (or OAIS) is an archive, consisting of an organization of people and systems, that has accepted the responsibility to preserve information and make it available for a Designated Community.
 
+https://www.langzeitarchivierung.de/Webs/nestor/DE/Arbeitsgruppen/AG_OAIS_Review/ag_oais_review_node.html  
 https://en.wikipedia.org/wiki/Open_Archival_Information_System
 
 ## PREMIS
 PREservation Metadata: Implementation Strategies  
 > Internationaler Metadatenstandard für die digitale Langzeitarchivierung.
 
+http://www.loc.gov/standards/premis/  
 https://www.forschungsdaten.org/index.php/PREMIS
 
 ## RiC

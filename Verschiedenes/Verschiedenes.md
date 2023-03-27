@@ -112,6 +112,16 @@ https://www.dh.nrw/fileadmin/user_upload/dh-nrw/pdf_word_Dokumente/Abschlussberi
 
 # Ressourcen
 
+## Auswahl von Tools, die relevant für nestor sind
+> Diese Übersicht ist eine deutschsprachige Auswahl von Tools, die relevant für nestor sind. Sie soll mit COPTR⭷ von der Digital Preservation Coalition so eng wie möglich integriert sein.
+
+https://wiki.dnb.de/pages/viewpage.action?pageId=134715087
+
+## Literaturhinweise „Computerwerkzeuge im Archiv“
+
+Diese Übersicht wurde erstmals zur Fortbildung „Computerwerkzeuge im Archiv“ beim Deutschen Archivtag 2015 in Karlsruhe erstellt und seitdem gemeinschaftlich weitergepflegt.
+
+https://wiki.dnb.de/display/NESTOR/Literaturhinweise
 
 ## Archival Science – International Journal on Recorded Information
 Special Issue: Challenges and prospects of born-digital and digitized archives in the digital humanities
