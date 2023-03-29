@@ -113,7 +113,7 @@ https://www.dh.nrw/fileadmin/user_upload/dh-nrw/pdf_word_Dokumente/Abschlussberi
 # Ressourcen
 
 ## Auswahl von Tools, die relevant für nestor sind
-> Diese Übersicht ist eine deutschsprachige Auswahl von Tools, die relevant für nestor sind. Sie soll mit COPTR⭷ von der Digital Preservation Coalition so eng wie möglich integriert sein.
+> Diese Übersicht ist eine deutschsprachige Auswahl von Tools, die relevant für nestor sind. Sie soll mit COPTR von der Digital Preservation Coalition so eng wie möglich integriert sein.
 
 https://wiki.dnb.de/pages/viewpage.action?pageId=134715087
 
