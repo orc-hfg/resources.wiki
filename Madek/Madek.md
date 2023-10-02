@@ -116,6 +116,9 @@ https://wiki.zhdk.ch/medienarchiv/doku.php?id=projektschaufenster
 
 ## Technical details
 
+### How to install and run Madek
+https://github.com/Madek/madek-instance/blob/master/GUIDE.md
+
 ### Main technologies currently used in the project
 - Relational DB PostgreSQL
 - JVM
