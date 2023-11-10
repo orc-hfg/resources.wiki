@@ -71,20 +71,7 @@ https://doku.madek.ch/
 
 &nbsp; 
 
-## API
-
-`REST API` `JSON/JSON-ROA`
-
-API documentation:  
-https://medienarchiv.zhdk.ch/api/docs/
-
-API browser:  
-https://medienarchiv.zhdk.ch/api/browser/
-
-GraphQL API – experimental, work in progress:  
-https://github.com/Madek/madek-graphql-api
-
-### Example Usage: ZHdK Studienprojekte
+## Example Usage: ZHdK Studienprojekte
 This area of the ZHdK-website features content from Madek, pulled via API:  
 https://www.zhdk.ch/studienprojekte
 
@@ -119,6 +106,9 @@ https://wiki.zhdk.ch/medienarchiv/doku.php?id=projektschaufenster
 ### How to install and run Madek
 https://github.com/Madek/madek-instance/blob/master/GUIDE.md
 
+### Madek Deploy Project
+https://github.com/Madek/madek-deploy
+
 ### Main technologies currently used in the project
 - Relational DB PostgreSQL
 - JVM
@@ -139,10 +129,3 @@ https://medienarchiv.zhdk.ch/release
 ### Architecture  
 `PostgreSQL` `Ruby on Rails` `Clojure`  
 https://madek.readthedocs.io/en/latest/architecture/
-
-&nbsp; 
-
-## Server set-up
-`Ansible`  
-Setting up a Madek server is not trivial. See for more datails:  
-https://github.com/Madek/madek-instance
