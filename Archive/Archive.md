@@ -35,3 +35,16 @@ Records in Contexts: Standard für die Verzeichnung von Archivgut
 > Eindeutiger und dauerhafter Identifikator für physische, digitale oder abstrakte Objekte. Teil der FAIR-Prinzipien (to be Findable).
 
 https://www.doi.org/
+
+## FAIR
+> Die internationalen FAIR-Prinzipien sind Leitlinien für die Beschreibung, Speicherung und Veröffentlichung wissenschaftlicher Daten. Kontext Forschungsdaten.
+
+https://www.go-fair.org/fair-principles/
+
+Madek und FAIR:  
+https://medienarchiv.zhdk.ch/about
+
+## Registry of Research Data Repositories (re3data)
+> Register, Überblick über existierende Repositorien für Forschungsdaten
+
+https://www.re3data.org/
