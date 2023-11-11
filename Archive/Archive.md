@@ -27,6 +27,8 @@ Records in Contexts: Standard für die Verzeichnung von Archivgut
 - https://de.wikipedia.org/wiki/Records_in_Contexts  
 - https://www.ica.org/enrecords-in-contexts-ric-a-standard-for-archival-description-presentation-congress-2016
 
+&nbsp;
+
 # Sonstiges
 
 ## Digital Object Identifier (DOI)
