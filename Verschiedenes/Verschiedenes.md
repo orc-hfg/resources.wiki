@@ -226,6 +226,11 @@ https://pong.li/
 
 # Sonstiges
 
+## The Global 'Bit List' of Endangered Digital Species
+> A free-to-access and open resource for digital preservation advocacy, the DPC's Global Bit List of Endangered Digital Species (or Bit List for short) is a community-sourced list of at-risk digital materials which is revised every two years.
+
+https://www.dpconline.org/digipres/champion-digital-preservation/bit-list
+
 ## ORCID
 > ORCID provides a persistent digital identifier (an ORCID iD) that you own and control, and that distinguishes you from every other researcher. You can connect your iD with your professional information — affiliations, grants, publications, peer review, and more. You can use your iD to share your information with other systems, ensuring you get recognition for all your contributions, saving you time and hassle, and reducing the risk of errors.
 
