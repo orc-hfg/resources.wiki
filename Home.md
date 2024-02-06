@@ -1,4 +1,3 @@
 Unvollständige Sammlung von Ressourcen, die mit unserer Arbeit in Zusammenhang stehen.
 
----
-Open Resource Center der [HfG Karlsruhe](https://www.hfg-karlsruhe.de/)
+Open Resource Center der [HfG Karlsruhe](https://www.hfg-karlsruhe.de/).
