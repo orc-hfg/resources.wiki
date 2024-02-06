@@ -1,5 +1,3 @@
-## HfG Karlsruhe /// ORC (Open Resource Center)
-
 Unvollständige Sammlung von Ressourcen, die mit unserer Arbeit in Zusammenhang stehen.
 
 ---
