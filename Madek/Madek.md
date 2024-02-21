@@ -2,9 +2,8 @@ Madek is a media archival, management and sharing system that can archive video,
 
 `PostgreSQL` `Ruby on Rails` `Clojure` `REST` `Ansible` `GPL-3.0 license`
 
-## Links 
 
-General Information and links (ZHdK):  
+General Information by ZHdK:  
 https://www.zhdk.ch/miz/archive-1387/madek/madek-software
 
 Further technical details:  
@@ -114,7 +113,7 @@ https://github.com/Madek/madek-deploy
 `GPL-3.0 license`  
 https://github.com/Madek/Madek 
 
-### Release info  
+### Releases ZHdK  
 https://medienarchiv.zhdk.ch/release
 
 ### Architecture  
