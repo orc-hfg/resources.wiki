@@ -1,5 +1,4 @@
 # Thesauri
-> Kontrollierte Vokabulare 
 
 ## Media Arts Research Thesaurus
 > This tool was developed in the “Interactive Archive and Meta-Thesaurus for Media Art Research” project (AT.MAR, 2013-2016) funded by the Austrian Science (FWF)
