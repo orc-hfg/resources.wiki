@@ -1,3 +1,36 @@
+# Thesauri
+> Kontrollierte Vokabulare 
+
+## Media Arts Research Thesaurus
+> This tool was developed in the “Interactive Archive and Meta-Thesaurus for Media Art Research” project (AT.MAR, 2013-2016) funded by the Austrian Science (FWF)
+
+https://mediaartresearch.org/search/thesaurus-hierarchical/
+
+## Digtal Art Archive
+
+> As a pioneer in the field of Media Arts research, the ARCHIVE OF DIGITAL ART (ADA) has documented the rapidly evolving field of digital art since 1999. This research-oriented overview of works at the intersection of art, science, and technology has been developed in cooperation with international media artists, researchers and institutions as a collective project. 
+
+https://digitalartarchive.at/archive/keywords
+
+## Getty Art & Architecture Thesaurus
+
+> The Art & Architecture Thesaurus (AAT) is a controlled vocabulary used for describing items of art, architecture, and material culture.
+
+EN: https://www.getty.edu/research/tools/vocabularies/aat/index.html  
+DE: https://www.aat-deutsch.de/
+
+## Tools
+
+### Open Refine
+
+> OpenRefine is a powerful free, open source tool for working with messy data: cleaning it; transforming it from one format into another; and extending it with web services and external data.
+
+https://openrefine.org/  
+
+Tutorial: https://www.getty.edu/research/tools/vocabularies/obtain/getty_vocabularies_openrefine_tutorial.pdf
+
+&nbsp;
+
 # Standards 
 
 ## ISDA(G)
