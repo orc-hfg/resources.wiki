@@ -18,6 +18,12 @@ https://digitalartarchive.at/archive/keywords
 EN: https://www.getty.edu/research/tools/vocabularies/aat/index.html  
 DE: https://www.aat-deutsch.de/
 
+## base Angewandte
+
+> Hochschul-bezogen
+
+https://voc.uni-ak.ac.at/skosmos/basevoc/de/
+
 ## Tools
 
 ### Open Refine
