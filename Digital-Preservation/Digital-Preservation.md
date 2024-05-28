@@ -1,20 +1,3 @@
-# How To Document
-
-## Artwork Documentation Tool
-> Dear Artists, if you'd like to be more in control of the future presentation of your artworks, this tool gives you guidelines to do just that. We know that documenting and preserving your work is not easily done, or is complicated by competing requirements of your time and resources. For these reasons and more, LIMA created this Artwork Documentation Tool to empower you and other artists to feel in control of documenting your own artworks so you'll be able to show them now and in the future.
-
-https://adt.li-ma.nl/
-
-## Best practices for conservation of media art from an artist’s perspective
-> This text is written to outline what artists may choose to do on the subject in order to i) simplify our life in the long run, ii) generate income, and iiii) take ownership of the way our work will be presented in the future. 
-
-https://github.com/antimodular/Best-practices-for-conservation-of-media-art
-
-## Variable Media Questionnaire 
-> Works of creative expression don't lend themselves to a one-size-fits-all preservation solution. Yet the number and complexity of preservation options can confuse even the most informed conservator or archivist. The Variable Media Questionnaire can help by recording opinions on how to preserve creative works when their current medium becomes obsolete.
-
-http://variablemediaquestionnaire.net/
-
 # Guidlines, Resources and Docs on Preservation
 
 ## Core requirements for a digital preservation system 
@@ -91,6 +74,25 @@ http://mattersinmediaart.org/
 > IASA publishes in hard copy and electronically a range of standards, guidelines, databases, newsletters and journals.  
 
 https://www.iasa-web.org/iasa-publications
+
+&nbsp;
+
+# How To Document
+
+## Artwork Documentation Tool
+> Dear Artists, if you'd like to be more in control of the future presentation of your artworks, this tool gives you guidelines to do just that. We know that documenting and preserving your work is not easily done, or is complicated by competing requirements of your time and resources. For these reasons and more, LIMA created this Artwork Documentation Tool to empower you and other artists to feel in control of documenting your own artworks so you'll be able to show them now and in the future.
+
+https://adt.li-ma.nl/
+
+## Best practices for conservation of media art from an artist’s perspective
+> This text is written to outline what artists may choose to do on the subject in order to i) simplify our life in the long run, ii) generate income, and iiii) take ownership of the way our work will be presented in the future. 
+
+https://github.com/antimodular/Best-practices-for-conservation-of-media-art
+
+## Variable Media Questionnaire 
+> Works of creative expression don't lend themselves to a one-size-fits-all preservation solution. Yet the number and complexity of preservation options can confuse even the most informed conservator or archivist. The Variable Media Questionnaire can help by recording opinions on how to preserve creative works when their current medium becomes obsolete.
+
+http://variablemediaquestionnaire.net/
 
 &nbsp;
 
