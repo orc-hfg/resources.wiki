@@ -1,3 +1,22 @@
+# How To Document
+
+## Artwork Documentation Tool
+> Dear Artists, if you'd like to be more in control of the future presentation of your artworks, this tool gives you guidelines to do just that. We know that documenting and preserving your work is not easily done, or is complicated by competing requirements of your time and resources. For these reasons and more, LIMA created this Artwork Documentation Tool to empower you and other artists to feel in control of documenting your own artworks so you'll be able to show them now and in the future.
+
+https://adt.li-ma.nl/
+
+## Best practices for conservation of media art from an artist’s perspective
+> This text is written to outline what artists may choose to do on the subject in order to i) simplify our life in the long run, ii) generate income, and iiii) take ownership of the way our work will be presented in the future. 
+
+https://github.com/antimodular/Best-practices-for-conservation-of-media-art
+
+## Variable Media Questionnaire 
+> Works of creative expression don't lend themselves to a one-size-fits-all preservation solution. Yet the number and complexity of preservation options can confuse even the most informed conservator or archivist. The Variable Media Questionnaire can help by recording opinions on how to preserve creative works when their current medium becomes obsolete.
+
+http://variablemediaquestionnaire.net/
+
+# Guidlines, Resources and Docs on Preservation
+
 ## Core requirements for a digital preservation system 
 `2023`
 > This section of the Procurement Toolkit describes 10 core requirements for a preservation system that can provide a starting point for requirements development or be used as tool for assessing current systems or as a communication tool.
@@ -29,57 +48,69 @@ https://ipres-conference.org/
 ## Archival Science: Challenges and prospects of born-digital and digitized archives in the digital humanities
 `2022-09`
 
-![](https://github.com/orc-hfg/resources/wiki/Digital-Preservation/digital-preservation_archival-science-22-3.jpg)
+> Special Issue of the International Journal on Recorded Information.  
 
-Special Issue of the International Journal on Recorded Information.  
 [Volume 22, issue 3, September 2022](https://link.springer.com/journal/10502/volumes-and-issues/22-3?utm_source=toc&utm_medium=email&utm_campaign=toc_10502_22_3&utm_content=etoc_springer_20220805)
 
 ## An Introduction to Optical Media Preservation
 `2014-04`
 
-Alex Duryee, AVPreserve | Media Archiving & Data Management Consult  
+> Alex Duryee, AVPreserve | Media Archiving & Data Management Consult  
+
 [PDF]  [optical-media-preservation.pdf](https://github.com/orc-hfg/resources/wiki/Digital-Preservation/optical-media-preservation.pdf)
 
 ## Bitsgalore
-digital preservation - file formats  
+> digital preservation - file formats  
+
 https://www.bitsgalore.org/
 
 ## Open Preservation Foundation
-We are a global not-for-profit membership organisation working to advance shared standards and solutions for the long-term preservation of digital content.  
+> We are a global not-for-profit membership organisation working to advance shared standards and solutions for the long-term preservation of digital content.  
+
 https://openpreservation.org/
 
 ## Walk This Way
 `2013`
 
-Detailed Steps for Transferring Born-Digital Content from Media You Can Read In-house.  
-Julianna Barrera-Gomez and Ricky Erway, for OCLC Research  
-2013 OCLC Online Computer Library Center, Inc.  
+> Detailed Steps for Transferring Born-Digital Content from Media You Can Read In-house. Julianna Barrera-Gomez and Ricky Erway, for OCLC Research / 2013 OCLC Online Computer Library Center, Inc.  
+
 [PDF] [walk-this-way.pdf](https://github.com/orc-hfg/resources/wiki/Digital-Preservation/walk-this-way.pdf)
 
 ## Matters in Media Art
-Guidelines for the care of media artworks.  
-New Art Trust (NAT) and its partner museums – the Museum of Modern Art (MoMA), the San Francisco Museum of Modern Art (SFMOMA) and Tate  
+
+> Guidelines for the care of media artworks. New Art Trust (NAT) and its partner museums – the Museum of Modern Art (MoMA), the San Francisco Museum of Modern Art (SFMOMA) and Tate  
+
 http://mattersinmediaart.org/
 
 ## Digital Archives Collection Assessment Report
 `2017`
 
-Creighton Barrett, Domenic Rosativ  
-2017 Dalhousie University, Dalhousi Libraries, Halifax, Canada  
+> Creighton Barrett, Domenic Rosativ / 2017 Dalhousie University, Dalhousi Libraries, Halifax, Canada  
+
 [PDF] [digital-archives-collection-assessment-report.pdf](https://github.com/orc-hfg/resources/wiki/Digital-Preservation/digital-archives-collection-assessment-report.pdf)
+
+## International Association of Sound and Audiovisual Archives (IASA)
+> IASA publishes in hard copy and electronically a range of standards, guidelines, databases, newsletters and journals.  
+
+https://www.iasa-web.org/iasa-publications
+
+&nbsp;
+
+# Initiatives, Institutions
+
+## LI-MA Living Media Art
+> LI-MA is a platform for digital art and media art in Amsterdam. With years of experience in conservation and management and as a leading pioneer in the field, LI-MA plays a key role in the future-proof archiving, conservation and distribution of works from the field of media art.
+
+https://li-ma.nl/
 
 ## KB Research
 Research at the National Library of the Netherlands  
 http://blog.kbresearch.nl/category/digital-preservation/
 
-## International Association of Sound and Audiovisual Archives (IASA)
-IASA publishes in hard copy and electronically a range of standards, guidelines, databases, newsletters and journals.  
-https://www.iasa-web.org/iasa-publications
-
 &nbsp;
 
 
-# Persistent Identifier
+# Persistent Identifiers
 > Ein Persistent Identifier (PID) ist eine eindeutige Benennung (Referenzierung) einer digitalen Ressource (z.B. Zeitschriftenartikel oder Forschungsdaten) durch Vergabe eines Codes, der im Internet dauerhaft eindeutig referenziert werden kann. Dadurch wird verhindert, dass tote Links entstehen, wenn beispielsweise Verlage die Internetadresse eines Servers ändern. In den Naturwissenschaften ist die DOI (Digital Object Identifier) als ein Typ eines PID am weitesten verbreitet. [...] PIDs spielen insbesondere im Zuge der Langzeitarchivierung von Daten sowie bei der Datenarchivierung eine wichtige Rolle. 
 
 *+++todo+++*
