@@ -165,6 +165,11 @@ https://collectionstrust.org.uk/software/
 
 # Tools & Services
 
+## Taiga
+> The free and open-source project management tool
+
+https://taiga.io/
+
 ## Baserow
 > Open source no-code database and Airtable alternative 
 
@@ -200,9 +205,15 @@ https://mydraft.cc/
 
 <!-- ![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_mydraft.jpg) -->
 
+## Bruno 
+> Git-integrated, fully offline, and open-source API client
+
+https://www.usebruno.com/
+
 ## OpenRefine
 > OpenRefine is a powerful free, open source tool for working with messy data: cleaning it; transforming it from one format into another; and extending it with web services and external data.
 https://openrefine.org/
+
 
 ## Hostsharing Managed Server
 `abk Stuttgart`
@@ -225,6 +236,16 @@ https://pong.li/
 
 
 # Sonstiges
+
+## OWASP Cheat Sheet Series
+> Collection of information on specific application security topics
+
+https://cheatsheetseries.owasp.org/index.html
+
+
+## Complete list of github markdown emoji markup 
+
+https://gist.github.com/rxaviers/7360908
 
 ## The Global 'Bit List' of Endangered Digital Species
 > A free-to-access and open resource for digital preservation advocacy, the DPC's Global Bit List of Endangered Digital Species (or Bit List for short) is a community-sourced list of at-risk digital materials which is revised every two years.
