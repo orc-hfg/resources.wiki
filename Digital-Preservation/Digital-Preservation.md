@@ -1,5 +1,15 @@
 # Guidlines, Resources and Docs on Preservation
 
+## Vom analogen Original zur digitalen Datei
+### Digitalisierung für die Freie Szene
+`2025`
+
+> Praktische Anleitung zur Digitalisierung analoger Materialien. Workflows, Formate, nachhaltige Zugänglichkeit von Digitalisaten usw.
+
+https://www.theaterarchiv.org/fileadmin/PDF/Performing_Archive_Handreichung_3.pdf
+
+Weitere Materialien: https://www.theaterarchiv.org/home#section_04
+
 ## Core requirements for a digital preservation system 
 `2023`
 > This section of the Procurement Toolkit describes 10 core requirements for a preservation system that can provide a starting point for requirements development or be used as tool for assessing current systems or as a communication tool.
