@@ -22,11 +22,11 @@
 
 ## Resources
 
-- Educational Resource Finder der Cultural Research Data Academy (CRDA)
+- Educational Resource Finder der Cultural Research Data Academy (CRDA): 
 [https://nfdi4culture.de/](https://nfdi4culture.de/de/suche.html?tx_academy_search%5Baction%5D=searchAll&tx_academy_search%5Bcontroller%5D=Search&tx_academy_search%5BcurrentSelectedFacets%5D%5B0%5D=255&cHash=7df493d4fd7e58359a10ee569e032e4b#allSelectedFacets)
-- Medienwissenschaften: Open Media Studies Blog
+- Medienwissenschaften: Open Media Studies Blog: 
 [https://mediastudies.hypotheses.org](https://mediastudies.hypotheses.org/tag/sonderreihe-forschungsdaten)
-- DFG: Fachspezifische Empfehlungen zum Umgang mit Forschungsdaten (ohne Kunsthochschulen)
+- DFG: Fachspezifische Empfehlungen zum Umgang mit Forschungsdaten (ohne Kunsthochschulen): 
 [https://www.dfg.de/de/grundlagen-themen](https://www.dfg.de/de/grundlagen-themen/grundlagen-und-prinzipien-der-foerderung/forschungsdaten/empfehlungen)
-- media/rep/
+- media/rep/: 
 https://mediarep.org/info/guidelines
