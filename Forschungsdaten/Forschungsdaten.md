@@ -1,5 +1,3 @@
-# Forschungsdaten & Forschungsdatenmanagement
-
 ## Basiskurs „Forschungsdatenmanagement für Geistes- und Kulturwissenschaften“
 > Eine Open Educational Resource der NFDI4Culture Arbeitsgruppe Cultural Research Data Academy (CRDA)
 
