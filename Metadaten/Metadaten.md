@@ -116,6 +116,24 @@ https://en.wikipedia.org/wiki/MPEG-7
 
 &nbsp;
 
+# Kontrollierte Vokabulare in Geistes- und Kulturwissenschaften
+[Quelle](https://liascript.github.io/course/?https://api.allorigins.win/raw?url=https://basiskurs-fdm.nfdi4culture.de/content.md#23)
+
+- Deutsche Nationalbibliothek – Gemeinsame Normdatei (GND)
+- Virtual International Authority File (VIAF)
+- Open Researcher and Contributor ID (ORCID)
+- Research Organization Registry (ROR)
+- Crossref Funder Registry
+- International Standard Name Identifier (ISNI)
+- Getty Vokabulare
+- Thesaurus of Geographic Names (TGN)
+- Art & Architecture Thesaurus (AAT)
+- Union List of Artists Names (ULAN)
+- Iconclass
+- Wikidata
+
+&nbsp;
+
 # Verschiedenes
 
 ## digiS Metadaten eLecture zu kontrollierten Vokabularen
