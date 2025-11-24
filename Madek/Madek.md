@@ -1,4 +1,4 @@
- ⚠️ OUTDATED – This article needs to be revised ⚠️
+ ⚠️ This article needs to be revised.
 
 &nbsp;
 
