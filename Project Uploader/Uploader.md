@@ -1,0 +1,7 @@
+Der Project Uploader ist eine Nuxt-basierte Webanwendung zum Hochladen und Verwalten von Projekten für die Hochschule für Gestaltung Karlsruhe. Die Anwendung bietet eine intuitive Benutzeroberfläche und integriert sich mit der Projektarchiv-Plattform über die Madek-API v2.
+
+Der Project Uploader ist bereits die zweite spezifische Madek-Anwendung und steht in direkter Verbindung zur Präsentationsanwendung "Schaufenster", die Projektdokumentationen aus dem Projektarchiv sichtbar macht. Beide Anwendungen sind funktional und visuell zusammenhängend konzipiert. Nutzerinnen und Nutzer sollen sie intuitiv als einheitliches System wahrnehmen. 
+
+Die Anwendung ist als Stand-alone-Lösung konzipiert, benötigt jedoch das Projektarchiv (Software Madek) im Hintergrund. Authentifizierung, User Management, Berechtigungen etc. sowie die eigentlichen Inhalte (Medien und Metadaten) werden über die Projektarchiv-Software abgewickelt. Die Kommunikation mit dem Project Uploader erfolgt über die Madek-API v2.
+
+![](https://github.com/orc-hfg/resources/wiki/Project Uploader/uploader-login.jpg)
