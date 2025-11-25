@@ -2,4 +2,15 @@ Auf der Medienarchiv-Plattform der HfG können Studierende, Mitarbeitende und Al
 
 Die Anwendung ist als Stand-alone-Lösung konzipiert, benötigt jedoch das Projektarchiv (Software Madek) im Hintergrund. Die Kommunikation mit dem Project Uploader erfolgt über die Madek-API v2.
 
+Schaufenster der HfG Karlsruhe:  
+https://schaufenster.hfg-karlsruhe.de/
+
+Schaufenster Repository:  
+https://github.com/orc-hfg/schaufenster
+
+Nutzerorientiertes Handbuch:  
+https://handbuch.hfg-karlsruhe.de/de-informal/madek/schaufenster
+
+&nbsp;
+
 ![](https://github.com/orc-hfg/resources/wiki/Madek-Schaufenster/schaufenster.jpg)
