@@ -4,6 +4,14 @@ Der Project Uploader ist bereits die zweite spezifische Madek-Anwendung und steh
 
 Die Anwendung ist als Stand-alone-Lösung konzipiert, benötigt jedoch das Projektarchiv (Software Madek) im Hintergrund. Authentifizierung, User Management, Berechtigungen etc. sowie die eigentlichen Inhalte (Medien und Metadaten) werden über die Projektarchiv-Software abgewickelt. Die Kommunikation mit dem Project Uploader erfolgt über die Madek-API v2.
 
+- Konzipiert und entwickelt vom ORC, FOSS
+- Frontend-Anwendung für Madek, Datanaustausch über Madek-API
+- Fokus auf Projekte, nicht auf Medien
+- Vereinfachte Abläufe, übersichtliches UI
+- reduziertes Design -> adaptierbar
+- modulare Architektur -> erweiterbar
+- eigenständiger Nuxt-Layer für die API-Kommunikation 
+
 Project Uploader Repository:  
 https://github.com/orc-hfg/uploader
 
