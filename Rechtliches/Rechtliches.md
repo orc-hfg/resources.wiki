@@ -1,8 +1,7 @@
 
 ### Was darf ich online zeigen?
-> Handreichung 5 des Digitalen Archivs der Freien Darstellenden Künste (DAFDK) zu den Themen Urheber- und Persönlichkeitsrecht.  
+> Handreichung 5 des [Digitalen Archivs der Freien Darstellenden Künste (DAFDK)](https://www.theaterarchiv.org) zu den Themen Urheber- und Persönlichkeitsrecht.  
 > Stand: November 2025  
-> https://www.theaterarchiv.org
 
 [Handreichung 5 (PDF)](https://github.com/orc-hfg/resources/wiki/Rechtliches/Performing_Archive_Handreichung_5.pdf)
 
