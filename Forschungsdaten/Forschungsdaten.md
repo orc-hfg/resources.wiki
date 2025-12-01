@@ -18,6 +18,19 @@
 
 &nbsp;
 
+## Madek: Forschungsdatenmanagement mit dem Medienarchiv
+> Empfehlungen der ZHdK zum EInbezug von Madek in den Prozess des Forschungsdatenmanagements inkl. Beispiel.
+
+https://wiki.zhdk.ch/medienarchiv/doku.php?id=forschungsdaten
+
+### Forschungsprojekte im Medienarchiv der ZHdK
+https://zhdk.medienarchiv.ch/sets/zhdk-forschung
+
+### Forschungsdatenmanagement an der ZHdK
+https://www.zhdk.ch/miz/forschungsdatenmanagement
+
+&nbsp;
+
 ## Resources
 
 - Educational Resource Finder der Cultural Research Data Academy (CRDA): 
