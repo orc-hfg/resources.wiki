@@ -6,6 +6,18 @@
 
 &nbsp;
 
+# KI/AI im Kontext Hoschschule
+
+## Wissenschaftliche Abschlussarbeiten im KI-Zeitalter (Diskussionspapier 10/2025)
+`2025`  
+Hochschulforum Digitalisierung  
+
+> Die Veröffentlichung von ChatGPT im November 2022 markiert eine tiefgreifende Disruption, die etablierte Praktiken in Forschung, Lehre und Studium in Frage stellt. Aus dieser disruptiven Entwicklung ergibt sich die zentrale Problemstellung dieses Diskussionspapiers: Wie können die unbestreitbaren Potenziale von KI als kognitives Werkzeug in schriftlichen Prüfungsprozessen nutzbar gemacht werden, ohne dabei die fundamentalen Säulen guter wissenschaftlicher Praxis zu untergraben?  
+
+https://hochschulforumdigitalisierung.de/wp-content/uploads/2025/10/HFD_DP_38_wissenschaftliche_Abschlussarbeiten_im_KI-Zeitalter.pdf
+
+&nbsp;
+
 # Konferenzen
 
 ## Training the Archive: Conference on »Art and Algorithms«
