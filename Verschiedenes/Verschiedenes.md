@@ -23,6 +23,7 @@ https://hochschulforumdigitalisierung.de/wp-content/uploads/2025/10/HFD_DP_38_wi
 
 ## Open Divide - Critical Studies on Open Access 2025/2026
 > Vortragsreihe als Grundlage für eine Neuauflage von Open Divide: Critical Studies on Open Access aus dem Jahre 2018. Die Reihe beleuchtet die Transformation der wissenschaftlichen Kommunikation kritisch und behandelt Themen wie die Rolle von Bibliotheken, Nachhaltigkeit, Kommerzialisierung, Chancengleichheit und alternative Modelle (z. B. Schattenbibliotheken oder Beiträge des Globalen Südens).
+
 https://av.tib.eu/series/1941
 
 &nbsp;
