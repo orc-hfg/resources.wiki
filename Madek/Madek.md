@@ -1,125 +1,122 @@
- ⚠️ This article needs to be revised.
+> Mit der Software Madek können Plattformen zum Verwalten, Teilen und Archivieren von Medien betrieben werden. 
+
+Madek ist an der Schnittstelle zwischen institutionellem Repositorium, Digital Asset Management und Medienplattform anzusiedeln. D.h. sie orientiert sich sowohl an den Bedürfnissen von Institutionen als auch an denen einzelner Nutzerinnen und Nutzer sowie kleiner Arbeitsgruppen. Die Entwicklung und langfristige Betreuung des Open Source Projekts findet an der Zürcher Hochschule der Künste (ZHdK) statt, außerdem ist die Hochschule für Gestaltung Karlsruhe (HfG) an der Entwicklung beteiligt. Die HfG Karlsruhe entwickelt zudem eigenständige Frontend-Anwendungen Für Madek: das Präsentations-Modul "Schaufenster" und das Input-Modul "Project Uploader".
+ 
+Unter anderem das [Projektarchiv der HfG](https://madek.hfg-karlsruhe.de/) sowie das [Medienarchiv der ZHdK](https://zhdk.medienarchiv.ch) werden mit Madek betrieben.
+
+Die Software ist unter GPL-3.0 lizensiert und auf GitHub veröffentlicht: https://github.com/Madek/Madek
+
+__Benutzerhandbuch der HfG:__ https://handbuch.hfg-karlsruhe.de/de-informal/madek  
+__Benutzerhandbuch der ZHdK:__ https://wiki.zhdk.ch/medienarchiv
+
+Redaktionelle bzw. archivarische Entscheidungen, Anpassungen und Einstellungen in Bezug auf die Projektarchiv-Plattform der HfG Karlsruhe sind als Teil der [resources](https://github.com/orc-hfg/resources/tree/2bbe6a28a961020111e6525476bf4a4a719f07d0/Projektarchiv) dokumentiert.
 
 &nbsp;
 
-Madek is a media archival, management and sharing system that can archive video, audio and image files along with their metadata.
+## Grundkonzepte
 
-`PostgreSQL` `Ruby on Rails` `Clojure` `REST` `Ansible` `GPL-3.0 license`
+### Medieneinträge
 
+Madek ist medien-zentriert, das heißt, die kleinste Einheit (Record) ist immer ein digitales Medium mit Metadaten und Zugriffsberechtigungen. Ein solcher Record heißt "Medieneintrag". Grundsätzlich können alle Dateiformate in Madek abgelegt werden, jedoch ist die Arbeit für die gängigen Medienformate Bild, Video, Audio, PDF optimiert. 
 
-General Information by ZHdK:  
-https://www.zhdk.ch/miz/archive-1387/madek/madek-software
+> Medieneintrag = Datei + Metadaten + Berechtigungen
 
-Further technical details:  
-[&darr; Technical details](#Technical-details)
+Die Hierarchie der Daten in Madek ist flach, sämtliche Medieneinträge liegen "auf einer Ebene". Anhand von Metadaten können Medieneinträge strukturiert und gruppiert werden. Siehe dazu weiter unten &rarr; _Metadaten_. Eine weitere Möglichkeit, Medieneinträge zu strukturieren und hierarchisch zu gliedern, bieten Sets.
 
 &nbsp;
-
-## How it works
-
-Madek-instance of HfG Karlsruhe  
-https://madek.hfg-karlsruhe.de
-
-![](https://github.com/orc-hfg/resources/wiki/Madek/madek_home.jpg)
-
-### Media entries
-
-Madek organises work with media: images, sounds, videos and other documents. These are imported into the system as media files.  
-
-The fundamental entity in Madek is a media entry. A media entry consists of the stored file and all related information, metadata and access permissions.
-
-![](https://github.com/orc-hfg/resources/wiki/Madek/madek_media-entry.jpg)  
 
 ### Sets
 
-As soon as a large number of media entries are available, it becomes necessary to structure them for one's own work but also to make them accessible to others. This is done, on the one hand, by entering data for each media entry, but also by placing media entries in sets.  
+Bei der praktischen Arbeit (an einer Kunsthochschule oder einem Archiv) hat man es meistens mit Projekten oder Arbeiten zu tun, die aus mehreren Medien bestehen. In diesem Fall müssen einzelne Medieneinträge zusammengefasst oder strukturiert werden. Dazu dienen "Sets". 
 
-![](https://github.com/orc-hfg/resources/wiki/Madek/madek_set.jpg)
+Sets ähneln Ordnern/Foldern auf dem Computer – mit einem wichtigen Unterschied! 
 
-A set is basically similar to a folder on one's own computer or a physical filing system - with the difference that media entries can be in several sets. In addition, sets can be nested as deeply as desired. For example, a study area can create sets for all projects created there and collect these sets in an overall set.
+Ein Beispiel: Wir haben zehn Fotografien einer Veranstaltung hochgeladen. Diese zehn Medieneinträge fassen wir nun in einem Set namens "Vortrag" zusammen. Wenn wir jetzt auf das Set "Vortrag" klicken, sehen wir diese zehn Fotos (nicht mehr und nicht weniger) wie in einem Ordner auf dem Computer. Aber: Den wichtigen Unterschied __sehen__ wir nicht: Die zehn Fotos wurden __nicht__ in das Set "Vortrag" __verschoben oder kopiert__. Stattdessen bildet das Set "Vortrag" eine __Verknüpfung__ zwischen den zehn Fotos. Oder anders gesagt: Ein Set bildet eine __Menge__ von Medieneinträgen.  
+Es ist quasi umgekehrt wie auf dem Computer: Auf dem Computer verändern die Dateien ihren "Ort", und jede Datei kann nur an einem einzigen Ort sein (ansonsten wird sie kopiert). In Madek bleiben die Medieneinträge dagegen immer am selben "Ort", können aber Bestandteil von Mengen (aka Sets) werden – auch von mehreren Mengen gleichzeitig. Oder anders gesagt: Auf dem Computer "bewegen" sich Dateien, in Madek bilden sich Kreise um die "ruhenden" Medieneinträge. Daraus folgt in Madek eine grundsätzlich andere Logik, nämlich eine Mengenlogik.
 
-### Metadata
+Mit Sets können hierarchische Beziehungen zwischen Medieneinträge und anderen Sets realisiert werden. Konkret zu sehen ist das beispielsweise im [Abschlussarbeiten-Archiv der HfG Karlsruhe](https://madek.hfg-karlsruhe.de/sets/abschlussarbeiten-archiv). Das Set "Abschlussarbeiten-Archiv" enthält viele einzelne Projekte, die selbst wiederum aus mindestens einem Projekt-Set bestehen, welches Medieneinträge oder auch weitere Sets enthält. Viele dieser Projekte (aka Projekt-Sets) sind zugleich mit anderen Sets verknüpft. Und das ist dann auch die Stärke dieser Daten-Architektur: Sämtliche Einträge und Sets können beliebig oft und tief verknüpft und geteilt werden, ohne dass Daten dupliziert werden müssten. 
 
-Metadata can be assigned to both media entries and sets, and the choice of fields may differ depending on the configuration of an instance.
-
-Some basic metadata is mandatory in order to upload media. 
-
-![](https://github.com/orc-hfg/resources/wiki/Madek/madek_metadata.jpg)
-
-
-### Access permissions
-
-Madek allows differentiated control of access permissions for each media entry and set. Permissions can be assigned to individuals, work groups, the public or API applications, i.e. other systems such as websites that obtain content from Madek. 
-
-Each media entry and each set has a responsible person who has all permissions and, as a default setting, is also the only person who can see and edit their own entries.
-
-Here you can see the access permissions on media-entry-level:  
-
-![](https://github.com/orc-hfg/resources/wiki/Madek/madek_permissions.jpg)
-
-
-### Further reading
-
-For deeper insights into how Madek works and the feature it provides, see the documentation:  
-https://doku.madek.ch/
-
-&nbsp; 
-
-## Example Usage: ZHdK Studienprojekte
-This area of the ZHdK-website features content from Madek, pulled via API:  
-https://www.zhdk.ch/studienprojekte
-
-![](https://github.com/orc-hfg/resources/wiki/Madek/madek_schaufenster.jpg)
-
-The content is organised in the media archive of ZHdK in a `set` called "Studienprojekte Website ZHdK":  
-https://medienarchiv.zhdk.ch/sets/studienprojekte-website-zhdk  
-
-![](https://github.com/orc-hfg/resources/wiki/Madek/madek_schaufenster-2.jpg)
-
-The projects in this `set` are automatically published on the ZHdK website. However, ZHdK has established an editor-based workflow. Only responsible web editors have access to this `set` and are responsible for publications. 
-
-So there are two sides to the publication workflow. Complementary to the tasks of web editors (as just described), students must follow certain steps:
-
-1. Students who want to publish a project must create an additional `set` that serves solely to provide the content for the website. 
-2. The media entries to be published need to be added to this set. 
-3. Some specific metadata need to be provided.
-4. Access permissions of sets and media entries need to be provided. In the case of the ZHdK, these are: 
-   - the editors of the ZHdK website 
-   - the Support Media Archive
-   - the API websitezhdk
-   - the public
-5. As ZHdK uses an editor-based workflow (as described above), students need to contact the web editor in charge and ask for publication.
-
-Read more about this workflow here:  
-https://wiki.zhdk.ch/medienarchiv/doku.php?id=projektschaufenster
+Diese hochflexible Architektur hat unter anderem Auswirkungen auf das Berechtigungs-System in Madek.
 
 &nbsp;
 
-## Technical details
+### Berechtigungen
 
-### How to install and run Madek
-https://github.com/Madek/madek-instance/blob/master/GUIDE.md
+User und Gruppen können detailliert definieren, wer wie mit ihren Inhalten verfahren darf. Berechtigungen können und müssen für alle Medieneinträge und Sets vergeben werden. 
 
-### Madek Deploy Project
-https://github.com/Madek/madek-deploy
+Das Berechtigungs-System ist in aufeinander aufbauenden Stufen organisiert:
 
-### Main technologies currently used in the project
-- Relational DB PostgreSQL
-- JVM
-- Clojure
-- REST and GraphQL
-- Ruby on Rails (rather legacy status)
-- Ansible
-- React
-- ClojureScript with Reagent 
+__Medieneinträge__  
+1. Betrachten
+2. Original exportieren & in PDF blättern
+3. Metadaten editieren
+4. Zugriffsberechtigungen ändern
 
-### GitHub
-`GPL-3.0 license`  
-https://github.com/Madek/Madek 
+__Sets__  
+1. Betrachten
+2. Metadaten editieren & Inhalte hinzufügen
+3. Zugriffsberechtigungen ändern
 
-### Releases ZHdK  
-https://medienarchiv.zhdk.ch/release
+Jede Stufe schließt die vorige ein. Wer also beispielsweise bei einem Medieneintrag die Metadaten editieren darf (3), darf automatisch auch das Original exportieren & in PDF blättern (2) sowie betrachten (1). Nicht erlaubt ist jedoch, die Zugriffsberechtigungen zu ändern (4).
 
-### Architecture  
-`PostgreSQL` `Ruby on Rails` `Clojure`  
-https://madek.readthedocs.io/en/latest/architecture/
+Berechtigungen können wahlweise für Einzelpersonen, Arbeitsgruppen, Verantwortungsgruppen oder die Öffentlichkeit vergeben werden.
+
+Das Berechtigungs-System ist seinerseits abhängig von der __Verantwortlichkeit__. Nur, wer die Verantwortlichkeit über einen Medieneintrag oder ein Set innehat, darf die Berechtigungen ändern (es sei denn, er oder sie ist _berechtigt_, die Zugriffsberechtigungen zu ändern).
+
+Die verantwortliche Person (oder Verantwortungs-Gruppe) verfügt über alle Berechtigungen. 
+ 
+Die __Standardeinstellung__ beim neu Anlegen eines Medieneintrags oder Sets ist folgende:
+- Verantwortlich ist diejenige Person, die den Medieneintrag oder das Set erstellt hat.
+- Die Sichtbarkeit ist _private_, das heißt ausschließlich für die verantwortliche Person.
+- Keine weiteren Berechtigungen sind vergeben.
+
+Die Verantwortung für Medieneinträge und Sets kann übertragen werden.
+
+&nbsp;
+
+### Metadaten
+
+Digitale Medien wären ohne Angaben zu ihrem Inhalt, Kontext, Format usw. "blind". Durch Metadaten, die die Daten beschreiben, werden sie zu Informationen. Metadaten sind die Grundlage, um Medien zu recherchieren und weiter zu nutzen.
+
+Technische Metadaten aus Mediendateien werden von Madek automatisch erkannt, ausgelesen und im Medieneintrag gespeichert. Solche können sein: Filename, FileSize, FileModifyDate, FileType, MIMEType und viele andere.
+
+Für redaktionelle Metadaten bietet Madek ein komplexes System aus Vokabularen, Kontexten und MetaKeys (Felder mit verschiedenen Typen). 
+
+#### Metakeys (Felder)
+
+- `type: text`
+   - Freitext-Eingabe 
+   - einzeiliges Textfeld (z.B."Titel")
+   - Textarea (z.B. "Beschreibung")
+- `type: textdate`
+- `type: keywords`
+   - Darstellung als Tag-Wolke oder Checkbox-Liste
+   - Geschlossene Listen: kontrolliertes Vokabular, User können aus einer bestehenden Liste auswählen, diese aber nicht selbstständig erweitern.
+   - Offene Listen: unkontrolliertes Vokabular, User können die Liste selbstständig erweitern, indem sie neue Keywords eintippen.
+- `type: people`
+   - Personen
+   - Optional mit Rollen erweiterbar: `type: roles`
+
+Felder vom Typ "keywords" werden häufig verwendet – überall dort, wo bestimmte Optionen zur Auswahl vorhanden sein sollen. Beispiele: Schlagworte, Kategorie, Studiengang, Semester, Lizenz, Land, ISO-Sprachcode, usw. 
+
+#### Berechtigungen und Metadaten
+
+Metadaten unterliegen prinzipiell dem Berechtigungs-System. Administratoren können auf Ebene der Vokabulare Berechtigungen vergeben und auf diese Weise bestimmte Metadaten-Felder nur für bestimmte User oder Gruppen zugänglich machen.
+
+&nbsp;
+
+## API
+
+*** to do ***
+
+&nbsp;
+
+## Schaufenster
+
+*** to do ***
+
+&nbsp;
+
+## Project Uploader
+
+*** to do ***
