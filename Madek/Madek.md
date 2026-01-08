@@ -27,6 +27,8 @@ Grundsätzlich können alle Dateiformate in Madek abgelegt werden, jedoch ist di
 
 Die Hierarchie der Daten in Madek ist flach. Von der Datenarchitektur her gesehen liegen sämtliche Medieneinträge "auf einer Ebene" und können anhand von Metadaten strukturiert und gruppiert werden. Eine weitere Möglichkeit, Medieneinträge zu strukturieren und hierarchisch zu gliedern, bieten Sets.
 
+&nbsp;
+
 ### Sets
 
 Bei der praktischen Arbeit (an einer Kunsthochschule oder einem Archiv) hat man es meistens mit Projekten oder Arbeiten zutun, die aus mehreren Medien bestehen. In diesem Fall müssen einzelne Medieneinträge zusammengefasst oder strukturiert werden. Dazu dienen "Sets". 
@@ -49,18 +51,20 @@ Sets sind viel mehr als bloße Mengen oder leere Verknüpfungen: sie enthalten M
 
 Schematisch lassen sich zwei Arten gegenüberstellen, mit Sets zu arbeiten: 
 
-1. als bloß strukturierende Sets
-2. als informierte Sets, die einen Datensatz beschreiben (quasi ein Record)
+1. als bloß strukturierende Sets,
+2. als informierte Sets, die einen Datensatz beschreiben (quasi als Record).
 
-Die Gegenüberstellung ist insofern schematisch zu nennen, da die Abgrenzung unscharf ist: Strukturierende Sets, die hauptsächlich dazu verwendet werden, eine bestimmte Ordnung herzustellen, enthalten natürlich auch ein Mindestmaß an Metadaten (Titel, ggf. Beschreibung) und sind von daher auch "informiert". Auf der anderen Seite dienen informierte Sets, die einen Datensatz beschreiben, ebenfalls dazu, Inhalte zu strukturieren oder zu ordnen. Trotzdem ist die schematische Gegenüberstellung nützlich, um das Konzept der Sets anschaulicher zu machen – inklusive ihrer Potentiale und Beschränkungen. 
+Diese Gegenüberstellung ist insofern schematisch zu nennen, da die Abgrenzung unscharf ist: Strukturierende Sets, die hauptsächlich dazu verwendet werden, eine bestimmte Ordnung herzustellen, enthalten natürlich auch ein Mindestmaß an Metadaten (Titel, ggf. Beschreibung) und sind von daher auch "informiert". Auf der anderen Seite dienen informierte Sets, die einen Datensatz darstellen, ebenfalls dazu, Inhalte zu strukturieren oder zu ordnen.
 
 #### Exkurs: Projekt-Sets
 
 In unserer täglichen Arbeit an der Hochschule für Gestaltung Karlsruhe haben wir es fast ausschließlich mit Projekten zu tun. Ein Projekt ist ein Datensatz, der aus projektbezogenen Metadaten (Titel, Beschreibung, Ort, beteiligte Personen usw.) sowie mehreren Medieneinträgen (Fotos, Videos usw.) besteht. Diese Struktur lässt sich gut mit Sets abbilden, und die Benutzeroberfläche von Madek gibt für die Verarbeitung auch ausreichend Werkzeuge an die Hand. 
 
-Trotzdem kommt es bei Usern und Mitarbeitern immer wieder zu Irritationen, die sich darauf zurückführen lassen, dass Madek eigentlich auf einer medien-basierten Architektur aufbaut (siehe oben &rarr; _Medieneinträge_). Die (unbewusste) Erwartung ist meist die, dass ein "Projekt" eine abgeschlossene inhaltliche Einheit ist. Das Projekt-Set wird dabei als Container aufgefasst, dessen Bestandteile einmalig "darin liegen", und das zudem hierarchisch organisiert ist. De facto ist das Projekt-Set aber ein Set wie jedes andere auch und damit eine relationale Gruppierung (eine Menge). Seine Bestandteile sind lediglich mit ihm verknüpft – und können durchaus gleichzeitig mit anderen Sets verknüpft sein.
+Trotzdem kommt es bei Usern und Mitarbeitern immer wieder zu Irritationen, die sich darauf zurückführen lassen, dass Madek eigentlich auf einer medien-basierten Architektur aufbaut (siehe oben &rarr; _Medieneinträge_). Die (unbewusste) Erwartung ist meist die, dass ein "Projekt" eine abgeschlossene inhaltliche Einheit ist. Das Projekt-Set wird dabei als Container aufgefasst, dessen Bestandteile einmalig "darin liegen", und das zudem hierarchisch organisiert ist. De facto ist das Projekt-Set aber ein Set wie jedes andere auch und damit eine relationale Gruppierung (eine Menge). Seine Bestandteile sind lediglich mit ihm verknüpft – und können durchaus gleichzeitig mit weiteren Sets verknüpft sein.
 
-Irritationen bei Usern und Mitarbeitern sind unschön, lassen sich aber mit Informationen, Dokumentation und Anleitungen beantworten. Bei der Konzeption des Frontend-Moduls "Project Uploader" hat sich allerdings gezeigt, dass unter bestimmten Bedingungen die technische Notwendigkeit besteht, solche Projekt-Sets eindeutig und maschinenlesbar zu markieren und von anderen Sets zu unterscheiden. Weitere Informationen dazu sind unter [resources/Projektarchiv/Einstiegspunkte](https://github.com/orc-hfg/resources/tree/2bbe6a28a961020111e6525476bf4a4a719f07d0/Projektarchiv/Einstiegspunkte) zu finden.
+Irritationen bei Usern und Mitarbeitern sind unschön, lassen sich aber mit Informationen, Dokumentation und Anleitungen begegnen. Dagegen hat sich bei der Konzeption des Frontend-Moduls "Project Uploader" gezeigt, dass unter bestimmten Bedingungen die technische Notwendigkeit besteht, solche Projekt-Sets eindeutig und maschinenlesbar zu markieren und von anderen Sets zu unterscheiden. Weitere Informationen dazu sind unter [resources/Projektarchiv/Einstiegspunkte](https://github.com/orc-hfg/resources/tree/2bbe6a28a961020111e6525476bf4a4a719f07d0/Projektarchiv/Einstiegspunkte) zu finden.
+
+&nbsp;
 
 ### Berechtigungen
 
@@ -95,6 +99,8 @@ Die __Standardeinstellung__ beim neu Anlegen eines Medieneintrags oder Sets ist 
 - Keine weiteren Berechtigungen sind vergeben.
 
 Die Verantwortung für Medieneinträge und Sets kann übertragen werden.
+
+&nbsp;
 
 ### Metadaten
 
