@@ -17,6 +17,8 @@ Redaktionelle bzw. archivarische Entscheidungen, Anpassungen und Einstellungen i
 
 ## Grundkonzepte
 
+&nbsp;
+
 ### Medieneinträge
 
 Madek ist medien-basiert, das heißt, die kleinste Einheit (Record) ist immer ein digitales Medium mit Metadaten und Zugriffsberechtigungen. Ein solcher Record heißt "Medieneintrag". 
