@@ -19,32 +19,31 @@ Redaktionelle bzw. archivarische Entscheidungen, Anpassungen und Einstellungen i
 
 ### Medieneinträge
 
-Madek ist medien-zentriert, das heißt, die kleinste Einheit (Record) ist immer ein digitales Medium mit Metadaten und Zugriffsberechtigungen. Ein solcher Record heißt "Medieneintrag". Grundsätzlich können alle Dateiformate in Madek abgelegt werden, jedoch ist die Arbeit für die gängigen Medienformate Bild, Video, Audio, PDF optimiert. 
+Madek ist medien-zentriert, das heißt, die kleinste Einheit (Record) ist immer ein digitales Medium mit Metadaten und Zugriffsberechtigungen. Ein solcher Record heißt "Medieneintrag". 
+
+Grundsätzlich können alle Dateiformate in Madek abgelegt werden, jedoch ist die Arbeit für die gängigen Medienformate Bild, Video, Audio, PDF optimiert. 
 
 > Medieneintrag = Datei + Metadaten + Berechtigungen
 
-Die Hierarchie der Daten in Madek ist flach, sämtliche Medieneinträge liegen "auf einer Ebene". Anhand von Metadaten können Medieneinträge strukturiert und gruppiert werden. Siehe dazu weiter unten &rarr; _Metadaten_. Eine weitere Möglichkeit, Medieneinträge zu strukturieren und hierarchisch zu gliedern, bieten Sets.
-
-&nbsp;
+Die Hierarchie der Daten in Madek ist flach. Von der Datenarchitektur her gesehen liegen sämtliche Medieneinträge "auf einer Ebene" und können anhand von Metadaten strukturiert und gruppiert werden. Eine weitere Möglichkeit, Medieneinträge zu strukturieren und hierarchisch zu gliedern, bieten Sets.
 
 ### Sets
 
-Bei der praktischen Arbeit (an einer Kunsthochschule oder einem Archiv) hat man es meistens mit Projekten oder Arbeiten zu tun, die aus mehreren Medien bestehen. In diesem Fall müssen einzelne Medieneinträge zusammengefasst oder strukturiert werden. Dazu dienen "Sets". 
+Bei der praktischen Arbeit (an einer Kunsthochschule oder einem Archiv) hat man es meistens mit Projekten oder Arbeiten zutun, die aus mehreren Medien bestehen. In diesem Fall müssen einzelne Medieneinträge zusammengefasst oder strukturiert werden. Dazu dienen "Sets". 
 
 Sets ähneln Ordnern/Foldern auf dem Computer – mit einem wichtigen Unterschied! 
 
-Ein Beispiel: Wir haben zehn Fotografien einer Veranstaltung hochgeladen. Diese zehn Medieneinträge fassen wir nun in einem Set namens "Vortrag" zusammen. Wenn wir jetzt auf das Set "Vortrag" klicken, sehen wir diese zehn Fotos (nicht mehr und nicht weniger) wie in einem Ordner auf dem Computer. Aber: Den wichtigen Unterschied __sehen__ wir nicht: Die zehn Fotos wurden __nicht__ in das Set "Vortrag" __verschoben oder kopiert__. Stattdessen bildet das Set "Vortrag" eine __Verknüpfung__ zwischen den zehn Fotos. Oder anders gesagt: Ein Set bildet eine __Menge__ von Medieneinträgen.  
-Es ist quasi umgekehrt wie auf dem Computer: Auf dem Computer verändern die Dateien ihren "Ort", und jede Datei kann nur an einem einzigen Ort sein (ansonsten wird sie kopiert). In Madek bleiben die Medieneinträge dagegen immer am selben "Ort", können aber Bestandteil von Mengen (aka Sets) werden – auch von mehreren Mengen gleichzeitig. Oder anders gesagt: Auf dem Computer "bewegen" sich Dateien, in Madek bilden sich Kreise um die "ruhenden" Medieneinträge. Daraus folgt in Madek eine grundsätzlich andere Logik, nämlich eine Mengenlogik.
+Ein Beispiel: Wir haben zehn Fotografien einer Veranstaltung hochgeladen. Diese zehn Medieneinträge fassen wir nun in einem Set namens "Vortrag" zusammen. Wenn wir jetzt auf das Set "Vortrag" klicken, sehen wir diese zehn Fotos (nicht mehr und nicht weniger) wie in einem Ordner auf dem Computer. 
+
+Aber: Den wichtigen Unterschied sehen wir nicht: Die zehn Fotos wurden __nicht__ in das Set "Vortrag" __verschoben oder kopiert__. Stattdessen bildet das Set "Vortrag" eine __Verknüpfung__ zwischen den zehn Fotos. Oder anders gesagt: Das Set bildet eine __Menge__ von Medieneinträgen.
+
+Es ist quasi umgekehrt wie auf dem Computer: Auf dem Computer verändern die Dateien ihren "Ort", und jede Datei kann nur an einem einzigen Ort sein (ansonsten wird sie kopiert). In Madek bleiben die Medieneinträge dagegen immer am selben "Ort", können aber Bestandteil von Mengen (aka Sets) werden – auch von mehreren Mengen gleichzeitig. Oder noch einmal anders gesagt: Auf dem Computer "bewegen" sich Dateien, in Madek bilden sich Kreise um die "ruhenden" Medieneinträge. Daraus folgt in Madek eine grundsätzlich andere Logik, nämlich eine Mengenlogik.
 
 Mit Sets können hierarchische Beziehungen zwischen Medieneinträge und anderen Sets realisiert werden. Konkret zu sehen ist das beispielsweise im [Abschlussarbeiten-Archiv der HfG Karlsruhe](https://madek.hfg-karlsruhe.de/sets/abschlussarbeiten-archiv). Das Set "Abschlussarbeiten-Archiv" enthält viele einzelne Projekte, die selbst wiederum aus mindestens einem Projekt-Set bestehen, welches Medieneinträge oder auch weitere Sets enthält. Viele dieser Projekte (aka Projekt-Sets) sind zugleich mit anderen Sets verknüpft. Und das ist dann auch die Stärke dieser Daten-Architektur: Sämtliche Einträge und Sets können beliebig oft und tief verknüpft und geteilt werden, ohne dass Daten dupliziert werden müssten. 
 
-Diese hochflexible Architektur hat unter anderem Auswirkungen auf das Berechtigungs-System in Madek.
-
-&nbsp;
-
 ### Berechtigungen
 
-User und Gruppen können detailliert definieren, wer wie mit ihren Inhalten verfahren darf. Berechtigungen können und müssen für alle Medieneinträge und Sets vergeben werden. 
+Für alle Medieneinträge und Sets können – und müssen – Berechtigungen vergeben werden. Beim Erstellen neuer Einträge geschieht das automatisch (private, siehe unten). 
 
 Das Berechtigungs-System ist in aufeinander aufbauenden Stufen organisiert:
 
@@ -63,7 +62,9 @@ Jede Stufe schließt die vorige ein. Wer also beispielsweise bei einem Medienein
 
 Berechtigungen können wahlweise für Einzelpersonen, Arbeitsgruppen, Verantwortungsgruppen oder die Öffentlichkeit vergeben werden.
 
-Das Berechtigungs-System ist seinerseits abhängig von der __Verantwortlichkeit__. Nur, wer die Verantwortlichkeit über einen Medieneintrag oder ein Set innehat, darf die Berechtigungen ändern (es sei denn, er oder sie ist _berechtigt_, die Zugriffsberechtigungen zu ändern).
+#### Verantwortlichkeit 
+
+Das Berechtigungs-System ist seinerseits abhängig von der Verantwortlichkeit. Nur, wer die Verantwortlichkeit über einen Medieneintrag oder ein Set innehat, darf die Berechtigungen ändern (es sei denn, er oder sie ist _berechtigt_, die Zugriffsberechtigungen zu ändern).
 
 Die verantwortliche Person (oder Verantwortungs-Gruppe) verfügt über alle Berechtigungen. 
  
@@ -74,15 +75,13 @@ Die __Standardeinstellung__ beim neu Anlegen eines Medieneintrags oder Sets ist 
 
 Die Verantwortung für Medieneinträge und Sets kann übertragen werden.
 
-&nbsp;
-
 ### Metadaten
 
 Digitale Medien wären ohne Angaben zu ihrem Inhalt, Kontext, Format usw. "blind". Durch Metadaten, die die Daten beschreiben, werden sie zu Informationen. Metadaten sind die Grundlage, um Medien zu recherchieren und weiter zu nutzen.
 
-Technische Metadaten aus Mediendateien werden von Madek automatisch erkannt, ausgelesen und im Medieneintrag gespeichert. Solche können sein: Filename, FileSize, FileModifyDate, FileType, MIMEType und viele andere.
+Madek erkennt __technische Metadaten__ aus Mediendateien automatisch, liest sie aus und speichert sie mit dem Medieneintrag. Solche können zum Beispiel sein: Filename, FileSize, FileModifyDate, FileType, MIMEType und viele andere.
 
-Für redaktionelle Metadaten bietet Madek ein komplexes System aus Vokabularen, Kontexten und MetaKeys (Felder mit verschiedenen Typen). 
+Für __redaktionelle Metadaten__ bietet Madek ein komplexes System aus Vokabularen, Kontexten und MetaKeys (Felder mit verschiedenen Typen), das von Administratoren verwaltet wird.
 
 #### Metakeys (Felder)
 
