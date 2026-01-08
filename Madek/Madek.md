@@ -43,7 +43,7 @@ Es ist quasi umgekehrt wie auf dem Computer: Auf dem Computer verändern die Dat
 
 Mit Sets können hierarchische Beziehungen zwischen Medieneinträge und anderen Sets realisiert werden. Konkret zu sehen ist das beispielsweise im [Abschlussarbeiten-Archiv der HfG Karlsruhe](https://madek.hfg-karlsruhe.de/sets/abschlussarbeiten-archiv). Das Set "Abschlussarbeiten-Archiv" enthält viele einzelne Projekte, die selbst wiederum aus mindestens einem Projekt-Set bestehen, welches Medieneinträge oder auch weitere Sets enthält. Viele dieser Projekte (aka Projekt-Sets) sind zugleich mit anderen Sets verknüpft. Und das ist dann auch die Stärke dieser Daten-Architektur: Sämtliche Einträge und Sets können beliebig oft und tief verknüpft und geteilt werden, ohne dass Daten dupliziert werden müssten. 
 
-### Metadaten
+#### Metadaten in Sets
 
 Sets sind viel mehr als bloße Mengen oder leere Verknüpfungen: sie enthalten Metadaten. Wie Medieneinträge werden auch Sets mit Metadaten angereichert und können Informationen über ein Projekt, die Autoren, Mitwirkende, Entstehungszeitraum usw. enthalten. 
 
