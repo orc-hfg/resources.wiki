@@ -2,7 +2,7 @@ Mit der Software Madek können Plattformen zum Verwalten, Teilen und Archivieren
 
 Madek ist an der Schnittstelle zwischen institutionellem Repositorium, Digital Asset Management und Medienplattform anzusiedeln. D.h. sie orientiert sich sowohl an den Bedürfnissen von Institutionen als auch an denen einzelner Nutzerinnen und Nutzer sowie kleiner Arbeitsgruppen. 
 
-Die Entwicklung und langfristige Betreuung des Open Source Projekts findet an der Zürcher Hochschule der Künste (ZHdK) statt, außerdem ist die Hochschule für Gestaltung Karlsruhe (HfG) aktiv an der Entwicklung beteiligt. Die HfG Karlsruhe entwickelt zudem eigenständige Frontend-Anwendungen für Madek: das Präsentations-Modul "Schaufenster" und das Input-Modul "Project Uploader".
+Die Entwicklung und langfristige Betreuung des Open Source Projekts findet an der Zürcher Hochschule der Künste (ZHdK) statt, außerdem ist die Hochschule für Gestaltung Karlsruhe (HfG) aktiv an der Entwicklung beteiligt. Die HfG Karlsruhe entwickelt zudem eigenständige Frontend-Anwendungen für Madek: das Präsentations-Modul [Schaufenster](https://github.com/orc-hfg/resources/wiki/Madek-Schaufenster) und das Input-Modul [Project Uploader](https://github.com/orc-hfg/resources/wiki/Madek-Project-Uploader).
  
 Mit Madek betrieben werden unter anderem das [Projektarchiv der HfG](https://madek.hfg-karlsruhe.de/) sowie das [Medienarchiv der ZHdK](https://zhdk.medienarchiv.ch).
 
@@ -139,14 +139,3 @@ Metadaten unterliegen prinzipiell dem Berechtigungs-System. Administratoren kön
 
 *** to do ***
 
-&nbsp;
-
-## Schaufenster
-
-*** to do ***
-
-&nbsp;
-
-## Project Uploader
-
-*** to do ***
