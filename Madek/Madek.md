@@ -2,12 +2,17 @@ Madek ist eine Software zum Verwalten, Teilen und Archivieren von Medien. Es bil
 
 Mit Madek betrieben werden unter anderem das [Projektarchiv der HfG](https://madek.hfg-karlsruhe.de/) sowie das [Medienarchiv der ZHdK](https://zhdk.medienarchiv.ch).
 
-Die Entwicklung und langfristige Betreuung des Open-Source-Projekts findet an der Zürcher Hochschule der Künste (ZHdK) statt, außerdem ist die Hochschule für Gestaltung Karlsruhe (HfG) aktiv an der Entwicklung beteiligt. Die Software ist unter GPL-3.0 lizensiert und auf GitHub veröffentlicht: https://github.com/Madek/Madek
-
-__Benutzerhandbuch der HfG:__ https://handbuch.hfg-karlsruhe.de/de-informal/madek  
-__Benutzerhandbuch der ZHdK:__ https://wiki.zhdk.ch/medienarchiv
+Die Entwicklung und langfristige Betreuung des Open-Source-Projekts findet an der Zürcher Hochschule der Künste (ZHdK) statt, außerdem ist die Hochschule für Gestaltung Karlsruhe (HfG) aktiv an der Entwicklung beteiligt. 
 
 Die HfG Karlsruhe entwickelt zudem eigenständige Frontend-Anwendungen für Madek: das Präsentations-Modul [Schaufenster](https://github.com/orc-hfg/resources/wiki/Madek-Schaufenster) und das Input-Modul [Project Uploader](https://github.com/orc-hfg/resources/wiki/Madek-Project-Uploader).
+
+Dokumentation:  
+[Benutzerhandbuch der HfG](https://handbuch.hfg-karlsruhe.de/de-informal/madek)  
+[Benutzerhandbuch der ZHdK](https://wiki.zhdk.ch/medienarchiv)
+
+Die Software ist unter GPL-3.0 lizensiert, das [Repository](https://github.com/Madek/Madek) ist auf GitHub veröffentlicht. Aktuell (Stand Januar 2026) liegt Madek in Version 4 vor. Zur Vorgänger-Version 3 existiert eine inzwischen [teilweise veraltete technische Dokumentation](https://madek.readthedocs.io).
+
+Madek basiert auf einer relationalen PostgreSQL-Datenbank, einem File System Storage, einer Frontend-Webapp (Ruby on Rails mit React), einer API (Clojure) und einer Admin-WebApp (Ruby on Rails).
 
 &nbsp;
 
@@ -17,9 +22,9 @@ Die HfG Karlsruhe entwickelt zudem eigenständige Frontend-Anwendungen für Made
 
 Madek ist medien-basiert, das heißt, die kleinste Einheit (Record) ist immer ein digitales Medium mit Metadaten und Zugriffsberechtigungen. Ein solcher Record heißt "Medieneintrag". 
 
-Grundsätzlich können alle Dateiformate in Madek abgelegt werden, jedoch ist die Arbeit für die gängigen Medienformate Bild, Video, Audio, PDF optimiert. 
-
 > Medieneintrag = Datei + Metadaten + Berechtigungen
+
+Grundsätzlich können alle Dateiformate in Madek abgelegt, verwaltet und archiviert werden, jedoch ist die Arbeit für die gängigen Medienformate Bild, Video, Audio, PDF optimiert. Für diese werden Previews bereitgestellt, für Bilder und Videos werden zusätzlich automatisch Derivate in unterschiedlichen Größen und Auflösungen angefertigt.
 
 Die Hierarchie der Daten in Madek ist flach. Von der Datenarchitektur her gesehen liegen sämtliche Medieneinträge "auf einer Ebene" und können anhand von Metadaten strukturiert und gruppiert werden. Eine weitere Möglichkeit, Medieneinträge zu strukturieren und hierarchisch zu gliedern, bieten Sets.
 
@@ -58,7 +63,7 @@ In unserer täglichen Arbeit an der Hochschule für Gestaltung Karlsruhe haben w
 
 Trotzdem kommt es bei Usern und Mitarbeitern immer wieder zu Irritationen, die sich darauf zurückführen lassen, dass Madek eigentlich auf einer medien-basierten Architektur aufbaut (siehe oben &rarr; _Medieneinträge_). Die (unbewusste) Erwartung ist meist die, dass ein "Projekt" eine abgeschlossene inhaltliche Einheit ist. Das Projekt-Set wird dabei als Container aufgefasst, dessen Bestandteile einmalig "darin liegen", und das zudem hierarchisch organisiert ist. De facto ist das Projekt-Set aber ein Set wie jedes andere auch und damit eine relationale Gruppierung (eine Menge). Seine Bestandteile sind lediglich mit ihm verknüpft – und können durchaus gleichzeitig mit weiteren Sets verknüpft sein.
 
-Irritationen bei Usern und Mitarbeitern sind unschön, lassen sich aber mit Informationen, Dokumentation und Anleitungen begegnen. Dagegen hat sich bei der Konzeption des Frontend-Moduls "Project Uploader" gezeigt, dass unter bestimmten Bedingungen die technische Notwendigkeit besteht, solche Projekt-Sets eindeutig und maschinenlesbar zu markieren und von anderen Sets zu unterscheiden. Weitere Informationen dazu sind unter [resources/Projektarchiv/Einstiegspunkte](https://github.com/orc-hfg/resources/tree/2bbe6a28a961020111e6525476bf4a4a719f07d0/Projektarchiv/Einstiegspunkte) zu finden.
+Irritationen bei Usern und Mitarbeitern sind unschön, lassen sich aber mit Informationen, Dokumentation und Anleitungen begegnen. Dagegen hat sich bei der Konzeption des Frontend-Moduls "Project Uploader" gezeigt, dass unter bestimmten Bedingungen die technische Notwendigkeit besteht, solche Projekt-Sets eindeutig und maschinenlesbar zu markieren und von anderen Sets zu unterscheiden. Mehr dazu unter [resources/Projektarchiv/Einstiegspunkte](https://github.com/orc-hfg/resources/tree/2bbe6a28a961020111e6525476bf4a4a719f07d0/Projektarchiv/Einstiegspunkte).
 
 &nbsp;
 
