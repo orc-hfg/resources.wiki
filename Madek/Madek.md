@@ -1,17 +1,13 @@
-Mit der Software Madek können Plattformen zum Verwalten, Teilen und Archivieren von Medien betrieben werden. 
-
-Madek ist an der Schnittstelle zwischen institutionellem Repositorium, Digital Asset Management und Medienplattform anzusiedeln. D.h. sie orientiert sich sowohl an den Bedürfnissen von Institutionen als auch an denen einzelner Nutzerinnen und Nutzer sowie kleiner Arbeitsgruppen. 
+Madek ist eine Software zum Verwalten, Teilen und Archivieren von Medien. Es bildet eine Schnittmenge aus institutionellem Repositorium, Medienplattform, Digital Asset Management und Langzeitarchiv.
 
 Mit Madek betrieben werden unter anderem das [Projektarchiv der HfG](https://madek.hfg-karlsruhe.de/) sowie das [Medienarchiv der ZHdK](https://zhdk.medienarchiv.ch).
 
-Die Entwicklung und langfristige Betreuung des Open Source Projekts findet an der Zürcher Hochschule der Künste (ZHdK) statt, außerdem ist die Hochschule für Gestaltung Karlsruhe (HfG) aktiv an der Entwicklung beteiligt. Die Software ist unter GPL-3.0 lizensiert und auf GitHub veröffentlicht: https://github.com/Madek/Madek
+Die Entwicklung und langfristige Betreuung des Open-Source-Projekts findet an der Zürcher Hochschule der Künste (ZHdK) statt, außerdem ist die Hochschule für Gestaltung Karlsruhe (HfG) aktiv an der Entwicklung beteiligt. Die Software ist unter GPL-3.0 lizensiert und auf GitHub veröffentlicht: https://github.com/Madek/Madek
 
 __Benutzerhandbuch der HfG:__ https://handbuch.hfg-karlsruhe.de/de-informal/madek  
 __Benutzerhandbuch der ZHdK:__ https://wiki.zhdk.ch/medienarchiv
 
 Die HfG Karlsruhe entwickelt zudem eigenständige Frontend-Anwendungen für Madek: das Präsentations-Modul [Schaufenster](https://github.com/orc-hfg/resources/wiki/Madek-Schaufenster) und das Input-Modul [Project Uploader](https://github.com/orc-hfg/resources/wiki/Madek-Project-Uploader).
-
-Redaktionelle bzw. archivarische Entscheidungen, Anpassungen und Einstellungen in Bezug auf die Projektarchiv-Plattform der HfG Karlsruhe sind als Teil der [resources](https://github.com/orc-hfg/resources/tree/2bbe6a28a961020111e6525476bf4a4a719f07d0/Projektarchiv) dokumentiert.
 
 &nbsp;
 
