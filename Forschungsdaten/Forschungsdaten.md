@@ -1,3 +1,11 @@
+## Sonderheft Forschungsdatenmanagement und Langzeitarchivierung (Bausteine Forschungsdatenmanagement)
+`2025-12-16`
+> Das Verhältnis von Forschungsdatenmanagement und Langzeitarchivierung ist in Theorie und Praxis oft ungeklärt.Die Beiträge dieses Hefts setzen Konzepte und Praktiken der FDM- und LZA-Communities zueinander ins Verhältnis und formulieren Fragen, Empfehlungen und Erkenntnisse für die stärkere Verzahnung beider Bereiche
+
+DOI: https://doi.org/10.17192/bfdm.2025.3 
+
+&nbsp;
+
 ## Basiskurs „Forschungsdatenmanagement für Geistes- und Kulturwissenschaften“
 > Eine Open Educational Resource der NFDI4Culture Arbeitsgruppe Cultural Research Data Academy (CRDA)
 
@@ -19,7 +27,7 @@
 &nbsp;
 
 ## Madek: Forschungsdatenmanagement mit dem Medienarchiv
-> Empfehlungen der ZHdK zum EInbezug von Madek in den Prozess des Forschungsdatenmanagements inkl. Beispiel.
+> Empfehlungen der ZHdK zum Einbezug von Madek in den Prozess des Forschungsdatenmanagements inkl. Beispiel.
 
 https://wiki.zhdk.ch/medienarchiv/doku.php?id=forschungsdaten
 
