@@ -235,6 +235,17 @@ https://researchspace.org/
 
 &nbsp;
 
+## Digitales Archiv der Freien Darstellenden Künste
+
+Offenes digitales Archiv.
+
+![](https://github.com/orc-hfg/resources/wiki/Datenbanksysteme/dafdk.jpg)
+
+Website:  
+https://performingarchive.org/
+
+&nbsp;
+
 ## CVMA Digitale Ressourcen Manager
 > Im Akademievorhaben Corpus Vitrearum Medii Aevi (CVMA) wurde ein Tool entwickelt, welches die Eingabe der Metadaten für die Bildquellen des Projektes vereinfacht. 
 
