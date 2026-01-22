@@ -223,6 +223,18 @@ https://www.are.na/
 
 &nbsp;
 
+## ResearchSpace
+`graph datadase` `sparql` `knowledge graph` `linked data`
+
+Connect, communicate and represent knowledge with context. ResearchSpace provides a range of semantic tools to create, manipulate, analyse and visualise data, that can be searched contextually and continually expanded by new knowledge.
+
+![](https://github.com/orc-hfg/resources/wiki/Datenbanksysteme/researchspace.jpg)
+
+Website  
+https://researchspace.org/
+
+&nbsp;
+
 ## CVMA Digitale Ressourcen Manager
 > Im Akademievorhaben Corpus Vitrearum Medii Aevi (CVMA) wurde ein Tool entwickelt, welches die Eingabe der Metadaten für die Bildquellen des Projektes vereinfacht. 
 
