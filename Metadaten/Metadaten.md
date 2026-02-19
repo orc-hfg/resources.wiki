@@ -77,10 +77,6 @@ https://en.wikipedia.org/wiki/Text_Encoding_Initiative
 
 https://en.wikipedia.org/wiki/Encoded_Archival_Description
 
-## DataCite
-> DataCite is a leading global non-profit organisation that provides Digital Object Identifiers (DOIs) for research data and other research outputs. Organizations within the research community join DataCite as members to be able to assign DOIs to all their research outputs. This way, their outputs become discoverable and associated metadata is made available to the community.
-
-https://schema.datacite.org/
 
 ### Best-Practice-Guide, Documentation
 
