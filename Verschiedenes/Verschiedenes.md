@@ -226,24 +226,6 @@ https://www.usebruno.com/
 > OpenRefine is a powerful free, open source tool for working with messy data: cleaning it; transforming it from one format into another; and extending it with web services and external data.
 https://openrefine.org/
 
-
-## Hostsharing Managed Server
-`abk Stuttgart`
-
-> Cooperative Cloud Computing. Gemeinschaftliches Hosting für digitale Souveränität, Nachhaltigkeit und Exzellenz
-
-https://www.hostsharing.net/
-
-<!-- ![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_hostsharing.jpg) -->
-
-## PONG-Li Studios
-
-> Wissensvermittlung im 21. Jahrhundert bedeutet weit mehr als das Ausstellen von Exponaten mit Texten auf Wandtafeln. Multimediale und interaktive Konzepte können dazu beitragen, dass Museen und Ausstellungen auch weiterhin zu den interessantesten Orten unserer Gesellschaft gehören.
-
-https://pong.li/
-
-<!-- ![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_pong-li.jpg) -->
-
 &nbsp;
 
 
