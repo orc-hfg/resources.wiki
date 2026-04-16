@@ -182,17 +182,6 @@ https://collectionstrust.org.uk/software/
 
 https://taiga.io/
 
-## Baserow
-> Open source no-code database and Airtable alternative 
-
-https://baserow.io/
-
-
-## pgAdmin
-> pgAdmin is the most popular and feature rich Open Source administration and development platform for PostgreSQL, the most advanced Open Source database in the world. 
-
-https://www.pgadmin.org/
-
 
 ## Penpot
 > Open Source design and prototyping platform meant for cross-domain teams. Non dependent on operating systems, Penpot is web based and works with open web standards (SVG). For all and empowered by the community.
@@ -201,26 +190,6 @@ https://penpot.app/
 
 <!-- ![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_penpot.jpg) -->
 
-
-## Wireflow
-> Wireflow is free, online and open source tool for creating beautiful user flow prototypes. 
-
-https://wireflow.co/
-
-<!-- ![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_wireflow.jpg) -->
-
-
-## mydraft
-Online design and prototyping tool
-
-https://mydraft.cc/
-
-<!-- ![](https://github.com/orc-hfg/resources/wiki/Verschiedenes/sonstiges_mydraft.jpg) -->
-
-## Bruno 
-> Git-integrated, fully offline, and open-source API client
-
-https://www.usebruno.com/
 
 ## OpenRefine
 > OpenRefine is a powerful free, open source tool for working with messy data: cleaning it; transforming it from one format into another; and extending it with web services and external data.
