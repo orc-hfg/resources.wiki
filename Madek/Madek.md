@@ -138,5 +138,13 @@ Metadaten unterliegen prinzipiell dem Berechtigungs-System. Administratoren kön
 
 ## API
 
-*** to do ***
+Madek speichert und verwaltet digitale Medien, Sets (Collections) und zugehörige Metadaten. Die **Madek API v2** ist die offizielle Schnittstelle, über die Anwendungen – etwa Schaufenster, Downloader oder eigene Tools – mit Madek sprechen, ohne die Weboberfläche zu nutzen. 
 
+Typische Aufgaben: Sets und deren Hierarchie auslesen, Medieneinträge mit Titel und weiteren Metadaten abrufen, Vorschaubilder anzeigen oder Dateien herunterladen. Was sichtbar ist, hängt von den **Berechtigungen** ab: Manche Inhalte sind öffentlich, andere nur mit Anmeldung oder speziellem API-Token zugänglich.
+
+Die API folgt einem ressourcenorientierten REST-Modell unter der Basis-URL `{MADEK_BASE}/api-v2`. Zentrale Ressourcen sind u. a. **Collections** (Sets), **Media-Entries** (Medieneinträge), **Meta-Daten**, **Previews** und **Media-Files**. Endpoints sind als **PUBLIC** (ohne Login), **USER** (mit Anmeldung) oder **ADMIN** gekennzeichnet.
+
+**Authentifizierung**: API-Token für öffentliche und User-Endpoints; Header `Authorization: token <token>` (nicht für Admin-Routen)
+
+Die vollständige, maschinenlesbare Dokumentation liegt als **OpenAPI-Spezifikation** vor:  
+https://madek.hfg-karlsruhe.de/api-v2/api-docs/index.html#
