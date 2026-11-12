@@ -2,13 +2,14 @@ Madek ist eine Software zum Verwalten, Teilen und Archivieren von Medien. Es bil
 
 Mit Madek betrieben werden unter anderem das [Projektarchiv der HfG](https://madek.hfg-karlsruhe.de/) sowie das [Medienarchiv der ZHdK](https://zhdk.medienarchiv.ch).
 
-Die Entwicklung und langfristige Betreuung des Open-Source-Projekts findet an der Zürcher Hochschule der Künste (ZHdK) statt, außerdem ist die Hochschule für Gestaltung Karlsruhe (HfG) aktiv an der Entwicklung beteiligt. 
+Die Entwicklung und langfristige Betreuung des Open-Source-Projekts findet an der Zürcher Hochschule der Künste (ZHdK) statt, außerdem ist die Hochschule für Gestaltung Karlsruhe (HfG) aktiv an der Entwicklung beteiligt.
 
 Die HfG Karlsruhe entwickelt zudem eigenständige Frontend-Anwendungen für Madek: das Präsentations-Modul [Schaufenster](https://github.com/orc-hfg/resources/wiki/Madek-Schaufenster) und das Input-Modul [Project Uploader](https://github.com/orc-hfg/resources/wiki/Madek-Project-Uploader).
 
 Dokumentation:  
 [Benutzerhandbuch der HfG](https://handbuch.hfg-karlsruhe.de/de-informal/madek)  
-[Benutzerhandbuch der ZHdK](https://wiki.zhdk.ch/medienarchiv)
+[Benutzerhandbuch der ZHdK](https://wiki.zhdk.ch/medienarchiv)  
+[Technische Dokumentation (wird zurzeit aktualisiert)](https://github.com/Madek/madek-documentation/tree/master/source)  
 
 Die Software ist unter GPL-3.0 lizensiert, das [Repository](https://github.com/Madek/Madek) ist auf GitHub veröffentlicht. Aktuell (Stand Januar 2026) liegt Madek in Version 4 vor. Zur Vorgänger-Version 3 existiert eine inzwischen [teilweise veraltete technische Dokumentation](https://madek.readthedocs.io).
 
@@ -20,7 +21,7 @@ Madek basiert auf einer relationalen PostgreSQL-Datenbank, einem File System Sto
 
 ### Medieneinträge
 
-Madek ist medien-basiert, das heißt, die kleinste Einheit (Record) ist immer ein digitales Medium mit Metadaten und Zugriffsberechtigungen. Ein solcher Record heißt "Medieneintrag". 
+Madek ist medien-basiert, das heißt, die kleinste Einheit (Record) ist immer ein digitales Medium mit Metadaten und Zugriffsberechtigungen. Ein solcher Record heißt "Medieneintrag".
 
 > Medieneintrag = Datei + Metadaten + Berechtigungen
 
@@ -32,11 +33,11 @@ Die Hierarchie der Daten in Madek ist flach. Von der Datenarchitektur her gesehe
 
 ### Sets
 
-Bei der praktischen Arbeit (an einer Kunsthochschule oder einem Archiv) hat man es meistens mit Projekten oder Arbeiten zutun, die aus mehreren Medien bestehen. In diesem Fall müssen einzelne Medieneinträge zusammengefasst oder strukturiert werden. Dazu dienen "Sets". 
+Bei der praktischen Arbeit (an einer Kunsthochschule oder einem Archiv) hat man es meistens mit Projekten oder Arbeiten zutun, die aus mehreren Medien bestehen. In diesem Fall müssen einzelne Medieneinträge zusammengefasst oder strukturiert werden. Dazu dienen "Sets".
 
-Sets ähneln Ordnern/Foldern auf dem Computer – mit einem wichtigen Unterschied! 
+Sets ähneln Ordnern/Foldern auf dem Computer – mit einem wichtigen Unterschied!
 
-Ein Beispiel: Wir haben zehn Fotografien einer Veranstaltung hochgeladen. Diese zehn Medieneinträge fassen wir nun in einem Set namens "Vortrag" zusammen. Wenn wir jetzt auf das Set "Vortrag" klicken, sehen wir diese zehn Fotos (nicht mehr und nicht weniger) wie in einem Ordner auf dem Computer. 
+Ein Beispiel: Wir haben zehn Fotografien einer Veranstaltung hochgeladen. Diese zehn Medieneinträge fassen wir nun in einem Set namens "Vortrag" zusammen. Wenn wir jetzt auf das Set "Vortrag" klicken, sehen wir diese zehn Fotos (nicht mehr und nicht weniger) wie in einem Ordner auf dem Computer.
 
 Aber: Den wichtigen Unterschied sehen wir nicht: Die zehn Fotos wurden __nicht__ in das Set "Vortrag" __verschoben oder kopiert__. Stattdessen bildet das Set "Vortrag" eine __Verknüpfung__ zwischen den zehn Fotos. Oder anders gesagt: Das Set bildet eine __Menge__ von Medieneinträgen.
 
@@ -44,13 +45,13 @@ Es ist quasi umgekehrt wie auf dem Computer: Auf dem Computer verändern die Dat
 
 > Ein Set ist eine relationale Gruppierung, keine Containerstruktur.
 
-Mit Sets können hierarchische Beziehungen zwischen Medieneinträge und anderen Sets realisiert werden. Konkret zu sehen ist das beispielsweise im [Abschlussarbeiten-Archiv der HfG Karlsruhe](https://madek.hfg-karlsruhe.de/sets/abschlussarbeiten-archiv). Das Set "Abschlussarbeiten-Archiv" enthält viele einzelne Projekte, die selbst wiederum aus mindestens einem Projekt-Set bestehen, welches Medieneinträge oder auch weitere Sets enthält. Viele dieser Projekte (aka Projekt-Sets) sind zugleich mit anderen Sets verknüpft. Und das ist dann auch die Stärke dieser Daten-Architektur: Sämtliche Einträge und Sets können beliebig oft und tief verknüpft und geteilt werden, ohne dass Daten dupliziert werden müssten. 
+Mit Sets können hierarchische Beziehungen zwischen Medieneinträge und anderen Sets realisiert werden. Konkret zu sehen ist das beispielsweise im [Abschlussarbeiten-Archiv der HfG Karlsruhe](https://madek.hfg-karlsruhe.de/sets/abschlussarbeiten-archiv). Das Set "Abschlussarbeiten-Archiv" enthält viele einzelne Projekte, die selbst wiederum aus mindestens einem Projekt-Set bestehen, welches Medieneinträge oder auch weitere Sets enthält. Viele dieser Projekte (aka Projekt-Sets) sind zugleich mit anderen Sets verknüpft. Und das ist dann auch die Stärke dieser Daten-Architektur: Sämtliche Einträge und Sets können beliebig oft und tief verknüpft und geteilt werden, ohne dass Daten dupliziert werden müssten.
 
 #### Metadaten in Sets
 
-Sets sind viel mehr als bloße Mengen oder leere Verknüpfungen: sie enthalten Metadaten. Wie Medieneinträge werden auch Sets mit Metadaten angereichert und können Informationen über ein Projekt, die Autoren, Mitwirkende, Entstehungszeitraum usw. enthalten. 
+Sets sind viel mehr als bloße Mengen oder leere Verknüpfungen: sie enthalten Metadaten. Wie Medieneinträge werden auch Sets mit Metadaten angereichert und können Informationen über ein Projekt, die Autoren, Mitwirkende, Entstehungszeitraum usw. enthalten.
 
-Schematisch lassen sich zwei Arten gegenüberstellen, mit Sets zu arbeiten: 
+Schematisch lassen sich zwei Arten gegenüberstellen, mit Sets zu arbeiten:
 
 1. als bloß strukturierende Sets,
 2. als informierte Sets, die einen Datensatz beschreiben (quasi als Record).
@@ -59,7 +60,7 @@ Diese Gegenüberstellung ist insofern schematisch zu nennen, da die Abgrenzung u
 
 #### Exkurs: Projekt-Sets
 
-In unserer täglichen Arbeit an der Hochschule für Gestaltung Karlsruhe haben wir es fast ausschließlich mit Projekten zu tun. Ein Projekt ist ein Datensatz, der aus projektbezogenen Metadaten (Titel, Beschreibung, Ort, beteiligte Personen usw.) sowie mehreren Medieneinträgen (Fotos, Videos usw.) besteht. Diese Struktur lässt sich gut mit Sets abbilden, und die Benutzeroberfläche von Madek gibt für die Verarbeitung auch ausreichend Werkzeuge an die Hand. 
+In unserer täglichen Arbeit an der Hochschule für Gestaltung Karlsruhe haben wir es fast ausschließlich mit Projekten zu tun. Ein Projekt ist ein Datensatz, der aus projektbezogenen Metadaten (Titel, Beschreibung, Ort, beteiligte Personen usw.) sowie mehreren Medieneinträgen (Fotos, Videos usw.) besteht. Diese Struktur lässt sich gut mit Sets abbilden, und die Benutzeroberfläche von Madek gibt für die Verarbeitung auch ausreichend Werkzeuge an die Hand.
 
 Trotzdem kommt es bei Usern und Mitarbeitern immer wieder zu Irritationen, die sich darauf zurückführen lassen, dass Madek eigentlich auf einer medien-basierten Architektur aufbaut (siehe oben &rarr; _Medieneinträge_). Die (unbewusste) Erwartung ist meist die, dass ein "Projekt" eine abgeschlossene inhaltliche Einheit ist. Das Projekt-Set wird dabei als Container aufgefasst, dessen Bestandteile einmalig "darin liegen", und das zudem hierarchisch organisiert ist. De facto ist das Projekt-Set aber ein Set wie jedes andere auch und damit eine relationale Gruppierung (eine Menge). Seine Bestandteile sind lediglich mit ihm verknüpft – und können durchaus gleichzeitig mit weiteren Sets verknüpft sein.
 
@@ -69,17 +70,17 @@ Irritationen bei Usern und Mitarbeitern sind unschön, lassen sich aber mit Info
 
 ### Berechtigungen
 
-Für alle Medieneinträge und Sets können – und müssen – Berechtigungen vergeben werden. Beim Erstellen neuer Einträge geschieht das automatisch (private, siehe unten). 
+Für alle Medieneinträge und Sets können – und müssen – Berechtigungen vergeben werden. Beim Erstellen neuer Einträge geschieht das automatisch (private, siehe unten).
 
 Das Berechtigungs-System ist in aufeinander aufbauenden Stufen organisiert:
 
-__Medieneinträge__  
+__Medieneinträge__
 1. Betrachten
 2. Original exportieren & in PDF blättern
 3. Metadaten editieren
 4. Zugriffsberechtigungen ändern
 
-__Sets__  
+__Sets__
 1. Betrachten
 2. Metadaten editieren & Inhalte hinzufügen
 3. Zugriffsberechtigungen ändern
@@ -88,12 +89,12 @@ Jede Stufe schließt die vorige ein. Wer also beispielsweise bei einem Medienein
 
 Berechtigungen können wahlweise für Einzelpersonen, Arbeitsgruppen, Verantwortungsgruppen oder die Öffentlichkeit vergeben werden.
 
-#### Verantwortlichkeit 
+#### Verantwortlichkeit
 
 Das Berechtigungs-System ist seinerseits abhängig von der Verantwortlichkeit. Nur, wer die Verantwortlichkeit über einen Medieneintrag oder ein Set innehat, darf die Berechtigungen ändern (es sei denn, er oder sie ist _berechtigt_, die Zugriffsberechtigungen zu ändern).
 
-Die verantwortliche Person (oder Verantwortungs-Gruppe) verfügt über alle Berechtigungen. 
- 
+Die verantwortliche Person (oder Verantwortungs-Gruppe) verfügt über alle Berechtigungen.
+
 Die __Standardeinstellung__ beim neu Anlegen eines Medieneintrags oder Sets ist folgende:
 - Verantwortlich ist diejenige Person, die den Medieneintrag oder das Set erstellt hat.
 - Die Sichtbarkeit ist _private_, das heißt ausschließlich für die verantwortliche Person.
@@ -116,7 +117,7 @@ In Madek werden sowohl Medieneinträge als auch Sets mit Metadaten angereichert 
 #### Metakeys (Felder)
 
 - `type: text`
-   - Freitext-Eingabe 
+   - Freitext-Eingabe
    - einzeiliges Textfeld (z.B."Titel")
    - Textarea (z.B. "Beschreibung")
 - `type: textdate`
@@ -128,7 +129,7 @@ In Madek werden sowohl Medieneinträge als auch Sets mit Metadaten angereichert 
    - Personen
    - Optional mit Rollen erweiterbar: `type: roles`
 
-Felder vom Typ "keywords" werden häufig verwendet – überall dort, wo bestimmte Optionen zur Auswahl vorhanden sein sollen. Beispiele: Schlagworte, Kategorie, Studiengang, Semester, Lizenz, Land, ISO-Sprachcode, usw. 
+Felder vom Typ "keywords" werden häufig verwendet – überall dort, wo bestimmte Optionen zur Auswahl vorhanden sein sollen. Beispiele: Schlagworte, Kategorie, Studiengang, Semester, Lizenz, Land, ISO-Sprachcode, usw.
 
 #### Berechtigungen und Metadaten
 
@@ -138,7 +139,7 @@ Metadaten unterliegen prinzipiell dem Berechtigungs-System. Administratoren kön
 
 ## API
 
-Madek speichert und verwaltet digitale Medien, Sets (Collections) und zugehörige Metadaten. Die **Madek API v2** ist die offizielle Schnittstelle, über die Anwendungen – etwa Schaufenster, Downloader oder eigene Tools – mit Madek sprechen, ohne die Weboberfläche zu nutzen. 
+Madek speichert und verwaltet digitale Medien, Sets (Collections) und zugehörige Metadaten. Die **Madek API v2** ist die offizielle Schnittstelle, über die Anwendungen – etwa Schaufenster, Downloader oder eigene Tools – mit Madek sprechen, ohne die Weboberfläche zu nutzen.
 
 Typische Aufgaben: Sets und deren Hierarchie auslesen, Medieneinträge mit Titel und weiteren Metadaten abrufen, Vorschaubilder anzeigen oder Dateien herunterladen. Was sichtbar ist, hängt von den **Berechtigungen** ab: Manche Inhalte sind öffentlich, andere nur mit Anmeldung oder speziellem API-Token zugänglich.
 
@@ -146,5 +147,9 @@ Die API folgt einem ressourcenorientierten REST-Modell unter der Basis-URL `{MAD
 
 **Authentifizierung**: API-Token für öffentliche und User-Endpoints; Header `Authorization: token <token>` (nicht für Admin-Routen)
 
-Die vollständige, maschinenlesbare Dokumentation liegt als **OpenAPI-Spezifikation** vor:  
+Die vollständige, maschinenlesbare Dokumentation liegt als **OpenAPI-Spezifikation** vor:
 https://madek.hfg-karlsruhe.de/api-v2/api-docs/index.html#
+
+## Madek Exporter
+
+Einzelne Medien und ihre Metadaten können direkt aus Madek heraus exportiert werden. Für den Export ganzer Projekte oder Pakete von Medien und Metadaten steht eine Desktop-Anwendung zur Verfügung: [Madek Exporter](https://github.com/Madek/madek-exporter)
