@@ -150,6 +150,8 @@ Die API folgt einem ressourcenorientierten REST-Modell unter der Basis-URL `{MAD
 Die vollständige, maschinenlesbare Dokumentation liegt als **OpenAPI-Spezifikation** vor:
 https://madek.hfg-karlsruhe.de/api-v2/api-docs/index.html#
 
+&nbsp;
+
 ## Madek Exporter
 
 Einzelne Medien und ihre Metadaten können direkt aus Madek heraus exportiert werden. Für den Export ganzer Projekte oder Pakete von Medien und Metadaten steht eine Desktop-Anwendung zur Verfügung: [Madek Exporter](https://github.com/Madek/madek-exporter)
